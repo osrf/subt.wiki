@@ -5,4 +5,4 @@ The following resources will help you get started using the SubT simulation soft
 1. [Release Notes](https://github.com/osrf/subt/wiki/release_notes)
 2. [Get Started](https://github.com/osrf/subt/wiki/Get%20Started)
 
-![tunnel_action-small.jpg](https://bitbucket.org/repo/8ze6Mjd/images/2265205947-tunnel_action-small.jpg)
+![tunnel_action-small.jpg](https://github.com/osrf/subt/wiki/images/tunnel-action.jpg)

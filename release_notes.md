@@ -1,6 +1,6 @@
 ### **2020-04-09**
 
-* Moved code, issue tracker, and wiki from bitbucket to github.
+* Moved code, issue tracker, and wiki to github.
 
 ### **2020-04-06**
 
@@ -38,7 +38,7 @@ Cloudsim has been updated to include three new logging capabilities:
 plot 'bridge_logger--X2N1-front_scan.log' using 2:xtic(1) with lines title 'Sim Time', 'bridge_logger--X2N1-front_scan.log' using 3:xtic(1) with line title 'Real Time'
 ```
 Example output:
-![example_plot.png](https://bitbucket.org/repo/8ze6Mjd/images/895986615-example_plot.png)
+![example_plot.png](https://github.com/osrf/subt/wiki/images/example_plot.png)
 
 The `bridge_loggger` files will also contain the text "Error: Missed message(s)" if messages were dropped or arrived out of order.
 
@@ -55,11 +55,11 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 
 ### **2019-12-20**
 * Cloudsim contains the twelve new robot models [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo)
-* Programmatic solution submission is enabled via a REST API. Refer to the [REST Interface Submission Section here](https://bitbucket.org/osrf/subt/wiki/tutorials/cloudsim_submission)
+* Programmatic solution submission is enabled via a REST API. Refer to the [REST Interface Submission Section here](https://github.com/osrf/subt/wiki/Cloudsim%20Submission)
 
 ### **2019-12-18**
 * Twelve(12) [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo) have been released! 
-* [API documentation](https://bitbucket.org/osrf/subt/wiki/api) and [Robots Wiki page](https://bitbucket.org/osrf/subt/wiki/robots) have been updated
+* [API documentation](https://github.com/osrf/subt/wiki/API) and [Robots Wiki page](https://github.com/osrf/subt/wiki/Robots) have been updated
 * New multicopter velocity controller for UAVs (PR [#390](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/390))
 * Update launch configs to spawn team robot models (PR [#383](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/383))
 * Fix camera parameters for submitted models (PR [#388](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/388))
@@ -112,7 +112,7 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 ### **2019-09-05**
 * Includes a new script that creates the `/tmp/.docker.xauth` entry before launching docker-compose.
 * Added three(3) new simple/small tunnel environments for quick development tests (e.g. `worldName:=simple_tunnel_01`)
-* Updated the [development environment](https://bitbucket.org/osrf/subt/wiki/tutorials/cloudsim) and [docker-compose](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose) documentation
+* Updated the [development environment](https://github.com/osrf/subt/wiki/Cloudsim) and [docker-compose](https://github.com/osrf/subt/wiki/tutorials/Cloudsim%20Docker%20Compose) documentation
 * New [landing page](https://subtchallenge.world/) for the virtual competition submissions
 
 ### **2019-08-28**
@@ -133,8 +133,8 @@ This release includes the fixes/changes below, installation instructions [here](
 * Score files are updated at start and at every artifact report; which guarantees that information is not lost
 * A very useful tool is now included with this release that allows to find and visualize artifacts in the practice worlds, details [here](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool)
 * Fixed the issue with inside of the tunnel entrance being partially invisible (catkin installations need to clear their local model: rm -rf ~/.ignition/fuel)
-* The [tutorial](https://bitbucket.org/osrf/subt/wiki/tutorials/CustomControl) describing how to use `/subt/pose_from_artifact_origin` service, has been updated. (hint: useful as solution template)
-* [API documentation](https://bitbucket.org/osrf/subt/wiki/api) has been updated with the latest changes
+* The [tutorial](https://github.com/osrf/subt/wiki/Custom%20Control) describing how to use `/subt/pose_from_artifact_origin` service, has been updated. (hint: useful as solution template)
+* [API documentation](https://github.com/osrf/subt/wiki/API) has been updated with the latest changes
 
 ### **2019-07-27**
 
@@ -147,7 +147,7 @@ This release includes the fixes/changes below, installation instructions [here](
 * Added headless option to launch files headless_option
 * Removed ROS from CommsBroker remove_ros_from_commsbroker
 * Fixed RenderingAPIException: Couldn`t open X display
-* [Documentation](https://bitbucket.org/osrf/subt/wiki/Home) has been updated accordingly to reflect these changes
+* [Documentation](https://github.com/osrf/subt/wiki) has been updated accordingly to reflect these changes
 
 ### **2019-07-18**
 * New docker image is available on [DockerHub](https://hub.docker.com/r/nkoenig/subt-virtual-testbed)
