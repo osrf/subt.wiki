@@ -24,4 +24,4 @@ SubT Circuit events are conducted on [AWS](https://aws.amazon.com/) systems. Ple
 
 **Part 4:** Accessing and analyzing results
 
-* [Download and playback logs](https://github.com/osrf/subt/wiki/Cloudsim Log Playback): How to download Cloudsim logs, and play the recorded simulation state for review.
+* [Download and playback logs](https://github.com/osrf/subt/wiki/Cloudsim%20Log%20Playback): How to download Cloudsim logs, and play the recorded simulation state for review.
