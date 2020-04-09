@@ -1,7 +1,3 @@
-![ignition_logo_org_50x50.png](https://bitbucket.org/repo/8ze6Mjd/images/457679780-ignition_logo_org_50x50.png)
-
-# Catkin workspace setup for SubT (Ignition) Simulation
-
 Before you start, make sure your computer satisfies the minimum [System Requirements](https://bitbucket.org/osrf/subt/wiki/system_requirements).
 
 1. Setup and install dependencies:

@@ -36,6 +36,6 @@ In order to run SubT we recommend your computer has:
 - [ROS Melodic](http://wiki.ros.org/melodic)
 - [nvidia-docker2](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0))
 
-The [system setup tutorial](https://bitbucket.org/osrf/subt/wiki/tutorials) details the recommended process for installing Ignition, ROS, and SubT.
+The [get started guide](https://github.com/osrf/subt/wiki/Get%20Started) details the recommended process for installing Ignition, ROS, and SubT.
 
 We also recommend having a gamepad for testing when driving the default robots around in the simulated world. In the examples we use a [Logitech F310](https://www.logitechg.com/en-us/products/gamepads/f310-gamepad.html) (available in the US [here](https://www.target.com/p/logitech-f310-gamepad/-/A-13670128) and [here](https://www.walmart.com/ip/Logitech-F310-GamePad/16419686)).
