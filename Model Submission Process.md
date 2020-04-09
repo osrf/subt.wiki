@@ -56,7 +56,7 @@ submitted_models
 
 A team submission will be in the form of a PR to the [SubT Tech Repo](https://github.com/osrf/subt) that adds a new directory to `submitted_models`. To launch a robot submitted by a team, the ROS package name is passed to `robotConfigX` parameter of the SubT launch files.
 
-The [team\_submission\_example](https://github.com/osrf/subt/src/team_submission_example/submitted_models/husky_migration_sensor_config_1/) contains an example package called `husky_migration_sensor_config_1`. To test this robot, locally (before it becomes available on Fuel), teams can clone the repository by running `git clone https://github.com/osrf/subt -b team_submission_example` and running
+The [team\_submission\_example](https://github.com/osrf/subt/tree/team_submission_example/submitted_models/husky_migration_sensor_config_1) contains an example package called `husky_migration_sensor_config_1`. To test this robot, locally (before it becomes available on Fuel), teams can clone the repository by running `git clone https://github.com/osrf/subt -b team_submission_example` and running
 
 ```
 ign launch -v 4 competition.ign robotName1:=alpha robotConfig1:=HUSKY_MIGRATION_SENSOR_CONFIG_1 localModel:=true 
