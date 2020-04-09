@@ -69,7 +69,7 @@ Organizations can refer to the **Submitting a Pull Request** section of this gui
 
 # Adding a Custom Configuration to Existing Vehicles
 
-Custom payload configurations can be submitted as pull requests and should be composed using the vehicles (X1-X4, currently) and sensors (including sensor range, resolution, and noise parameters) already available on Fuel and tabulated at the [SubT API Wiki](https://github.com/osrf/subt/wiki/API). Organizations should follow these steps to produce a new sensor configuration: 
+Custom payload configurations can be submitted as pull requests and should be composed using the vehicles (X1-X4, currently) and sensors (including sensor range, resolution, and noise parameters) already available on Fuel and tabulated at the [SubT API](https://github.com/osrf/subt/wiki/API). Organizations should follow these steps to produce a new sensor configuration: 
 
 1. Download the zipped vehicle model from Fuel and extract it. Rename the directory with the pattern `<organization_name>_<robot_name>_sensor_config_1`. The corresponding command line variable name for the vehicle will be `<ORGANIZATION_NAME>_<ROBOT_NAME>_SENSOR_CONFIG_1`.
 
@@ -85,7 +85,7 @@ Custom payload configurations can be submitted as pull requests and should be co
 
 1. Modify `launch/spawner.rb` by copying the corresponding function from `competition.ign`. For example, if modifying the X1 vehicle, copy the contents of `spawnX1` from `competition.ign` and put the ignition relevant part in `spawner` and the ROS relevant parts in `rosExecutables`
 
-1. Modify `launch/vehicle_topics.launch` to include the necessary ROS-IGN bridges for the customized payload configuration. Use the [SubT API Wiki](https://github.com/osrf/subt/wiki/API) for topic naming conventions.
+1. Modify `launch/vehicle_topics.launch` to include the necessary ROS-IGN bridges for the customized payload configuration. Use the [SubT API](https://github.com/osrf/subt/wiki/API) for topic naming conventions.
 
 1. Test launch your model with the new sensor configuration to ensure it is working properly.
 
@@ -99,18 +99,16 @@ Please note the process for incorporating user-contributed sensor configurations
 
 This section covers the step-by-step process to completing a pull-request submission to the [SubT Virtual Testbed software repository](https://github.com/osrf/subt).
  HERE 
-1. Fork the public repository by clicking the **Fork this repository** button from expanding the left menu on while on the subt repository home page.  
-![subt-model-fork.png](https://github.com/repo/8ze6Mjd/images/1382459983-subt-model-fork.png)
+1. Fork the public repository by clicking the **Fork** button at the top right on the subt repository home page.  
 
 2. Name the forked repository.  The recommended naming scheme is `subt_<organization_name>_<robot_ name>`. For this example, we will use `subt_darpa_x1_sensor_config_1` as the repository name and `darpa_x1_sensor_config_1` as the model directory/variable name.  
-![subt-model-fork2.png](https://bitbucket.org/repo/8ze6Mjd/images/4161663887-subt-model-fork2.png)
 
-3. Clone your forked repository to your computer using your bitbucket username:  
-`hg clone ssh://hg@bitbucket.org/<bitbucket_username>/subt_darpa_x1_sensor_config_1`
+3. Clone your forked repository to your computer using your github username:  
+`git clone git@github.com<github_username>/subt_darpa_x1_sensor_config_1`
 
 4. Move into your forked repository and check out your associated branch:  
 `cd subt_darpa_x1_sensor_config_1`  
-`hg branch submitted_models/darpa_x1_sensor_config_1`
+`git branch submitted_models/darpa_x1_sensor_config_1`
 
 5. Make a directory for your model in the `submitted_models` folder. The recommended naming convention is `<organization_name>_<robot_name>_sensor_configuration_<configuration #>`.  
 `cd subt_darpa_x1_sensor_config_1/submitted_models`  
@@ -120,17 +118,14 @@ This section covers the step-by-step process to completing a pull-request submis
 
 7. Add and commit your changes:  
 `cd subt_darpa_x1_sensor_config_1/submitted_models`  
-`hg add darpa_x1_sensor_config_1/`  
-`hg ci -m "Model submission for X1 sensor configuration 1 from DARPA."`
+`git add darpa_x1_sensor_config_1/`  
+`git commit -am "Model submission for X1 sensor configuration 1 from DARPA."`
 
 8. Push your changes to your forked repository:  
-`hg push --branch submitted_models/darpa_x1_sensor_config_1 --new-branch`
+`git push origin submitted_models/darpa_x1_sensor_config_1`
 
 9. Check your pushed branch on the forked repository (`submitted_models/darpa_x1_sensor_config_1` is the example branch) and then initiate your pull request by clicking the *Create* button in the *Pull request* column.  
-![subt-model-branch.png](https://bitbucket.org/repo/8ze6Mjd/images/1866605048-subt-model-branch.png)
 
-10. On the **Create a pull request** tab, check to ensure the source branch is correct and that your pull request is being sent to the `osrf/subt` repository’s `default` branch.  Ensure that the pull request’s title is “Model submission for `<robot_name> sensor configuration # by <organization_name>`.”  Include comments in the description as necessary.  When finished, click the **Create pull request** link.  
-![subt-model-pr.png](https://bitbucket.org/repo/8ze6Mjd/images/2178560079-subt-model-pr.png)
+10. On **New pull request**, check to ensure the source branch is correct and that your pull request is being sent to the `osrf/subt` repository’s `master` branch.  Ensure that the pull request’s title is “Model submission for `<robot_name> sensor configuration # by <organization_name>`.”  Include comments in the description as necessary.  When finished, click the **Create pull request** link.  
 
 11. Check the status of your pull request periodically for feedback and action items prior to approval for merging into the `subt` repository.  
-![subt-model-pr2.png](https://bitbucket.org/repo/8ze6Mjd/images/2355914937-subt-model-pr2.png)
