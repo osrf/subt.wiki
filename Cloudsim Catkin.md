@@ -1,9 +1,9 @@
-The instructions below explain how to setup the sim and bridge to mirror the Cloudsim environment using the catkin workspace for local development and testing. We recommend using [Dockercompose to run Cloudsim locally](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose). However, a Catkin setup may meet your development needs, and can allow you access to experimental code.
+The instructions below explain how to setup the sim and bridge to mirror the Cloudsim environment using the catkin workspace for local development and testing. We recommend using [Dockercompose to run Cloudsim locally](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose). However, a Catkin setup may meet your development needs, and can allow you access to experimental code.
 
 1. `cloudsim_sim`: This runs the simulation testbed.
 1. `cloudsim_bridge`: This runs a ROS master and the ROS1-Ign bridge.
 
-***Prerequisites***: [Setup the catkin workspace for the SubT Simulation testbed](https://bitbucket.org/osrf/subt/wiki/tutorials/SystemSetupInstall)
+***Prerequisites***: [Setup the catkin workspace for the SubT Simulation testbed](https://github.com/osrf/subt/wiki/Get%20Started)
 
 ## Open terminal 1 and run *cloudsim_sim*
 ```
@@ -23,7 +23,7 @@ ign launch cloudsim_bridge.ign robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1 ro
 ```
 
 ## Open terminal 3 and run *X1* controller
-   **Note**: This is where a team would run their own controller. For X1 in this case, we are just running it from a catkin workspace. However, teams will run their controller within their [Solution Container](https://bitbucket.org/osrf/subt/wiki/cloudsim_architecture).
+   **Note**: This is where a team would run their own controller. For X1 in this case, we are just running it from a catkin workspace. However, teams will run their controller within their [Solution Container](https://github.com/osrf/subt/wiki/Cloudsim%20Architecture).
 ```
 roslaunch subt_example example_robot.launch name:=X1
 ```
