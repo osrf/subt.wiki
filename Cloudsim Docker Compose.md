@@ -51,11 +51,11 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
 
        ./run_docker_compose.sh
 ```
-   The default [docker-compose.yml](https://bitbucket.org/osrf/subt/src/tunnel_circuit/docker/docker-compose.yml) file launches a SubT simulation image with two robots, two bridge images, and two 
-[solution](https://bitbucket.org/osrf/subt_seed/src/default/) images (one for each robot). 
+   The default [docker-compose.yml](https://github.com/osrf/subt/blob/master/docker/docker-compose.yml) file launches a SubT simulation image with two robots, two bridge images, and two 
+[solution](https://github.com/osrf/subt_seed) images (one for each robot). 
 
 # Customization
-1. Modify the `sim` sevice's `command:` line in the [docker-compose.yml](https://bitbucket.org/osrf/subt/src/tunnel_circuit/docker/docker-compose.yml) file to include the number and type of robots you need.
+1. Modify the `sim` sevice's `command:` line in the [docker-compose.yml](https://github.com/osrf/subt/blob/master/docker/docker-compose.yml) file to include the number and type of robots you need.
 
 1. Each robot requires both a `bridge` and `solution` container. Modify the `bridge` container's `command:` to include only one of the robots specified in the `sim` `command`. Modify the `solution` container's `image` to be your own solution. Also, create another `relay_net` for the `bridge` and `solution` containers.
 
@@ -76,4 +76,4 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
       ./run_docker_compose.sh [circuit]
 ```
 
-**[Next, running cloudsim locally using Catkin](https://bitbucket.org/osrf/subt/wiki/Cloudsim%20Catkin)**
+**[Next, running cloudsim locally using Catkin](https://github.com/osrf/subt/wiki/Cloudsim%20Catkin)**
