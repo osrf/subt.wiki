@@ -91,7 +91,7 @@ directly).
   * There is a maximum size (e.g. 1500 octets) per message.
   * There is a maximum data rate allowed among robots communicating over the same network segment (e.g. **54000** kbps).
 
-These features have been implemented in a C++ library (*libCommsClient.so*). This library exposes the *[CommsClient](https://bitbucket.org/osrf/subt/src/default/subt-communication/subt_communication_broker/include/subt_communication_broker/subt_communication_client.h)* class that lets you exercise the communication within the team. The *CommsClient* class contains the following relevant functions:
+These features have been implemented in a C++ library (*libCommsClient.so*). This library exposes the *[CommsClient](https://github.com/osrf/subt/blob/master/subt-communication/subt_communication_broker/include/subt_communication_broker/subt_communication_client.h)* class that lets you exercise the communication within the team. The *CommsClient* class contains the following relevant functions:
 
 * **CommsClient(localAddress)**: This is the class constructor and accepts a local address. An address is a
 string representing a unique identifier.
@@ -102,7 +102,7 @@ string representing a unique identifier.
 
 * **SendTo(data, address, port)**: This method allows an agent to send data to other individual robot (unicast), all the robots (broadcast), or a group of robots (multicast). The addresses for sending broadcast and multicast messages are *"kBroadcast"* and *"kMulticast"* respectively.
 
-    The address *"subt::kBaseStationName"* can be used to communicate with the base station and report the location of an artifact. The artifact parameter is a serialized Google Protobuf message that you should populate and serialize. [Here](https://bitbucket.org/osrf/subt/raw/default/subt_ign/src/protobuf/artifact.proto)'s the message description. Next you can find an example:
+    The address *"subt::kBaseStationName"* can be used to communicate with the base station and report the location of an artifact. The artifact parameter is a serialized Google Protobuf message that you should populate and serialize. [Here](https://github.com/osrf/subt/blob/master/subt_ign/src/protobuf/artifact.proto)'s the message description. Next you can find an example:
 
         // We only need the position.
         ignition::msgs::Pose pose;
@@ -156,7 +156,7 @@ The artifact pose should be reported relative to the artifact origin. At this po
 object to represent the artifact origin. Instead, robots can query the ROS service
 `/subt/pose_from_artifact_origin` that returns the robot pose relative to the artifact origin. Note that this service is only available if the robot is in the staging area.
 
-When a robot communicates with the base station, received artifact requests are acknowledged by sending back a message of type [ArtifactScore](https://bitbucket.org/osrf/subt/src/default/subt_ign/src/protobuf/artifact.proto). Keep in mind that the ACK can also be lost as any other message sent. Repeated artifact requests (a request is considered repeated when contains the same artifact type and position as a previously sent request) do not count as new requests for scoring purposes. In other words, a team will not lose an extra token while retrying to send a previously reported artifact.
+When a robot communicates with the base station, received artifact requests are acknowledged by sending back a message of type [ArtifactScore](https://github.com/osrf/subt/blob/master/subt_ign/src/protobuf/artifact.proto). Keep in mind that the ACK can also be lost as any other message sent. Repeated artifact requests (a request is considered repeated when contains the same artifact type and position as a previously sent request) do not count as new requests for scoring purposes. In other words, a team will not lose an extra token while retrying to send a previously reported artifact.
 
 Like all other incoming messages, the ACKs come through the callback connected with `Bind()`. From that callback, you can check the source and destination of the message. The message contents can be obtained by deserializing the incoming data into a message, for example:
 
