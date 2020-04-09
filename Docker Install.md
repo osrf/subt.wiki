@@ -70,7 +70,7 @@ Docker has two available versions: Community Edition (CE) and Enterprise Edition
 
 #### Troubleshooting:
 
-** permission error**
+**permission error**
 
 If this is the first time you've used Docker on this machine, when you run the above command you may get an error similar to...
 
@@ -85,7 +85,7 @@ You will need to add your user account the docker group,
 
 and then logout-log-back-in for the changes to take effect.
 
-** docker: Error response from daemon **
+**docker: Error response from daemon**
 
 If you see an error similar to the following
 
