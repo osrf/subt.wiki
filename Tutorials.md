@@ -10,8 +10,8 @@
 
 1. [RViz](https://github.com/osrf/subt/wiki/RViz): Using Rviz to visualize sensor data.
 
-1. [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide): Step-by-step guide on how to convert Gazebo9 models into a format that is compatible with Ignition Gazebo.
-
 1. [Model Submission Process](https://github.com/osrf/subt/wiki/Model%20Submission%20Process): Step-by-step guide on how to submit a pull request to the SubT repository for a new Ignition vehicle model for review.
 
-1. [Hello World](https://github.com/jgrogers/subt_hello_world/wiki/Home): A set of helpful components to get started with the DARPA SubT Virtual Challenge.
+1. [Hello World](https://bitbucket.org/jgrogers/subt_hello_world/wiki/Home): A set of helpful components to get started with the DARPA SubT Virtual Challenge.
+
+1. [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide): Step-by-step guide on how to convert Gazebo9 models into a format that is compatible with Ignition Gazebo.
