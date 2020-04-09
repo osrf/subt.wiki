@@ -1,6 +1,6 @@
 Instructions to install the latest version of the SubT Virtual Simulator hosted at [Docker Hub](https://hub.docker.com/r/osrf/subt-virtual-testbed).
 
-**Prerequisites**: [Install Docker](https://github.com/osrf/subt/wiki/Install%20Docker)
+**Prerequisites**: [Install Docker](https://github.com/osrf/subt/wiki/Docker%20Install)
 
 **Note**: It's recommended to remove previous SubT images before installing the latest release.
 ```
