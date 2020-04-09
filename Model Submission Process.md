@@ -2,9 +2,9 @@ This Wiki outlines the process for submitting a new vehicle model or sensor conf
 
 # Preparing Models for Contribution to SubT
 
-This section describes the directory structure and contents of vehicle models to be submitted by competitors and other organizations. The following flowchart outlines the process for vehicle model submission. This Wiki covers the **Submits Pull Request to SubT Virtual Testbed Software Repository** step. For Gazebo9 models, the  **Transitions URDF to SDF** process is described in [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide). Models submitted to the SubT Tech Repo must be accompanied by validation data according to DARPA's Model Preparation Guide located at the [SubT Challenge Resources page](https://subtchallenge.com/resources). 
+This section describes the directory structure and contents of vehicle models to be submitted by competitors and other organizations. The following flowchart outlines the process for vehicle model submission. This Wiki covers the **Submits Pull Request to SubT Virtual Testbed Software Repository** step. For Gazebo9 models, the  **Transitions URDF to SDF** process is described in [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide). Models submitted to the SubT Tech Repo must be accompanied by validation data according to DARPA's Model Preparation Guide located at the [SubT Challenge Resources page](https://www.subtchallenge.com/resources.html). 
 
-![subt-model-workflow.png](https://github.com/osrf/subt/images/subt-model-workflow.png)
+![model-workflow.png](https://github.com/osrf/subt/wiki/images/model-workflow.png)
 
 A model submission consists of a single ROS package with a name following the the pattern `<organization_name>_<robot_name>_sensor_config_<#>`. The corresponding command line variable name for the vehicle will be `<ORGANIZATION_NAME>_<ROBOT_NAME>_SENSOR_CONFIG_<#>`. The contents of the submission include:
 
