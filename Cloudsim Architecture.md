@@ -1,7 +1,7 @@
 ![SubTCA.png](https://github.com/osrf/subt/wiki/images/SubTCA.png)
 
 ## Configuration Overview
-[AWS G3 EC2](https://bitbucket.org/ignitionrobotics/web-cloudsim/src/default/k8-readme.md) instances are used for the simulation and for each robot solution configuration. Communication between EC2 instances relies on [Ignition Transport](Lhttps://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
+[AWS G3 EC2](https://gitlab.com/ignitionrobotics/web/cloudsim/-/blob/master/k8-readme.md#we-are-using-the-following-amis) instances are used for the simulation and for each robot solution configuration. Communication between EC2 instances relies on [Ignition Transport](Lhttps://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
 
 There are two docker containers running on each robot EC2 instance. The Bridge Container; which cannot be modified by a competitor, is responsible of starting the VPN client, the ROS master, and the ROS1 Ignition Transport bridge. The Solution Container, consists of a competitor’s control code for the robot and the competitor can submit one docker image per robot; where each image can be different or identical.
 
