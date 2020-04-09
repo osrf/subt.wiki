@@ -66,7 +66,7 @@ Docker has two available versions: Community Edition (CE) and Enterprise Edition
 
     This command should print your GPU information, for example:
 
-    ![Screenshot from 2018-06-20 08-21-43.png](https://bitbucket.org/repo/BgXLzgM/images/403079041-Screenshot%20from%202018-06-20%2008-21-43.png)
+    ![Screenshot from 2018-06-20 08-21-43.png](https://github.com/osrf/subt/wiki/images/docker-install-test.png)
 
 #### Troubleshooting:
 
