@@ -1,0 +1,7 @@
+* [Home](https://github.com/osrf/subt/wiki)
+* [Get Started](https://github.com/osrf/subt/wiki/Get%20Started)
+* [Tutorials](https://github.com/osrf/subt/wiki/Tutorials)
+* [API](https://github.com/osrf/subt/wiki/api)
+* [Robots](https://github.com/osrf/subt/wiki/Robots)
+* [System Requirements](https://github.com/osrf/subt/wiki/System%20Requirements)
+* [Forum](https://community.subtchallenge.com)

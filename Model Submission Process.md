@@ -1,0 +1,136 @@
+This Wiki outlines the process for submitting a new vehicle model or sensor configuration to the SubT Tech Repo. 
+
+# Preparing Models for Contribution to SubT
+
+This section describes the directory structure and contents of vehicle models to be submitted by competitors and other organizations. The following flowchart outlines the process for vehicle model submission. This Wiki covers the **Submits Pull Request to SubT Virtual Testbed Software Repository** step. For Gazebo9 models, the  **Transitions URDF to SDF** process is described in [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide). Models submitted to the SubT Tech Repo must be accompanied by validation data according to DARPA's Model Preparation Guide located at the [SubT Challenge Resources page](https://subtchallenge.com/resources). 
+
+![subt-model-workflow.png](https://github.com/osrf/subt/images/subt-model-workflow.png)
+
+A model submission consists of a single ROS package with a name following the the pattern `<organization_name>_<robot_name>_sensor_config_<#>`. The corresponding command line variable name for the vehicle will be `<ORGANIZATION_NAME>_<ROBOT_NAME>_SENSOR_CONFIG_<#>`. The contents of the submission include:
+
+* An ignition-gazebo SDF model (See [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide) to migrate from Gazebo9)
+* A URDF file derived from the ignition-gazebo SDF model
+* Resources \(meshes, materials, etc\) needed and shared by the ignition-gazebo SDF model and the URDF
+* A `spawner.rb` file that contains a `spawn` function that returns the SDF string for spawning the model into ignition-gazebo. This file will be included by the main SubT launch files to spawn the model. It is assumed that this file will reside in `<package>/launch/`
+* `vehicle_topics.launch` which launches the ROS-IGN bridge needed by the model. This launch file is to be used by `spawner.rb`
+* `description.launch` which sets the robot\_description parameter of the robot from the URDF file. This launch file is also to be used by `spawner.rb`
+
+Here's an example directory structure:
+
+```
+submitted_models
+└── husky_migration_sensor_config_1
+    ├── CMakeLists.txt
+    ├── launch
+    │   ├── description.launch
+    │   ├── example.ign
+    │   ├── spawner.rb
+    │   └── vehicle_topics.launch
+    ├── meshes
+    │   ├── base_link.dae
+    │   ├── bumper.dae
+    │   ├── lms1xx_mount.dae
+    │   ├── meshes.txt
+    │   ├── sick-lms1xx.dae
+    │   ├── top_chassis.dae
+    │   ├── top_plate.dae
+    │   ├── user_rail.dae
+    │   └── wheel.dae
+    ├── model.config
+    ├── model.sdf
+    ├── package.xml
+    ├── thumbnails
+    │   ├── 1.png
+    │   ├── 2.png
+    │   ├── 3.png
+    │   ├── 4.png
+    │   └── 5.png
+    ├── urdf
+    │   ├── husky_migration.orig.urdf
+    │   └── robot_from_sdf.xacro
+    └── worlds
+        └── example.sdf
+
+6 directories, 25 files
+```
+
+A team submission will be in the form of a PR to the [SubT Tech Repo](https://github.com/osrf/subt) that adds a new directory to `submitted_models`. To launch a robot submitted by a team, the ROS package name is passed to `robotConfigX` parameter of the SubT launch files.
+
+The [team\_submission\_example](https://github.com/osrf/subt/src/team_submission_example/submitted_models/husky_migration_sensor_config_1/) contains an example package called `husky_migration_sensor_config_1`. To test this robot, locally (before it becomes available on Fuel), teams can clone the repository by running `git clone https://github.com/osrf/subt -b team_submission_example` and running
+
+```
+ign launch -v 4 competition.ign robotName1:=alpha robotConfig1:=HUSKY_MIGRATION_SENSOR_CONFIG_1 localModel:=true 
+```
+The `localModel:=true` is needed for local testing.
+
+Once the PR is merged, the ignition-gazebo relevant files will be uploaded to Ignition Fuel. 
+
+Organizations can refer to the **Submitting a Pull Request** section of this guide for a step by step instructions on creating a model submission PR.
+
+# Adding a Custom Configuration to Existing Vehicles
+
+Custom payload configurations can be submitted as pull requests and should be composed using the vehicles (X1-X4, currently) and sensors (including sensor range, resolution, and noise parameters) already available on Fuel and tabulated at the [SubT API Wiki](https://github.com/osrf/subt/wiki/API). Organizations should follow these steps to produce a new sensor configuration: 
+
+1. Download the zipped vehicle model from Fuel and extract it. Rename the directory with the pattern `<organization_name>_<robot_name>_sensor_config_1`. The corresponding command line variable name for the vehicle will be `<ORGANIZATION_NAME>_<ROBOT_NAME>_SENSOR_CONFIG_1`.
+
+1. Add `package.xml` and `CMakeLists.txt` files to convert it into a ROS package
+
+1. Modify `model.sdf` to customize the payload configuration
+
+1. Generate a URDF from `model.sdf` following the steps in the Rviz visualization section of the [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide) and place it in a new directory called `urdf` inside the package.
+
+1. Copy the `launch` directory from the `husky_migration_sensor_config_1` example
+
+1. Update the package name and URDF path in `launch/description.launch`. 
+
+1. Modify `launch/spawner.rb` by copying the corresponding function from `competition.ign`. For example, if modifying the X1 vehicle, copy the contents of `spawnX1` from `competition.ign` and put the ignition relevant part in `spawner` and the ROS relevant parts in `rosExecutables`
+
+1. Modify `launch/vehicle_topics.launch` to include the necessary ROS-IGN bridges for the customized payload configuration. Use the [SubT API Wiki](https://github.com/osrf/subt/wiki/API) for topic naming conventions.
+
+1. Test launch your model with the new sensor configuration to ensure it is working properly.
+
+1. Submit a pull request **to the `default` branch** by following the steps in the next section of this wiki. Include a list of all sensors in your configuration, their parameters (range, resolution, FoV), and sensor topic names in the pull request description.
+
+1. Watch your pull request for comments and changes by the SubT Challenge Team. If your PR is accepted, SubT credit value and metadata will be assigned by DARPA and your configuration will be added to the SubT Tech Repo.
+
+Please note the process for incorporating user-contributed sensor configurations is new and intended to help competitors - your cooperation and patience are appreciated.
+
+# Submitting a Pull Request
+
+This section covers the step-by-step process to completing a pull-request submission to the [SubT Virtual Testbed software repository](https://github.com/osrf/subt).
+ HERE 
+1. Fork the public repository by clicking the **Fork this repository** button from expanding the left menu on while on the subt repository home page.  
+![subt-model-fork.png](https://github.com/repo/8ze6Mjd/images/1382459983-subt-model-fork.png)
+
+2. Name the forked repository.  The recommended naming scheme is `subt_<organization_name>_<robot_ name>`. For this example, we will use `subt_darpa_x1_sensor_config_1` as the repository name and `darpa_x1_sensor_config_1` as the model directory/variable name.  
+![subt-model-fork2.png](https://bitbucket.org/repo/8ze6Mjd/images/4161663887-subt-model-fork2.png)
+
+3. Clone your forked repository to your computer using your bitbucket username:  
+`hg clone ssh://hg@bitbucket.org/<bitbucket_username>/subt_darpa_x1_sensor_config_1`
+
+4. Move into your forked repository and check out your associated branch:  
+`cd subt_darpa_x1_sensor_config_1`  
+`hg branch submitted_models/darpa_x1_sensor_config_1`
+
+5. Make a directory for your model in the `submitted_models` folder. The recommended naming convention is `<organization_name>_<robot_name>_sensor_configuration_<configuration #>`.  
+`cd subt_darpa_x1_sensor_config_1/submitted_models`  
+`mkdir darpa_x1_sensor_config_1`
+
+6. Add your files to the `<organization_name>_<robot_name>_sensor_configuration_<configuration #>` directory for your model submission inside of the `submitted_models` folder.
+
+7. Add and commit your changes:  
+`cd subt_darpa_x1_sensor_config_1/submitted_models`  
+`hg add darpa_x1_sensor_config_1/`  
+`hg ci -m "Model submission for X1 sensor configuration 1 from DARPA."`
+
+8. Push your changes to your forked repository:  
+`hg push --branch submitted_models/darpa_x1_sensor_config_1 --new-branch`
+
+9. Check your pushed branch on the forked repository (`submitted_models/darpa_x1_sensor_config_1` is the example branch) and then initiate your pull request by clicking the *Create* button in the *Pull request* column.  
+![subt-model-branch.png](https://bitbucket.org/repo/8ze6Mjd/images/1866605048-subt-model-branch.png)
+
+10. On the **Create a pull request** tab, check to ensure the source branch is correct and that your pull request is being sent to the `osrf/subt` repository’s `default` branch.  Ensure that the pull request’s title is “Model submission for `<robot_name> sensor configuration # by <organization_name>`.”  Include comments in the description as necessary.  When finished, click the **Create pull request** link.  
+![subt-model-pr.png](https://bitbucket.org/repo/8ze6Mjd/images/2178560079-subt-model-pr.png)
+
+11. Check the status of your pull request periodically for feedback and action items prior to approval for merging into the `subt` repository.  
+![subt-model-pr2.png](https://bitbucket.org/repo/8ze6Mjd/images/2355914937-subt-model-pr2.png)

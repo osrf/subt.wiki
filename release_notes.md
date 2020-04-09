@@ -1,0 +1,152 @@
+### **2020-04-06**
+
+* Added [ROS topic statistics](https://bitbucket.org/osrf/subt/pull-requests/433/ros-topic-statistics-logger/diff).
+* Added [atop logging](https://bitbucket.org/osrf/subt/pull-requests/435/add-atop-process-monitoring/diff)
+
+### **2020-03-29**
+
+* [Disable logging of compressed and theora topics bridge](https://bitbucket.org/osrf/subt/pull-requests/429/disable-loggin-of-compressed-and-theora/diff)
+* [Fix labels in simple cave3 dot file](https://bitbucket.org/osrf/subt/pull-requests/424/fix-labels-in-simple-cave-03-dot-file/diff)
+
+### **2020-03-23**
+
+* Three Cave simple worlds have been merged in the `default` branch.
+  * [Simple Cave 1](https://bitbucket.org/osrf/subt/pull-requests/415)
+  * [Simple Cave 2](https://bitbucket.org/osrf/subt/pull-requests/416)
+  * [Simple Cave 3](https://bitbucket.org/osrf/subt/pull-requests/419)
+* New images have been pushed to [Dockerhub](https://hub.docker.com/repository/docker/osrf/subt-virtual-testbed)
+* The SubT Virtual Portal has been updated with the new Cave worlds and matching leaderboards.
+* Fix for issue #245
+* Pause simulation on Finish call: https://bitbucket.org/osrf/subt/pull-requests/414
+
+
+### **2020-03-13**
+
+Cloudsim has been updated to include three new logging capabilities:
+
+1. Network traffic. The simulation container and bridge containers log network traffic using `bwm-ng` to a `network_traffic.csv` file. The CSV  file containers headers that explains the data in each column. For reference, the EC2 machines used by cloudsim have a maximum bandwidth of 10 Gbps.
+
+2. ROS topic debug. The ROS console logs will now contain information about full queues. Using the following command to check for the occurrence of full queues: `grep -ri "discarding oldest message" *`
+
+3. Sensor data sequence numbers. Robot logs will contain a number of log files that look like `bridge_logger--<topic_name>.log`. These logs are white space delimited. The first column contains the sensor topic sequence number, second column is simulation time, and third is the real-time as measured by the Bridge. `gnuplot` can be used to plot the data. The following is an example.
+
+```
+plot 'bridge_logger--X2N1-front_scan.log' using 2:xtic(1) with lines title 'Sim Time', 'bridge_logger--X2N1-front_scan.log' using 3:xtic(1) with line title 'Real Time'
+```
+Example output:
+![example_plot.png](https://bitbucket.org/repo/8ze6Mjd/images/895986615-example_plot.png)
+
+The `bridge_loggger` files will also contain the text "Error: Missed message(s)" if messages were dropped or arrived out of order.
+
+### **2020-02-28**
+* Released Urban Circuit worlds, and created new [docker images](https://hub.docker.com/repository/docker/osrf/subt-virtual-testbed).
+
+### **2020-01-21**
+* Removed collision blocks in the Urban 2 Story Large room 
+
+### **2020-01-18**
+* Improved communication between the UAV VelocityControl and MotorModel systems (PR [#498](https://bitbucket.org/ignitionrobotics/ign-gazebo/pull-requests/498))
+* Added a data queue in the recorder to use a background thread for writing to file (PR [#428](https://bitbucket.org/ignitionrobotics/ign-transport/pull-requests/428))
+* Realigned the gas emitter location to fill the whole room
+
+### **2019-12-20**
+* Cloudsim contains the twelve new robot models [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo)
+* Programmatic solution submission is enabled via a REST API. Refer to the [REST Interface Submission Section here](https://bitbucket.org/osrf/subt/wiki/tutorials/cloudsim_submission)
+
+### **2019-12-18**
+* Twelve(12) [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo) have been released! 
+* [API documentation](https://bitbucket.org/osrf/subt/wiki/api) and [Robots Wiki page](https://bitbucket.org/osrf/subt/wiki/robots) have been updated
+* New multicopter velocity controller for UAVs (PR [#390](https://bitbucket.org/osrf/subt/pull-requests/390))
+* Update launch configs to spawn team robot models (PR [#383](https://bitbucket.org/osrf/subt/pull-requests/383))
+* Fix camera parameters for submitted models (PR [#388](https://bitbucket.org/osrf/subt/pull-requests/388))
+* Fix gap in Urban circuit practice world 02 (PR [#393](https://bitbucket.org/osrf/subt/pull-requests/393))
+* Add usage function to specify circuit and run mode for docker-compose (PR [#366](https://bitbucket.org/osrf/subt/pull-requests/366))
+
+
+### **2019-12-04**
+* Three NEW Urban Circuit practice worlds
+* Added two NEW artifacts, [Vent](https://www.subtchallenge.world/openrobotics/models/Vent) & [Gas Emitter](https://www.subtchallenge.world/openrobotics/models/Gas)
+* Added layers of illumination to some of the worlds
+* Simplify running docker-compose (PR [#333](https://bitbucket.org/osrf/subt/pull-requests/333))
+* Support for model submissions (PR [#331](https://bitbucket.org/osrf/subt/pull-requests/331))
+
+### **2019-11-14**
+* New starting area with orientation consistent with Tunnel Circuit and with Systems Track rules (PR [#334](https://bitbucket.org/osrf/subt/pull-requests/334))
+
+### **2019-10-31**
+* No code changes, only added more artifacts to the three simple Urban worlds
+* Updated docker-compose script to support the Urban Circuit environment while keeping backward compatibility with the Tunnel Circuit (PR [#318](https://bitbucket.org/osrf/subt/pull-requests/318))
+* Wiki documentation updates
+
+
+### **2019-10-28**
+* Includes the Urban Circuit worlds - one qualification and three simple worlds
+* Three additional practice worlds are coming soon
+
+### **2019-10-08**
+* Enable bagging of the `/rosout_agg` topic (PR [#303](https://bitbucket.org/osrf/subt/pull-requests/303))
+* Enable line-buffering (PR [#301](https://bitbucket.org/osrf/subt/pull-requests/301))
+
+### **2019-09-30**
+* Update staging area to stop UAVs for flying up and away.
+* Clarify worldName parameter in docker compose yaml file (PR [#293](https://bitbucket.org/osrf/subt/pull-requests/293))
+* Auto start the competition if a robot moves into the tunnel (PR [#294](https://bitbucket.org/osrf/subt/pull-requests/294))
+* Update battery information in the Clouds_sim launch file (PR [#295](https://bitbucket.org/osrf/subt/pull-requests/295))
+
+### **2019-09-18**
+* No code changes, only models changes that weren't synced in the previous release.
+
+### **2019-09-13**
+* Fixed IMU noise model dt (PR [#94](https://bitbucket.org/ignitionrobotics/ign-sensors/pull-requests/94))
+* Updated the collision of the ramp tunnel
+
+### **2019-09-10**
+* Add `robot_names` for all launch files (PR [#289](https://bitbucket.org/osrf/subt/pull-requests/289))
+* Enable gamma write on color texture in depth camera (PR [#193](https://bitbucket.org/ignitionrobotics/ign-rendering/pull-requests/193))
+* Allow customizing odometry publish frequency and use sim time to throttle (PR [#427](https://bitbucket.org/ignitionrobotics/ign-gazebo/pull-requests/427))
+
+### **2019-09-05**
+* Includes a new script that creates the `/tmp/.docker.xauth` entry before launching docker-compose.
+* Added three(3) new simple/small tunnel environments for quick development tests (e.g. `worldName:=simple_tunnel_01`)
+* Updated the [development environment](https://bitbucket.org/osrf/subt/wiki/tutorials/cloudsim) and [docker-compose](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose) documentation
+* New [landing page](https://subtchallenge.world/) for the virtual competition submissions
+
+### **2019-08-28**
+* Relocated camera view for the X4 UAV
+* Added support in DepthCamera for generating RGB XYZ data
+* Improve the UGVs rotation behavior
+
+### **2019-08-14**
+* Reduced the rate of warning messages generated by the robot_localization node. The messages are saved in `~/.ros/logs/latest/rosout.log` file and they should now remain < 1MB size
+* Updated tunnel meshes onto the Fuel server so LiDAR laser beams don't pass through.  It also fixes the inside of the tunnel entrance; which was partially invisible
+* Added the Docker composer YAML file to allow teams to setup replicates of the cloud simulation locally for the SubT Virtual Testbed
+
+### **2019-08-06**
+This release includes the fixes/changes below, installation instructions [here](https://github.com/osrf/subt/wiki/tutorials/Docker%20System%20Setup)
+
+* All cameras now publish compressed topics.
+* New behavior for repeated artifact reports by only counting unique reports; which is composed by concatenating the report type and its location
+* Score files are updated at start and at every artifact report; which guarantees that information is not lost
+* A very useful tool is now included with this release that allows to find and visualize artifacts in the practice worlds, details [here](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool)
+* Fixed the issue with inside of the tunnel entrance being partially invisible (catkin installations need to clear their local model: rm -rf ~/.ignition/fuel)
+* The [tutorial](https://bitbucket.org/osrf/subt/wiki/tutorials/CustomControl) describing how to use `/subt/pose_from_artifact_origin` service, has been updated. (hint: useful as solution template)
+* [API documentation](https://bitbucket.org/osrf/subt/wiki/api) has been updated with the latest changes
+
+### **2019-07-27**
+
+* Moved artifact origin to center of tunnel entrance
+* Increased UGV battery-like to ~90 min
+* Added custom roll_pitch_yawrate_thrust_controller_node
+* Fixed level width in practice worlds
+* Fixed level size and position for tunnel circuit practice world 01 and 03 practice_world_levels
+* Remove the ros1 ign point cloud plugin, and replaces the functionality with the ros1 ign bridge
+* Added headless option to launch files headless_option
+* Removed ROS from CommsBroker remove_ros_from_commsbroker
+* Fixed RenderingAPIException: Couldn`t open X display
+* [Documentation](https://bitbucket.org/osrf/subt/wiki/Home) has been updated accordingly to reflect these changes
+
+### **2019-07-18**
+* New docker image is available on [DockerHub](https://hub.docker.com/r/nkoenig/subt-virtual-testbed)
+* Performance has improved by turning levels for the practice worlds On/Off, as the vehicle moves through tunnel sections. The performance is now 6x time faster
+* The battery model now has a topic that reports the state and message type
+* Deadlocks are now fixed
