@@ -1,6 +1,6 @@
 This tutorial explains how to use the artifacts validator tool to visualize artifacts in the practice worlds.
 
-1. Open a terminal and launch a world following the instructions below (if you [setup a catkin workspace](https://github.com/osrf/subt/wiki/tutorials/Catkin%20System%20Setup)):
+1. Open a terminal and launch a world following the instructions below (if you [setup a catkin workspace](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup)):
 
 ```
       cd ~/subt_ws/
@@ -10,7 +10,7 @@ This tutorial explains how to use the artifacts validator tool to visualize arti
       ign launch -v 4 validate_artifacts.ign worldName:=[e.g. urban_qual or tunnel_circuit_practice_01]
 ```
 
-If you installed the SubT Simulator as a [docker image](https://github.com/osrf/subt/wiki/tutorials/Docker%20System%20Setup), then run these commands:
+If you installed the SubT Simulator as a [docker image](https://github.com/osrf/subt/wiki/Docker%20System%20Setup), then run these commands:
 
 ```
       ./run.bash osrf/subt-virtual-testbed validate_artifacts.ign worldName:=[e.g. urban_qual or tunnel_circuit_practice_01]
