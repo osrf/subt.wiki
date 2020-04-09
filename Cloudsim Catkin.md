@@ -1,7 +1,3 @@
-[Back to Getting Started](https://bitbucket.org/osrf/subt/wiki/documentation)
-
-# Setup a local development environment
-
 The instructions below explain how to setup the sim and bridge to mirror the Cloudsim environment using the catkin workspace for local development and testing. We recommend using [Dockercompose to run Cloudsim locally](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose). However, a Catkin setup may meet your development needs, and can allow you access to experimental code.
 
 1. `cloudsim_sim`: This runs the simulation testbed.
@@ -49,5 +45,3 @@ rostopic pub /X2/comm std_msgs/String "X1"
 
 rostopic pub /X1/cmd_vel geometry_msgs/Twist '{linear:  {x: 0.5, y: 0.0, z: 0.0}}'
 ```
- 
-[Back to Getting Started](https://bitbucket.org/osrf/subt/wiki/documentation)

@@ -12,16 +12,16 @@ SubT Circuit events are conducted on [AWS](https://aws.amazon.com/) systems. Ple
 
 **Part 2:** Developing against Cloudsim
 
-* [Cloudsim locally using Docker-Compose](https://github.com/osrf/subt/wiki/tutorials/CloudsimDockerCompose): Instructions on how-to mirror the [Cloudsim architecture](https://github.com/osrf/subt/wiki/cloudsim_architecture) on a local system using Docker-Compose.
+* [Cloudsim locally using Docker-Compose](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose): Instructions on how-to mirror the [Cloudsim architecture](https://github.com/osrf/subt/wiki/Cloudsim%20Architecture) on a local system using Docker-Compose.
 
-* [Cloudsim locally using catkin workspace](https://github.com/osrf/subt/wiki/tutorials/cloudsim): Instructions on how to setup the sim and bridge using the catkin workspace for local development and testing.
+* [Cloudsim locally using catkin workspace](https://github.com/osrf/subt/wiki/Cloudsim%20Catkin): Instructions on how to setup the sim and bridge using the catkin workspace for local development and testing.
 
 **Part 3:** Submitting a solution to Cloudsim
 
-* [Portal Registration](https://github.com/osrf/subt/wiki/tutorials/registration): How to register your team on the SubT Portal.
+* [Portal Registration](https://github.com/osrf/subt/wiki/Portal%20Registration): How to register your team on the SubT Portal.
 
-* [Solution Submission](https://github.com/osrf/subt/wiki/tutorials/cloudsim_submission): Instructions on how to submit a solution to Cloudsim.
+* [Solution Submission](https://github.com/osrf/subt/wiki/Cloudsim%20Submission): Instructions on how to submit a solution to Cloudsim.
 
 **Part 4:** Accessing and analyzing results
 
-* [Download and playback logs](https://github.com/osrf/subt/wiki/tutorials/cloudsim_log_playback): How to download Cloudsim logs, and play the recorded simulation state for review.
+* [Download and playback logs](https://github.com/osrf/subt/wiki/Cloudsim Log Playback): How to download Cloudsim logs, and play the recorded simulation state for review.

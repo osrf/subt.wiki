@@ -1,5 +1,3 @@
-[Back to How-to Guides](https://bitbucket.org/osrf/subt/wiki/tutorials)
-
 This page describes how to register as a competitor on the [SubT Virtual Portal](https://www.subtchallenge.world).
 
 1. Log in via the person icon and "Log In" prompt in the upper right. If this is your first time using [subtchallenge.world](https://www.subtchallenge.world), then you'll be asked to verify your email and choose a username after logging in.
@@ -17,5 +15,3 @@ This page describes how to register as a competitor on the [SubT Virtual Portal]
 4. Click the "Register" button, and choose the organization you would like to register.
 
 5. Once your registration is approved, you will be able to upload and download log files, and view score information.
-
-[Back to How-to Guides](https://bitbucket.org/osrf/subt/wiki/tutorials)
