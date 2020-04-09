@@ -1,7 +1,7 @@
 ![SubTCA.png](https://github.com/osrf/subt/wiki/images/SubTCA.png)
 
 ## Configuration Overview
-[AWS G3 EC2](https://bitbucket.org/ignitionrobotics/web-cloudsim/src/default/k8-readme.md#markdown-header-we-are-using-the-following-amis) instances are used for the simulation and for each robot solution configuration. Communication between EC2 instances relies on [Ignition Transport](Lhttps://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
+[AWS G3 EC2](https://bitbucket.org/ignitionrobotics/web-cloudsim/src/default/k8-readme.md) instances are used for the simulation and for each robot solution configuration. Communication between EC2 instances relies on [Ignition Transport](Lhttps://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
 
 There are two docker containers running on each robot EC2 instance. The Bridge Container; which cannot be modified by a competitor, is responsible of starting the VPN client, the ROS master, and the ROS1 Ignition Transport bridge. The Solution Container, consists of a competitor’s control code for the robot and the competitor can submit one docker image per robot; where each image can be different or identical.
 
@@ -14,4 +14,4 @@ Ignition Transport is be used between the Bridge Container and Simulation Contai
 
 Gazebo state information and server console messages are logged on the Ignition Gazebo instance. ROS console messages are captured in the Bridge Container on each Robot instance. Additionally, a rosbag of the `/rosout_agg` topic is captured in the Bridge Container in a file called `rosout_agg.bag`. All of these log files are available for download following a successful simulation run.
 
-**[Next, running Cloudsim locally](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose)**
+**[Next, running Cloudsim locally](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose)**
