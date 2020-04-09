@@ -1,4 +1,4 @@
-Before you start, make sure your computer satisfies the minimum [System Requirements](https://bitbucket.org/osrf/subt/wiki/system_requirements).
+Before you start, make sure your computer satisfies the minimum [System Requirements](https://github.com/osrf/subt/wiki/System%20Requirements).
 
 1. Setup and install dependencies:
 

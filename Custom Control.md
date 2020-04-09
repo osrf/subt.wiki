@@ -42,7 +42,7 @@ This tutorial describes how to use `/subt/pose_from_artifact_origin` so the robo
        4. Go forward until reaching the entrance
 ```
 
-Here is what happens in the [subt_seed_node.cc](https://github.com/osrf/subt_seed/src/default/src/subt_seed_node.cc) example file.
+Here is what happens in the [subt_seed_node.cc](https://github.com/osrf/subt_seed/blob/master/src/subt_seed_node.cc) example file.
 
      In the **main()** function, we initialize ROS, create our controller, and start an update loop.
 
