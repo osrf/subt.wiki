@@ -10,6 +10,6 @@ As with any complex system, unforeseen issues are bound to rear their ugly heads
 
 Cloudsim, the software system that runs and manages Ignition simulation instances on AWS, has been developed and deployed as both a testing and competition tool. Many issues were found and addressed during the lead-up to the SubT Tunnel Circuit. Open Robotics continues to make user experience, reliability, and feature improvements to Cloudsim for the duration of the SubT Challenge and beyond.
 
-If you are a user of Cloudsim for SubT, we ask that you help us by providing feedback on the [issue tracker](https://bitbucket.org/osrf/subt/issues?status=new&status=open) and remember to test early and often.
+If you are a user of Cloudsim for SubT, we ask that you help us by providing feedback on the [issue tracker](https://github.com/osrf/subt/issues) and remember to test early and often.
 
-**[Next, Cloudsim Architecture](https://bitbucket.org/osrf/subt/wiki/cloudsim_architecture)**
+**[Next, Cloudsim Architecture](https://github.com/osrf/subt/wiki/Cloudsim%20Architecture)**

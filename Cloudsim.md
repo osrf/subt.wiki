@@ -8,9 +8,9 @@ SubT Circuit events are conducted on [AWS](https://aws.amazon.com/) systems. Ple
 
 **Part 1:** Cloudsim Overview
 
-* [About Cloudsim](https://github.com/osrf/subt/wiki/tutorials/AboutCloudsim): Information about why cloud machines are being used for SubT Virtual Competitions, and what to expect when using Cloudsim.
+* [About Cloudsim](https://github.com/osrf/subt/wiki/About%20Cloudsim): Information about why cloud machines are being used for SubT Virtual Competitions, and what to expect when using Cloudsim.
 
-* [Cloudsim Architecture](https://github.com/osrf/subt/wiki/cloudsim_architecture): Topology of the Cloudsim environment.
+* [Cloudsim Architecture](https://github.com/osrf/subt/wiki/Cloudsim%20Architecture): Topology of the Cloudsim environment.
 
 **Part 2:** Developing against Cloudsim
 

@@ -1,7 +1,4 @@
-[Back to Getting Started](https://bitbucket.org/osrf/subt/wiki/documentation)
-
-# SubT CloudSim Architecture
-![SubTCA.png](https://bitbucket.org/repo/8ze6Mjd/images/2454998643-SubTCA.png)
+![SubTCA.png](https://github.com/osrf/subt/wiki/images/SubTCA.png)
 
 ## Configuration Overview
 [AWS G3 EC2](https://bitbucket.org/ignitionrobotics/web-cloudsim/src/default/k8-readme.md#markdown-header-we-are-using-the-following-amis) instances are used for the simulation and for each robot solution configuration. Communication between EC2 instances relies on [Ignition Transport](Lhttps://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
