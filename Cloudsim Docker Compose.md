@@ -2,7 +2,7 @@ This setup replicates the cloud simulation setup for the SubT Virtual Testbed. W
 
 ![SubTCDC.png](https://github.com/osrf/subt/wiki/images/SubTCDC.png)
 
-[Docker Compose](https://docs.docker.com/compose/) is a tool for defining and running multi-container Docker images. With Compose, you use a [YAML](https://bitbucket.org/osrf/subt/src/tunnel_circuit/docker/docker-compose.yml) file to configure the SubT Cloudsim on a local system.
+[Docker Compose](https://docs.docker.com/compose/) is a tool for defining and running multi-container Docker images. With Compose, you use a [YAML](https://github.com/osrf/subt/blob/master/docker/docker-compose.yml) file to configure the SubT Cloudsim on a local system.
 
 **Prerequisites**
 
