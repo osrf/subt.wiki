@@ -1,23 +1,27 @@
+### **2020-04-09**
+
+* Moved code, issue tracker, and wiki from bitbucket to github.
+
 ### **2020-04-06**
 
-* Added [ROS topic statistics](https://bitbucket.org/osrf/subt/pull-requests/433/ros-topic-statistics-logger/diff).
-* Added [atop logging](https://bitbucket.org/osrf/subt/pull-requests/435/add-atop-process-monitoring/diff)
+* Added [ROS topic statistics](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/433/ros-topic-statistics-logger/diff).
+* Added [atop logging](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/435/add-atop-process-monitoring/diff)
 
 ### **2020-03-29**
 
-* [Disable logging of compressed and theora topics bridge](https://bitbucket.org/osrf/subt/pull-requests/429/disable-loggin-of-compressed-and-theora/diff)
-* [Fix labels in simple cave3 dot file](https://bitbucket.org/osrf/subt/pull-requests/424/fix-labels-in-simple-cave-03-dot-file/diff)
+* [Disable logging of compressed and theora topics bridge](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/429/disable-loggin-of-compressed-and-theora/diff)
+* [Fix labels in simple cave3 dot file](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/424/fix-labels-in-simple-cave-03-dot-file/diff)
 
 ### **2020-03-23**
 
 * Three Cave simple worlds have been merged in the `default` branch.
-  * [Simple Cave 1](https://bitbucket.org/osrf/subt/pull-requests/415)
-  * [Simple Cave 2](https://bitbucket.org/osrf/subt/pull-requests/416)
-  * [Simple Cave 3](https://bitbucket.org/osrf/subt/pull-requests/419)
+  * [Simple Cave 1](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/415)
+  * [Simple Cave 2](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/416)
+  * [Simple Cave 3](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/419)
 * New images have been pushed to [Dockerhub](https://hub.docker.com/repository/docker/osrf/subt-virtual-testbed)
 * The SubT Virtual Portal has been updated with the new Cave worlds and matching leaderboards.
 * Fix for issue #245
-* Pause simulation on Finish call: https://bitbucket.org/osrf/subt/pull-requests/414
+* Pause simulation on Finish call: https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/414
 
 
 ### **2020-03-13**
@@ -56,26 +60,26 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 ### **2019-12-18**
 * Twelve(12) [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo) have been released! 
 * [API documentation](https://bitbucket.org/osrf/subt/wiki/api) and [Robots Wiki page](https://bitbucket.org/osrf/subt/wiki/robots) have been updated
-* New multicopter velocity controller for UAVs (PR [#390](https://bitbucket.org/osrf/subt/pull-requests/390))
-* Update launch configs to spawn team robot models (PR [#383](https://bitbucket.org/osrf/subt/pull-requests/383))
-* Fix camera parameters for submitted models (PR [#388](https://bitbucket.org/osrf/subt/pull-requests/388))
-* Fix gap in Urban circuit practice world 02 (PR [#393](https://bitbucket.org/osrf/subt/pull-requests/393))
-* Add usage function to specify circuit and run mode for docker-compose (PR [#366](https://bitbucket.org/osrf/subt/pull-requests/366))
+* New multicopter velocity controller for UAVs (PR [#390](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/390))
+* Update launch configs to spawn team robot models (PR [#383](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/383))
+* Fix camera parameters for submitted models (PR [#388](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/388))
+* Fix gap in Urban circuit practice world 02 (PR [#393](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/393))
+* Add usage function to specify circuit and run mode for docker-compose (PR [#366](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/366))
 
 
 ### **2019-12-04**
 * Three NEW Urban Circuit practice worlds
 * Added two NEW artifacts, [Vent](https://www.subtchallenge.world/openrobotics/models/Vent) & [Gas Emitter](https://www.subtchallenge.world/openrobotics/models/Gas)
 * Added layers of illumination to some of the worlds
-* Simplify running docker-compose (PR [#333](https://bitbucket.org/osrf/subt/pull-requests/333))
-* Support for model submissions (PR [#331](https://bitbucket.org/osrf/subt/pull-requests/331))
+* Simplify running docker-compose (PR [#333](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/333))
+* Support for model submissions (PR [#331](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/331))
 
 ### **2019-11-14**
-* New starting area with orientation consistent with Tunnel Circuit and with Systems Track rules (PR [#334](https://bitbucket.org/osrf/subt/pull-requests/334))
+* New starting area with orientation consistent with Tunnel Circuit and with Systems Track rules (PR [#334](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/334))
 
 ### **2019-10-31**
 * No code changes, only added more artifacts to the three simple Urban worlds
-* Updated docker-compose script to support the Urban Circuit environment while keeping backward compatibility with the Tunnel Circuit (PR [#318](https://bitbucket.org/osrf/subt/pull-requests/318))
+* Updated docker-compose script to support the Urban Circuit environment while keeping backward compatibility with the Tunnel Circuit (PR [#318](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/318))
 * Wiki documentation updates
 
 
@@ -84,14 +88,14 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 * Three additional practice worlds are coming soon
 
 ### **2019-10-08**
-* Enable bagging of the `/rosout_agg` topic (PR [#303](https://bitbucket.org/osrf/subt/pull-requests/303))
-* Enable line-buffering (PR [#301](https://bitbucket.org/osrf/subt/pull-requests/301))
+* Enable bagging of the `/rosout_agg` topic (PR [#303](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/303))
+* Enable line-buffering (PR [#301](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/301))
 
 ### **2019-09-30**
 * Update staging area to stop UAVs for flying up and away.
-* Clarify worldName parameter in docker compose yaml file (PR [#293](https://bitbucket.org/osrf/subt/pull-requests/293))
-* Auto start the competition if a robot moves into the tunnel (PR [#294](https://bitbucket.org/osrf/subt/pull-requests/294))
-* Update battery information in the Clouds_sim launch file (PR [#295](https://bitbucket.org/osrf/subt/pull-requests/295))
+* Clarify worldName parameter in docker compose yaml file (PR [#293](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/293))
+* Auto start the competition if a robot moves into the tunnel (PR [#294](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/294))
+* Update battery information in the Clouds_sim launch file (PR [#295](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/295))
 
 ### **2019-09-18**
 * No code changes, only models changes that weren't synced in the previous release.
@@ -101,7 +105,7 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 * Updated the collision of the ramp tunnel
 
 ### **2019-09-10**
-* Add `robot_names` for all launch files (PR [#289](https://bitbucket.org/osrf/subt/pull-requests/289))
+* Add `robot_names` for all launch files (PR [#289](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/289))
 * Enable gamma write on color texture in depth camera (PR [#193](https://bitbucket.org/ignitionrobotics/ign-rendering/pull-requests/193))
 * Allow customizing odometry publish frequency and use sim time to throttle (PR [#427](https://bitbucket.org/ignitionrobotics/ign-gazebo/pull-requests/427))
 
