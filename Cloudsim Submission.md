@@ -4,9 +4,9 @@ Docker images are required. Registered teams can utilize a private Docker reposi
 
 # Instructions
  
-1. Make sure you have registered on the [Portal](https://.org/osrf/subt/wiki/tutorials/registration).
+1. Make sure you have registered on the [Portal](https://github.com/osrf/subt/wiki/Portal%20Registration).
 
-2. Create and [test your Docker image](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose). This docker image must contain your solution, and your solution must [run automatically](https://docs.docker.com/engine/reference/builder/#entrypoint). There are numerous resources online that describe how to install, setup, and use Docker. If you want a good starting point, please look at [this tutorial](https://github.com/osrf/subt/wiki/Docker%20System%20Setup).
+2. Create and [test your Docker image](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose). This docker image must contain your solution, and your solution must [run automatically](https://docs.docker.com/engine/reference/builder/#entrypoint). There are numerous resources online that describe how to install, setup, and use Docker. If you want a good starting point, please look at [this tutorial](https://github.com/osrf/subt/wiki/Docker%20System%20Setup).
 
 3. Upload your Docker image to a repository. The following instructions assume you are using a provided AWS ERC based repository.
 
@@ -96,11 +96,11 @@ A competitor can submit a solution through a REST interface. This option bypasse
 
 ## Troubleshooting
 
-1. The cloudsim bridge instance runs the `ROS_MASTER`, refer to [the cloudsim architecture](https://bitbucket.org/osrf/subt/wiki/cloudsim_architecture). While you can create a multi-master setup, chances are you should not run your own ROS master.
+1. The cloudsim bridge instance runs the `ROS_MASTER`, refer to [the cloudsim architecture](https://github.com/osrf/subt/wiki/Cloudsim%20Architecture). While you can create a multi-master setup, chances are you should not run your own ROS master.
 
-2. The `/subt/start` and `/subt/finish` ROS service calls are optional, refer to the [API documentation](https://bitbucket.org/osrf/subt/wiki/api).
+2. The `/subt/start` and `/subt/finish` ROS service calls are optional, refer to the [API documentation](https://github.com/osrf/subt/wiki/API).
 
-3. Use the [docker compose](https://bitbucket.org/osrf/subt/wiki/tutorials/CloudsimDockerCompose) guide to re-create the cloudsim setup on your local computer. 
+3. Use the [docker compose](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose) guide to re-create the cloudsim setup on your local computer. 
 
 4. Your docker images must run forever (not exit). Use the [Dockerfile Entrypoint](https://docs.docker.com/engine/reference/builder/#entrypoint) to execute your solution.
 
