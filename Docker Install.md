@@ -106,11 +106,11 @@ Reboot your machine after installing the drivers.
 
 
         mkdir -p ~/subt_docker/subt && cd ~/subt_docker/subt
-        wget https://bitbucket.org/osrf/subt/raw/gazebo9/docker/subt/Dockerfile
+        wget https://raw.githubusercontent.com/osrf/subt/master/docker/subt_sim_entry/Dockerfile 
         cd ..
-        wget https://bitbucket.org/osrf/subt/raw/gazebo9/docker/build.bash
-        wget https://bitbucket.org/osrf/subt/raw/gazebo9/docker/run.bash
-        wget https://bitbucket.org/osrf/subt/raw/gazebo9/docker/join.bash
+        wget https://raw.githubusercontent.com/osrf/subt/master/docker/build.bash
+        wget https://raw.githubusercontent.com/osrf/subt/master/docker/run.bash
+        wget https://raw.githubusercontent.com/osrf/subt/master/docker/join.bash
         chmod u+x build.bash run.bash join.bash
 
 1. Build the SubT Docker image:
