@@ -12,7 +12,7 @@ Instructions to install the latest version of the SubT Virtual Simulator hosted 
 
         mkdir -p ~/subt_testbed && cd ~/subt_testbed
 
-        wget https://bitbucket.org/osrf/subt/raw/default/docker/run.bash
+        wget https://raw.githubusercontent.com/osrf/subt/master/docker/run.bash
 
         chmod +x run.bash
 

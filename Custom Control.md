@@ -18,7 +18,7 @@ This tutorial describes how to use `/subt/pose_from_artifact_origin` so the robo
 
         mkdir -p ~/subt_solution/src && cd ~/subt_solution/src
 
-        hg clone https://github.com/osrf/subt_seed
+        git clone https://github.com/osrf/subt_seed
 
         cd ~/subt_solution
 

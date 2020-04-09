@@ -12,9 +12,9 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 
         sudo apt-get update
 
-        sudo apt-get -y install build-essential cmake libusb-dev lsb-release mercurial pkg-config python ignition-blueprint ros-melodic-desktop \
+        sudo apt-get -y install build-essential cmake libusb-dev lsb-release pkg-config python ignition-blueprint ros-melodic-desktop \
         ros-melodic-tf2-sensor-msgs ros-melodic-robot-localization ros-melodic-ros-control ros-melodic-twist-mux ros-melodic-joy \
-        ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions mercurial ros-melodic-ros-ign
+        ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign
 
 1. Update all ROS and Ignition packages, in case you have some of them already pre-installed:
 
@@ -26,7 +26,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
         mkdir -p ~/subt_ws/src && cd ~/subt_ws/src
 
         # Clone one of the circuit branches (e.g. tunnel_circuit or urban_circuit)
-        hg clone https://bitbucket.org/osrf/subt -b [branch_name]
+        git clone https://github.com/osrf/subt -b [branch_name]
 
 1. Build the workspace:
 

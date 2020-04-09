@@ -1,5 +1,3 @@
-[Back to Getting Started](https://bitbucket.org/osrf/subt/wiki/documentation)
-
 # Overview
 
 Tunnel environments are constructed from a set of tiles, where each [tile](https://subtchallenge.world/openrobotics/fuel/models/Rough%20Tunnel%20Tile%2090-degree%20Turn) represents a small portion of tunnel. For DARPA SubT Challenge, three complete tunnel environments are provided. They are named: `tunnel_circuit_practice_01`, `tunnel_circuit_practice_02`, and `tunnel_circuit_practice_03`. These environments can be launched from the command line using the Ignition `worldName` parameter. For example, the command below will launch the practice world 01 environment.
@@ -37,5 +35,3 @@ A combination of 20 artifacts (listed below) are randomly deployed inside each o
 ## [Practice Tunnel Circuit 03](https://bitbucket.org/osrf/subt/src/tunnel_circuit/subt_ign/worlds/tunnel_circuit_practice_03.tsv) (*length ≈ 5120m*):
 
 ![practice_world_03t.png](https://bitbucket.org/repo/8ze6Mjd/images/1848474484-practice_world_03t.png)
-
-[Back to Getting Started](https://bitbucket.org/osrf/subt/wiki/documentation)
