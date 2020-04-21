@@ -1,3 +1,10 @@
+### **2020-04-21**
+
+* Released [Cave Circuit Qualification world](https://github.com/osrf/subt/pull/405).
+* Released two new artifacts
+  * [Climbing rope](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Rope)
+  * [Climbing Helmet with Light](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+
 ### **2020-04-09**
 
 * Moved code, issue tracker, and wiki to github.
