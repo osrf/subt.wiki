@@ -6,6 +6,7 @@
 * Released two new artifacts
   * [Climbing rope](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Rope)
   * [Climbing Helmet with Light](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+* Cloudsim blocks multicast messages on field computers (robot instances).
 
 ### **2020-04-09**
 
