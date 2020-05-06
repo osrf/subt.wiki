@@ -1,3 +1,15 @@
+### **2020-05-06**
+
+* Fixed [holes in the Cave staging area](https://github.com/osrf/subt/issues/408).
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-8cd6941b99cd751a067e71abff0fcd1f9f7f3e705cc71f186d624ecb306472f5?context=repo)
+    * DIGEST:sha256:8cd6941b99cd751a067e71abff0fcd1f9f7f3e705cc71f186d624ecb306472f5
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-d7f7bda4319a0640ecf36e28506f64a43b147b0cc3da0f8c2e71c84e6cc43749?context=repo)
+    * DIGEST:sha256:d7f7bda4319a0640ecf36e28506f64a43b147b0cc3da0f8c2e71c84e6cc43749
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-856d404f2f2413cabe5f0a85547483eefb15d3ca36026a83efc0df8bfd2cb8fd?context=repo)
+    * DIGEST:sha256:856d404f2f2413cabe5f0a85547483eefb15d3ca36026a83efc0df8bfd2cb8fd
+
 ### **2020-04-21**
 
 * Released [Cave Circuit Qualification world](https://github.com/osrf/subt/pull/405).
