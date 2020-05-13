@@ -13,7 +13,7 @@ sudo apt remove ignition-blueprint
 sudo apt install ignition-citadel
 ```
 
-We'll also need to make sure that the `ign_ros` bridge is linked against the Ignition Transport installed in Citadel, so we'll compile from source:
+We'll also need to make sure that the `ign_ros` bridge is linked against the Ignition Transport installed in Citadel, so we'll compile the bridge from source:
 
 ```
 cd ~/subt_ws/src/subt
