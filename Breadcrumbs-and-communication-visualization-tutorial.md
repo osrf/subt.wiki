@@ -27,6 +27,7 @@ git checkout melodic
 Now, let's recompile SubT and the `ign_ros` with Ignition Citadel:
 
 ```
+. /opt/ros/melodic/setup.bash
 cd ~/subt_ws/
 rm -rf build devel
 catkin_make install
