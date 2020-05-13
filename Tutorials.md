@@ -15,3 +15,5 @@
 1. [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide): Step-by-step guide on how to convert Gazebo9 models into a format that is compatible with Ignition Gazebo.
 
 1. [Battery Model](https://github.com/osrf/subt/wiki/Battery%20Model%20Tutorial): Description of how batteries are modeled in the SubT Simulator.
+
+1. [Breadcrumbs and communication visualization](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial): Step-by-step guide on how to deploy breadcrumbs and visualize their impact in the communications.
