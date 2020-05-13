@@ -83,7 +83,7 @@ You should observe a breadcrumb falling to the ground from the rear part of `X1`
 ign service -s /subt/comms_model/visualize --reqtype ignition.msgs.StringMsg --reptype ignition.msgs.Boolean --timeout 10000 --req 'data: "X2"'
 ```
 
-You should something similar to the next picture:
+You should see something similar to the next picture:
 
 ![after_breadcrumb.png](images/after_breadcrumb.png)
 
