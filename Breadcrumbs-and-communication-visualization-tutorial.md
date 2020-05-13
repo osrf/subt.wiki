@@ -2,7 +2,7 @@ As described in the [API documentation](https://github.com/osrf/subt/wiki/API#br
 
 ## Requirements
 
-In this tutorial, we assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup).
+In this tutorial, we assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup). We'll follow the previous tutorial except that we'll use a custom `breadcrumb_models_caguero` branch to visualize the communications in Gazebo.
 
 We'll need to teleoperate a robot, make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial.
 
@@ -16,7 +16,10 @@ sudo apt install ignition-citadel
 We'll also need to make sure that the `ign_ros` bridge is linked against the Ignition Transport installed in Citadel, so we'll compile from source:
 
 ```
-cd ~/subt_ws/src/
+cd ~/subt_ws/src/subt
+git pull
+git checkout breadcrumb_models_caguero
+cd ..
 git clone https://github.com/osrf/ros_ign.git
 git checkout melodic
 ```
