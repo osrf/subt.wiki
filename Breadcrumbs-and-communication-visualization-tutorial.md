@@ -65,7 +65,7 @@ cd ~/subt_ws/
 roslaunch subt_example teleop.launch
 ```
 
-Now, use the joystick to teleoperate the robot through the cave until you reach the first three way intersection:
+Now, use the joystick to teleoperate the robot through the cave until you reach the first three-way intersection:
 
 ![deploy_breadcrumb.png](images/deploy_breadcrumb.png)
 
