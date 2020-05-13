@@ -29,6 +29,8 @@ rm -rf build devel
 catkin_make install
 ```
 
+## Deploy a breadcrumb and visualize communications
+
 It's time to launch SubT spawning `X1` and `X2`. Note that we'll use `X1_SENSOR_CONFIG_7`, a configuration that adds breadcrumbs to `X1`. Open a new terminal and run:
 
 ```
