@@ -27,7 +27,7 @@ Docker has two available versions: Community Edition (CE) and Enterprise Edition
 
 1. Install Docker
 
-        sudo apt-get update && sudo apt-get install docker-ce=5:18.09.9~3-0~ubuntu-bionic docker-ce-cli=5:18.09.9~3-0~ubuntu-bionic
+        sudo apt-get update && sudo apt-get install docker-ce=5 docker-ce-cli=5
 
 1. Check your Docker installation:
 
