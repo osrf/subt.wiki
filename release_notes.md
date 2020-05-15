@@ -1,3 +1,17 @@
+### **2020-05-15**
+
+* [Add optical frame publisher](https://github.com/osrf/subt/pull/413)
+* [Reduce /<robot_name>/pose topic bandwidth](https://github.com/osrf/subt/pull/402)
+* [Battery Plugin freezes Joints](https://github.com/ignitionrobotics/ign-gazebo/pull/120)
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-a0dcf142c7b090817d6d423c7d042abe239be865e37b3d255a5d637f8501a942?context=repo)
+    * DIGEST:sha256:a0dcf142c7b090817d6d423c7d042abe239be865e37b3d255a5d637f8501a942
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-8be1f8cda6d228232553f606c3632dd6238a151b445ccb58feccc0f3539fbe15?context=repo)
+    * DIGEST:sha256:8be1f8cda6d228232553f606c3632dd6238a151b445ccb58feccc0f3539fbe15
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-e7fe0a55dc6ce3d03f3092a56aaac352c1973a66d8edfa36a434705aff2b3d6e?context=repo)
+    * DIGEST:sha256:e7fe0a55dc6ce3d03f3092a56aaac352c1973a66d8edfa36a434705aff2b3d6e
+
 ### **2020-05-06**
 
 * Fixed [holes in the Cave staging area](https://github.com/osrf/subt/issues/408).
