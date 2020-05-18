@@ -16,7 +16,7 @@ You can deploy a simulation on Cloudsim with a Team Base Station by adding `-F r
 curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Cave Qualification" -F robot_name="teambase" -F robot_type="teambase" -F robot_image="YOUR_TEAMBASE_IMAGE" --header "Private-Token: YOUR_ACCESS_TOKEN"
 ```
 
-[Click here](https://github.com/osrf/subt/wiki/Cloudsim%20Submission) for more information on using the [REST interface](https://github.com/osrf/subt/wiki/Cloudsim%20Submission).
+[Click here](https://github.com/osrf/subt/wiki/Cloudsim%20Submission#rest-interface-submission) for more information on using the [REST interface](https://github.com/osrf/subt/wiki/Cloudsim%20Submission#rest-interface-submission).
  
 # Cloudsim deployment via the SubT Portal
 
