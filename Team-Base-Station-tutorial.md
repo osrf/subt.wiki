@@ -1,3 +1,5 @@
+**These features are coming soon**
+
 A single zero cost and immobile Team Base Station can be deployed along with your robots. You may find the Team Base Station useful for robot coordination, reporting artifacts, and logging.
 
 # Local development
