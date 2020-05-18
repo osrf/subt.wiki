@@ -17,3 +17,5 @@
 1. [Battery Model](https://github.com/osrf/subt/wiki/Battery%20Model%20Tutorial): Description of how batteries are modeled in the SubT Simulator.
 
 1. [Breadcrumbs and communication visualization](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial): Step-by-step guide on how to deploy breadcrumbs and visualize their impact in the communications.
+
+1. [Team Base Station](https://github.com/osrf/subt/wiki/Team-Base-Station-tutorial): How to use a Team Base Station in order to have a stationary model for compute and communication in the staging area.
