@@ -1,10 +1,10 @@
-As described in the [API documentation](https://github.com/osrf/subt/wiki/API#breadcrumbs), breadcrumbs can be deployed to extend the communication range of your team. In this tutorial, we'll guide you through the process of deploying a breadcrumb and visualizing its impact on the communications.
+As described in the [API documentation](https://github.com/osrf/subt/wiki/API#breadcrumbs), breadcrumbs can be deployed to extend the communication range of your team. In this tutorial, we'll guide you through the process of deploying a breadcrumb and visualizing its impact on communications.
 
 ## Requirements
 
 We assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup). We'll follow the previous tutorial except that we'll use a custom `breadcrumb_models_caguero` branch to visualize the communications in Gazebo.
 
-We'll need to teleoperate a robot, make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial.
+We'll need to teleoperate a robot; make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial.
 
 In order to enable the communication visualization tool we need to install Ignition Citadel, as this feature is only available in Ignition Gazebo 3.X . We will also install the ROS teleop-twist-keyboard package to move a robot.
 
@@ -26,7 +26,7 @@ cd ros_ign
 git checkout melodic
 ```
 
-Now, let's recompile SubT and the `ign_ros` with Ignition Citadel:
+Now, let's recompile SubT and `ign_ros` with Ignition Citadel:
 
 ```
 . /opt/ros/melodic/setup.bash
@@ -53,7 +53,7 @@ cd ~/subt_ws/
 ign service -s /subt/comms_model/visualize --reqtype ignition.msgs.StringMsg --reptype ignition.msgs.Boolean --timeout 10000 --req 'data: "X2"'
 ```
 
-Zoom out the scene to visualize a bigger part of the cave, and you should observe something similar to the next picture:
+Zoom out of the scene to visualize a bigger part of the cave. You should observe something similar to the next picture:
 
 ![before_breadcrumb.png](images/before_breadcrumb.png)
 
@@ -79,7 +79,7 @@ cd ~/subt_ws/
 rostopic pub /X1/breadcrumb/deploy std_msgs/Empty "{}" --once
 ```
 
-You should observe a breadcrumb falling to the ground from the rear part of `X1`. Now, go back to your second terminal and run again the command that updates the communication visualizer:
+You should observe a breadcrumb falling to the ground from the rear part of `X1`. Now, go back to your second terminal and run the command that updates the communication visualizer again:
 
 ```
 ign service -s /subt/comms_model/visualize --reqtype ignition.msgs.StringMsg --reptype ignition.msgs.Boolean --timeout 10000 --req 'data: "X2"'
