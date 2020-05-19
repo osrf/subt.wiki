@@ -6,11 +6,12 @@ We assume that you installed SubT following the [Catkin workspace installation](
 
 We'll need to teleoperate a robot, make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial.
 
-In order to enable the communication visualization tool we need to install Ignition Citadel, as this feature is only available in Ignition Gazebo 3.X .
+In order to enable the communication visualization tool we need to install Ignition Citadel, as this feature is only available in Ignition Gazebo 3.X . We will also install the ROS teleop-twist-keyboard package to move a robot.
 
 ```
 sudo apt remove ignition-blueprint
 sudo apt install ignition-citadel
+sudo apt-get install ros-melodic-teleop-twist-keyboard 
 ```
 
 We'll also need to make sure that the `ign_ros` bridge is linked against the Ignition Transport installed in Citadel, so we'll compile the bridge from source:
@@ -21,6 +22,7 @@ git pull
 git checkout breadcrumb_models_caguero
 cd ..
 git clone https://github.com/osrf/ros_ign.git
+cd ros_ign
 git checkout melodic
 ```
 
@@ -62,10 +64,10 @@ Open a new terminal and type:
 ```
 cd ~/subt_ws/
 . install/setup.bash
-roslaunch subt_example teleop.launch
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py /cmd_vel:=/X1/cmd_vel
 ```
 
-Now, use the joystick to teleoperate the robot through the cave until you reach the first three-way intersection:
+Now, use the keyboard to teleoperate the robot through the cave until you reach the first three-way intersection:
 
 ![deploy_breadcrumb.png](images/deploy_breadcrumb.png)
 
