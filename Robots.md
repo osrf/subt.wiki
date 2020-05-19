@@ -1,8 +1,10 @@
-Four robot platforms are available at the time of the SubT kickoff in September 2018. The number of available robots will grow over time. Two of these four robots are skid-steer UGVs and the remaining two are UAVs.
+Five robot platforms are available, and more will be added over time. Three of these four robots are skid-steer UGVs and the remaining two are UAVs.
 
-Each platform is available with 4 to 6 different sensor configurations. Notice that all the configurations have a Gas detector; which returns true when the robot is in a room that is emitting gas.
+Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
-The credit value of each platform changes according to the sensor payloads present, as listed below.
+The SubT Credit cost of each platform changes according to the sensor payloads present, as listed below.
+
+(Coming soon) The X1 (large UGV) may carry an X3 (small UAV) for marsupial deployment. A marsupial's cost is the sum of the two chosen robot platforms.
 
 ## X1: Large skid-steer UGV
 
