@@ -148,7 +148,7 @@ A breadcrumb deployment can be requested by publishing a ROS message on topic `/
 
 Messages are delivered to the final destinations if source and destination are directly within communication range. If source and destination are not within direct communication range, but there's a path between the source and a sequence of one or more relays to the destination, the message will be delivered. Keep in mind that all the hops between source and the first relay, between intermediate relays, and between the last relay and the destination, need to be within communication range.
 
-# Marsupials (Coming Soon)
+# Marsupials
 
 A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument `marsupial#:=<parentRobotName>:<childRobotName>` where `parentRobotName` and `childRobotName` are names of robots specified using `robotName#`. Note that only X1 (large UGV) can be a marsupial parent, and only X3 (small UAV) can be a marsupial child. 
 
