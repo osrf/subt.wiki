@@ -138,15 +138,37 @@ string representing a unique identifier.
 
 # Breadcrumbs
 
-A breadcrumb is a device attached to a ground vehicle than can be dropped programmatically into the world.  The main and only goal of breadcrumbs are to extend the communication range among the team. In the SubT context, once a breadcrumb is deployed, it cannot move. It operates as a static network relay.
+A breadcrumb is a communications device attached to a ground vehicle than can be dropped into the world.  The goal of breadcrumbs is to extend the communication range among the team. In the SubT context, once a breadcrumb is deployed, it cannot move. It operates as a static network relay.
 
-A breadcrumb deployment can be requested by publishing a ROS message on topic `/<robot_name>/breadcrumb/deploy` (e.g.: `/X1/breadcrumb/deploy`). The type of the message is `std_msgs/Empty`. Note that there's a finite number of breadcrumbs that can be deployed per robot. Also, only ground vehicles are allowed to deploy breadcrumbs.
+A breadcrumb deployment can be requested by publishing a ROS message on topic `/<robot_name>/breadcrumb/deploy` (e.g.: `/X1/breadcrumb/deploy`). The type of the message is `std_msgs/Empty`. The ground vehicle configurations that include breadcrumbs, and the finite number available, are listed on the [Robots Wiki](https://github.com/osrf/subt/wiki/robots). 
 
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
 | `/<ROBOT_NAME>/breadcrumb/deploy` | Drop a breadcrumb | [std_msgs/Empty](http://docs.ros.org/api/std_msgs/html/msg/Empty.html) |
 
 Messages are delivered to the final destinations if source and destination are directly within communication range. If source and destination are not within direct communication range, but there's a path between the source and a sequence of one or more relays to the destination, the message will be delivered. Keep in mind that all the hops between source and the first relay, between intermediate relays, and between the last relay and the destination, need to be within communication range.
+
+# Marsupials (Coming Soon)
+
+A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument `marsupial#:=<parentRobotName>:<childRobotName>` where `parentRobotName` and `childRobotName` are names of robots specified using `robotName#`. Note that only X1 (large UGV) can be a marsupial parent, and only X3 (small UAV) can be a marsupial child. 
+
+A marsupial detachment can be requested by publishing a ROS message on topic `/<childRobotName>/detach` (e.g.: `/Xb/detach`). The type of the message is `std_msgs/Empty`. 
+
+| ROS Topic               | Description          | Message type |
+|-------------------------|----------------------|--------------|
+| `/<CHILD_ROBOT_NAME>/detach` | Detach from a marsupial parent | [std_msgs/Empty](http://docs.ros.org/api/std_msgs/html/msg/Empty.html) |
+
+This example spawns two marsupials:
+
+```
+ign launch -v 4 cave_circuit.ign  robotName1:=Xa robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=Xb robotConfig2:=X3_SENSOR_CONFIG_1 robotName3:=Xc robotConfig3:=X1_SENSOR_CONFIG_1 robotName4:=Xd robotConfig4:=X3_SENSOR_CONFIG_1 marsupial1:=Xa:Xb marsupial2:=Xc:Xd`
+```
+
+To detach Xb, run:
+
+```
+rostopic pub /Xb/detach std_msgs/Empty "{}"
+```
 
 # Artifacts
 
