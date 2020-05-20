@@ -1,3 +1,5 @@
+**These features are coming soon.**
+
 As described in the [API documentation](https://github.com/osrf/subt/wiki/API#breadcrumbs), breadcrumbs can be deployed to extend the communication range of your team. In this tutorial, we'll guide you through the process of deploying a breadcrumb and visualizing its impact on communications.
 
 ## Requirements
