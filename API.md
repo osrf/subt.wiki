@@ -138,6 +138,8 @@ string representing a unique identifier.
 
 # Breadcrumbs
 
+**This feature is coming soon.**
+
 A breadcrumb is a communications device attached to a ground vehicle than can be dropped into the world.  The goal of breadcrumbs is to extend the communication range among the team. In the SubT context, once a breadcrumb is deployed, it cannot move. It operates as a static network relay.
 
 A breadcrumb deployment can be requested by publishing a ROS message on topic `/<robot_name>/breadcrumb/deploy` (e.g.: `/X1/breadcrumb/deploy`). The type of the message is `std_msgs/Empty`. The ground vehicle configurations that include breadcrumbs, and the finite number available, are listed on the [Robots Wiki](https://github.com/osrf/subt/wiki/robots). 
@@ -149,6 +151,8 @@ A breadcrumb deployment can be requested by publishing a ROS message on topic `/
 Messages are delivered to the final destinations if source and destination are directly within communication range. If source and destination are not within direct communication range, but there's a path between the source and a sequence of one or more relays to the destination, the message will be delivered. Keep in mind that all the hops between source and the first relay, between intermediate relays, and between the last relay and the destination, need to be within communication range.
 
 # Marsupials
+
+**This feature is coming soon.**
 
 A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument `marsupial#:=<parentRobotName>:<childRobotName>` where `parentRobotName` and `childRobotName` are names of robots specified using `robotName#`. Note that only X1 (large UGV) can be a marsupial parent, and only X3 (small UAV) can be a marsupial child. 
 
