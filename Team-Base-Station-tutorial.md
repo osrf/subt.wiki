@@ -22,4 +22,4 @@ curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F n
  
 # Cloudsim deployment via the SubT Portal
 
-Coming soon.
+You can deploy a simulation on Cloudsim with a Team Base Station by adding the Docker Image URL into the text field labeled "Team Base Station Docker Image URL". If this optional text field is filled, the simulation instance will include a Team Base Station with the name `teambase`. If the URL is left blank, no Team Base Station will be instantiated in the submission.
