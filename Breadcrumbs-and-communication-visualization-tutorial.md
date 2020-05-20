@@ -2,7 +2,7 @@ As described in the [API documentation](https://github.com/osrf/subt/wiki/API#br
 
 ## Requirements
 
-We assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup). We'll follow the previous tutorial except that we'll use a custom `breadcrumb_models_caguero` branch to visualize the communications in Gazebo.
+We assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup). We'll follow the previous tutorial except that we'll use the [citadel](https://github.com/osrf/subt/tree/citadel) branch to visualize the communications in Gazebo.
 
 We'll need to teleoperate a robot; make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial.
 
@@ -19,7 +19,7 @@ We'll also need to make sure that the `ign_ros` bridge is linked against the Ign
 ```
 cd ~/subt_ws/src/subt
 git pull
-git checkout breadcrumb_models_caguero
+git checkout citadel
 cd ..
 git clone https://github.com/osrf/ros_ign.git
 cd ros_ign
