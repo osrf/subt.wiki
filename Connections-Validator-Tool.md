@@ -16,7 +16,7 @@ If you installed the SubT Simulator as a [docker image](https://github.com/osrf/
       ./run.bash osrf/subt-virtual-testbed validate_connections.ign worldName:=[e.g. urban_qual or tunnel_circuit_practice_01]
 
 ``` 
-   The above launches the world with a marker, a spotlight, and two camera displays (as shown below); which can be moved to various artifacts.
+   The above launches the world with a marker, a spotlight, and two camera displays (as shown below); which can be moved to various connections.
 
 ![connection_validator_two_image_displays.png](https://github.com/osrf/subt/wiki/images/connection_validator_two_image_displays.png)
 
@@ -54,6 +54,4 @@ If you are running the SubT Simulator inside a docker container, then run these 
       ign service -s /connection/next --reqtype ignition.msgs.StringMsg --reptype ignition.msgs.StringMsg --timeout 1000 --req 'data: ""'
 ```
 
-![found_backpack.png](https://github.com/osrf/subt/wiki/images/found_backpack.png)
-
-![found_randy.png](https://github.com/osrf/subt/wiki/images/found_randy.png)
+![atconnection.png](https://github.com/osrf/subt/wiki/images/atconnection.png)
