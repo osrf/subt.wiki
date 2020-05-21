@@ -92,3 +92,18 @@ You should see something similar to the next picture:
 ![after_breadcrumb.png](images/after_breadcrumb.png)
 
 Notice that what we're visualizing is the communication range from `X2`, that is still at the starting area. You'll see that there are new colored sections, showing that the communication range has been extended.
+
+# Return to Blueprint
+
+Follow these steps to return back to Ignition Blueprint.
+
+```
+sudo apt remove ignition-citadel
+sudo apt install ignition-blueprint
+cd ~/subt_ws/src/subt
+git checkout master
+cd ~/subt_ws/
+. /opt/ros/melodic/setup.bash
+rm -rf build devel install
+catkin_make install
+```
