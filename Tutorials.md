@@ -10,6 +10,8 @@
 
 1. [Artifacts Validator Tool](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool): Tutorial for a tool to find and visualize artifacts in the practice worlds.
 
+1. [Connections Validator Tool](https://github.com/osrf/subt/wiki/Connections%20Validator%20Tool): Tutorial for a tool to find and visualize connections in the practice worlds in order to find gaps.
+
 1. [Model Submission Process](https://github.com/osrf/subt/wiki/Model%20Submission%20Process): Step-by-step guide on how to submit a robot model to request addition to the SubT Tech Repo.
 
 1. [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide): Step-by-step guide on how to convert Gazebo9 models into a format that is compatible with Ignition Gazebo.
