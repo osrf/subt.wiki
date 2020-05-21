@@ -18,7 +18,7 @@ If you installed the SubT Simulator as a [docker image](https://github.com/osrf/
 ``` 
    The above launches the world with a marker, a spotlight, and two camera displays (as shown below); which can be moved to various artifacts.
 
-![validator_two_image_displays.png](https://github.com/osrf/subt/wiki/images/validator_two_image_displays.png)
+![connection_validator_two_image_displays.png](https://github.com/osrf/subt/wiki/images/connection_validator_two_image_displays.png)
 
 2. Open another terminal and run these commands:
 
