@@ -93,9 +93,9 @@ You should see something similar to the next picture:
 
 Notice that what we're visualizing is the communication range from `X2`, that is still at the starting area. You'll see that there are new colored sections, showing that the communication range has been extended.
 
-# Return to Blueprint
+## Return to Blueprint
 
-Follow these steps to return back to Ignition Blueprint.
+Follow these steps in a new terminal to return back to Ignition Blueprint.
 
 ```
 sudo apt remove ignition-citadel
