@@ -4,7 +4,7 @@ Each platform is available with different payload configurations. See the [API](
 
 The SubT Credit cost of each platform changes according to the sensor payloads present, as listed below.
 
-(Coming soon) The X1 (large UGV) may carry an X3 (small UAV) for marsupial deployment. A marsupial's cost is the sum of the two chosen robot platforms.
+The X1 (large UGV) may carry an X3 (small UAV) for marsupial deployment. A marsupial's cost is the sum of the two chosen robot platforms.
 
 ## X1: Large skid-steer UGV
 
@@ -18,8 +18,8 @@ The SubT Credit cost of each platform changes according to the sensor payloads p
 | [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%204)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 0 | 370 |
 | [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%205)       | HD camera             | HD camera            | IMU        | Gas detector |                    |              | 0 | 290 |
 | [#6](https://subtchallenge.world/openrobotics/fuel/models/X1%20CONFIG%206)       | 3D long range (300m) lidar   |  HD camera         | IMU        | Gas detector |         Front point lidar (40m)           |       Rear point lidar (40m)       | 0 | 380 |
-| Coming soon: [#7](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 12 | 420 |
-| Coming soon: [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%208)       | 3D medium range (100m) lidar | QVGA camera   | IMU        | Gas detector |                    |              | 12 | 370 |
+| [#7](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 12 | 420 |
+| [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%208)       | 3D medium range (100m) lidar | QVGA camera   | IMU        | Gas detector |                    |              | 12 | 370 |
 
 ## EXPLORER_X1: Large skid-steer UGV
 
@@ -28,7 +28,7 @@ The SubT Credit cost of each platform changes according to the sensor payloads p
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
 |[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 390 |
-| Coming soon:[#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 440 |
+| [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 440 |
 
 ## HUSKY: Large skid-steer UGV
 
@@ -37,7 +37,7 @@ The SubT Credit cost of each platform changes according to the sensor payloads p
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 0 | 335  |
-| Coming soon: [#2](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 12 | 385  |
+| [#2](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 12 | 385  |
 
 ## X2: Small skid-steer UGV
 
@@ -52,8 +52,8 @@ The SubT Credit cost of each platform changes according to the sensor payloads p
 | [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%205)       | HD camera             | HD camera            | IMU        | Gas detector |                    |              | 0 | 170  |
 | [#6](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%206)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 0 | 250  |
 | [#7](https://subtchallenge.world/openrobotics/fuel/models/X2%20CONFIG%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |           Front point lidar (40m)         |       Rear point lidar (40m)       | 0 | 260  |
-| Coming soon: [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%208)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 6 | 275  |
-| Coming soon: [#9](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%209)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 6 | 205  |
+| [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%208)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 6 | 275  |
+| [#9](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%209)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 6 | 205  |
 
 ## ROBOTIKA_X2: Small skid-steer UGV
 
