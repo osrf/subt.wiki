@@ -2,7 +2,7 @@
 
 A single zero cost and immobile Team Base Station can be deployed along with your robots. You may find the Team Base Station useful for robot coordination, reporting artifacts, and logging.
 
-# Local development
+# Local deployment
 
 A Team Base Station is specified on the command line using `robotNameN:=teambase robotConfigN:=teambase`. For example, if you want your first robot to be a Team Base Station then you could launch the `simple_cave_01` world using:
 
