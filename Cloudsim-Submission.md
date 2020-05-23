@@ -81,7 +81,38 @@ A competitor can submit a solution through a REST interface. This option bypasse
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
     * TEAM_NAME: This is the name of your team. This is equivalent to the "Owner" field on the web interface.
-    * CIRCUIT_EVENT: This is the name of the event, and is equivalent to the `Circuit` field on the web interface.
+    * CIRCUIT_EVENT: This is the name of the event, and is equivalent to the `Circuit` field on the web interface. The possible values include:
+        * "Virtual Stix"
+        * "Tunnel Circuit"
+        * "Tunnel Practice 1"
+        * "Tunnel Practice 2"
+        * "Tunnel Practice 3"
+        * "Simple Tunnel 1"
+        * "Simple Tunnel 2"
+        * "Simple Tunnel 3"
+        * "Urban Qualification"
+        * "Urban Simple 1"
+        * "Urban Simple 2"
+        * "Urban Simple 3"
+        * "Urban Practice 1"
+        * "Urban Practice 2"
+        * "Urban Practice 3"
+        * "Urban Circuit"
+        * "Urban Circuit World 1"
+        * "Urban Circuit World 2"
+        * "Urban Circuit World 3"
+        * "Urban Circuit World 4"
+        * "Urban Circuit World 5"
+        * "Urban Circuit World 6"
+        * "Urban Circuit World 7"
+        * "Urban Circuit World 8"
+        * "Cave Simple 1"
+        * "Cave Simple 2"
+        * "Cave Simple 3"
+        * "Cave Qualification"
+        * "Cave Practice 1"
+        * "Cave Practice 2"
+        * "Cave Practice 3"
     * ROBOT_NAME: Name of your first robot. This is equivalent to the `Robot Name` field on the web interface.
     * ROBOT_TYPE: Sensor configuration for your first robot. This is equivalent to the `Robot Type` field of the web interface.
     * ROBOT_IMAGE: Docker image URI. This is equivalent to the `Docker Image URL` on the web interface.
