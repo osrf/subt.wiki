@@ -76,22 +76,23 @@ A competitor can submit a solution through a REST interface. This option bypasse
 1. Submit a solution using `curl` and your personal access token.
 
     ```
-    curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" --header "Private-Token: ACCESS_TOKEN"
+    curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
     ```
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
     * TEAM_NAME: This is the name of your team. This is equivalent to the "Owner" field on the web interface.
     * CIRCUIT_EVENT: This is the name of the event, and is equivalent to the `Circuit` field on the web interface.
     * ROBOT_NAME: Name of your first robot. This is equivalent to the `Robot Name` field on the web interface.
-    * ROBOT_CONFIG: Sensor configuration for your first robot. This is equivalent to the `Robot Type` field of the web interface.
-    * ROBOT_IMAGE: Docker image URI. This is equivalent to the `Docker Image URL` on the web iterface.
+    * ROBOT_TYPE: Sensor configuration for your first robot. This is equivalent to the `Robot Type` field of the web interface.
+    * ROBOT_IMAGE: Docker image URI. This is equivalent to the `Docker Image URL` on the web interface.
+    * MARSUPIAL: The names of the parent and child robots, separated by a colon, that form a marsupial vehicle.
 
     The `ROBOT_NAME`, `ROBOT_CONFIG`, and `ROBOT_IMAGE` fields can be repeated multiple times, once for each robot in your team. 
 
     **Example Submission**
 
     ```
-    curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" --header "Private-Token: abcde.efghijk"
+    curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
     ```
 
 ## Troubleshooting
