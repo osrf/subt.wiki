@@ -1,3 +1,21 @@
+### **2020-05-25**
+
+* Added three Cave Circuit practice worlds:
+    1. [cave_circuit_practice_01](https://github.com/osrf/subt/blob/master/subt_ign/worlds/cave_circuit_practice_01.sdf)
+    2. [cave_circuit_practice_02](https://github.com/osrf/subt/blob/master/subt_ign/worlds/cave_circuit_practice_02.sdf)
+    3. [cave_circuit_practice_03](https://github.com/osrf/subt/blob/master/subt_ign/worlds/cave_circuit_practice_03.sdf)
+* Added support for [marsupial vehicles](https://github.com/osrf/subt/wiki/Marsupial-tutorial).
+* Added support for [Team Base Station](https://github.com/osrf/subt/wiki/Team-Base-Station-tutorial)
+* Added support for [Communication Breadcrumbs](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial)
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-c0b0d7ab9cb027f6ef60de485237b063b2b918437cb9503ba61f67a9fcf08e42?context=repo)
+    * DIGEST:sha256:c0b0d7ab9cb027f6ef60de485237b063b2b918437cb9503ba61f67a9fcf08e42
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-0229a355113a5834fdb4632db94867a2cb67cd100e58cc9b8ddb67501ca82c58?context=repo)
+    * DIGEST:sha256:0229a355113a5834fdb4632db94867a2cb67cd100e58cc9b8ddb67501ca82c58
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-fa10b0b92dc2ca953e2c650c846e5bf7d05dc9f60663619711b374efffd39a71?context=repo)
+    * DIGEST:sha256:fa10b0b92dc2ca953e2c650c846e5bf7d05dc9f60663619711b374efffd39a71
+
 ### **2020-05-15**
 
 * [Add optical frame publisher](https://github.com/osrf/subt/pull/413)
