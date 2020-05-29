@@ -9,7 +9,7 @@ The X1 (large UGV) may carry an X3 (small UAV) for marsupial deployment. A marsu
 You can get a complete list of the models in the SubT Tech Repo using the following `curl` command:
 
 ```
-curl -k -X GET --url https://staging-fuel.ignitionrobotics.org/1.0/OpenRobotics/collections/SubT%20Tech%20Repo/models | python -m json.tool
+curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collections/SubT%20Tech%20Repo/models | python -m json.tool
 ```
 
 ## X1: Large skid-steer UGV
