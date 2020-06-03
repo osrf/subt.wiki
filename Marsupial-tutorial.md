@@ -1,4 +1,6 @@
-A marsupial vehicle consists of a parent mobile robot with a child quadcopter mounted on top. There are limited combinations of supported parent-child relationships, see the [robot list](https://github.com/osrf/subt/wiki/Robots).
+A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument marsupial#:=<parentRobotName>:<childRobotName> where parentRobotName and childRobotName are names of robots specified using robotName#. There are limited combinations of supported parent-child relationships, see the [robot list](https://github.com/osrf/subt/wiki/Robots).
+
+See the [API](https://github.com/osrf/subt/wiki/api#marsupials) for instructions on how to perform a marsupial detachment.
 
 # Local deployment
 
@@ -7,6 +9,7 @@ A marsupial vehicle can be defined by adding a `marsupialN=parent:child` paramet
 ```
 ign launch -v 4 cave_circuit.ign worldName:=simple_cave_01 robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=X3 robotConfig2:=X3_SENSOR_CONFIG_1 marsupial1:=X1:X3 
 ```
+
 # Cloudsim deployment via REST call
 
 In order to deploy a marsupial vehicle on Cloudsim just add a `-F marsupial="parent:child"` to your `curl` command. More information is available [here](https://github.com/osrf/subt/wiki/Cloudsim%20Submission).
