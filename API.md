@@ -150,7 +150,7 @@ Messages are delivered to the final destinations if source and destination are d
 
 # Marsupials
 
-A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument `marsupial#:=<parentRobotName>:<childRobotName>` where `parentRobotName` and `childRobotName` are names of robots specified using `robotName#`. Note that only X1 (large UGV) can be a marsupial parent, and only X3 (small UAV) can be a marsupial child. 
+Refer to the [Marsupial Tutorial](https://github.com/osrf/subt/wiki/Marsupial-tutorial) for information about marsupial vehicles.
 
 A marsupial detachment can be requested by publishing a ROS message on topic `/<childRobotName>/detach` (e.g.: `/Xb/detach`). The type of the message is `std_msgs/Empty`. 
 
