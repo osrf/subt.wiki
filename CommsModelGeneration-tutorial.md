@@ -1,4 +1,4 @@
-This tutorial explains how to generate required communication model support files for a SubT world.
+This tutorial explains how to generate required communication model support files for a SubT world and generate levels.
 
 A SubT world has three main components:
  * An SDF file (`world.sdf`), which is an XML file that Ignition uses to load assets.
