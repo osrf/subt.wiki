@@ -11,44 +11,44 @@ This two step process supports attachment of multiple triggers to a single box d
 Paste the following snippet into your SDF world to get started with trigger placement.
 
 ```
-    <model name="performer_detector_1">
-      <static>true</static>
-      <pose>0 0 0 0 0 0</pose>
-      <link name='body'>
-        <visual name="v1">
-          <transparency>1.0</transparency>
-          <geometry>
-            <box>
-              <size>20 30 10</size>
-            </box>
-          </geometry>
-        </visual>
-        <material>
-          <ambient>0.0 1.0 0.0 1</ambient>
-          <diffuse>0.0 1.0 0.0 1</diffuse>
-          <specular>0.5 0.5 0.5 1</specular>
-        </material>
-        <cast_shadows>false</cast_shadows>
-      </link>
-      <plugin filename="libignition-gazebo-performer-detector-system.so"
-        name="ignition::gazebo::systems::PerformerDetector">
-        <topic>/subt_performer_detector</topic>
-        <geometry>
-          <box>
-            <size>20 30 10</size>
-          </box>
-        </geometry>
-      </plugin>
+<model name="performer_detector_1">
+  <static>true</static>
+  <pose>0 0 0 0 0 0</pose>
+  <link name='body'>
+    <visual name="v1">
+      <transparency>1.0</transparency>
+      <geometry>
+        <box>
+          <size>20 30 10</size>
+        </box>
+      </geometry>
+    </visual>
+    <material>
+      <ambient>0.0 1.0 0.0 1</ambient>
+      <diffuse>0.0 1.0 0.0 1</diffuse>
+      <specular>0.5 0.5 0.5 1</specular>
+    </material>
+    <cast_shadows>false</cast_shadows>
+  </link>
+  <plugin filename="libignition-gazebo-performer-detector-system.so"
+    name="ignition::gazebo::systems::PerformerDetector">
+    <topic>/subt_performer_detector</topic>
+    <geometry>
+      <box>
+        <size>20 30 10</size>
+      </box>
+    </geometry>
+  </plugin>
 
-      <!--TriggeredPublisher that publishes on the "deploy" topic of dynamic_rocks_1 when a performer enters the region defined in performer_detector_1-->
-      <plugin name="ignition::gazebo::systems::TriggeredPublisher" filename="libignition-gazebo-triggered-publisher-system.so">
-        <input type="ignition.msgs.Pose" topic="/subt_performer_detector">
-          <match field="header.data">{key: "frame_id" value: "performer_detector_1"}</match>
-          <match field="header.data">{key: "state" value: "1"}</match>
-        </input>
-        <output type="ignition.msgs.Empty" topic="/model/dynamic_rocks_1/breadcrumbs/Rock/deploy"/>
-      </plugin>
-    </model>
+  <!--TriggeredPublisher that publishes on the "deploy" topic of dynamic_rocks_1 when a performer enters the region defined in performer_detector_1-->
+  <plugin name="ignition::gazebo::systems::TriggeredPublisher" filename="libignition-gazebo-triggered-publisher-system.so">
+    <input type="ignition.msgs.Pose" topic="/subt_performer_detector">
+      <match field="header.data">{key: "frame_id" value: "performer_detector_1"}</match>
+      <match field="header.data">{key: "state" value: "1"}</match>
+    </input>
+    <output type="ignition.msgs.Empty" topic="/model/dynamic_rocks_1/breadcrumbs/Rock/deploy"/>
+ </plugin>
+</model>
 ```
 
 Next, modify the `<pose>` and `<box><size>` of the `performer_detector_1` model. You can use the `Entity Tree`, `Transform Control`, and `Component Inspector` GUI plugins to aid in the placement of the `performer_detector_1` model.
