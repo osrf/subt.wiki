@@ -1,12 +1,12 @@
-A rock fall consists of a trigger mechanism and dynamic rocks. The trigger mechanism determines when the rocks should fall and the dynamic rocks are a collection of various rocks sizes that spawn into existence in response to a trigger event.
+A rock fall consists of a trigger mechanism and dynamic rocks. The trigger mechanism determines when the rock fall occurs and the dynamic rocks are a collection of rocks sizes that spawn into existence in response to a trigger event.
 
-This tutorial will walk through the process of creating a new rock fall by first placing the trigger and then choosing and placing the dynamic rocks.
+This tutorial will walk through the process of creating a new rock fall by placing the trigger, and choosing and placing the dynamic rocks, and then testing.
 
 # Trigger Placement
 
-A trigger is an SDF model that consists of a box detector and a triggered publisher. The box detector defines a 3D region which monitors for the presence of a robot. The box detector send a message on a topic when a robot enters or leaves the region. The triggered publisher listens to the messages sent by the box detector, and sends a new message on a different topic when the box detector messages matches a criteria.
+A trigger is an SDF model that consists of a box detector and a triggered publisher. The box detector defines a 3D region in which the presence of a robot is monitored. The box detector sends a message on a topic when a robot enters or leaves the region. The triggered publisher listens to the messages sent by the box detector and sends a new message on a different topic when a box detector message matches a set of criteria.
 
-This two step process supports attachment of multiple triggers to a single box detector. In this tutorial we will attach together one box detector and one triggered publisher.
+This two step process supports attachment of multiple triggers to a single box detector, and allows all box detector to publish on a common topic. In this tutorial we will attach together one box detector and one triggered publisher.
 
 Paste the following snippet into your SDF world to get started with trigger placement.
 
@@ -58,7 +58,7 @@ Take note of the following lines in the above snippet:
 1. `<topic>/subt_performer_detector</topic>` : This is the topic on which the box detector publishes messages.
 2. `<input type="ignition.msgs.Pose" topic="/subt_performer_detector">` : This is the message type and topic that the triggered publisher subscribes to.
 3. `<match field="header.data">{key: "frame_id" value: "performer_detector_1"}</match>
-    <match field="header.data">{key: "state" value: "1"}</match>` : This is matching criteria used by the triggered publisher for incoming messages.
+    <match field="header.data">{key: "state" value: "1"}</match>` : This is the matching criteria used by the triggered publisher for incoming messages.
 4. `<output type="ignition.msgs.Empty" topic="/model/dynamic_rocks_1/breadcrumbs/Rock/deploy"/>` : This is the message type and topic on which the triggered publisher publishes when the matching criteria is met.
 
 # Dynamic rock placement
@@ -83,5 +83,11 @@ Finally, adjust the pose of the rock model using the GUI Transform Control plugi
 
 # Test
 
-Test out your rock fall by driving a robot through the trigger area. 
+Test out your rock fall by driving a robot through the trigger area.
+
+You can also manually trigger the rock fall from the command line using:
+
+```
+ign topic -t /model/dynamic_rocks_1/breadcrumbs/Rock/deploy -m ignition.msgs.Empty -p 'unused: true'
+```
 
