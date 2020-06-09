@@ -26,4 +26,4 @@
 
 1. [Rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial): How to place rock falls for Cave Circuit worlds.
 
-1. [Communication Model Generation](https://github.com/osrf/subt/wiki/CommsModelGeneration-tutorial): How to generate communication model support files for a SubT world along with levels.
+1. [World Creation](https://github.com/osrf/subt/wiki/World-Creation-Tutorial): How to create a world for SubT, including communication model support files and level generation.
