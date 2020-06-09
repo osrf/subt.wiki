@@ -1,0 +1,140 @@
+This tutorial explains how to generate required support files for a SubT world.
+
+A SubT world has three main components:
+ * An SDF file (`world.sdf`), which is an XML file that Ignition uses to load assets.
+ * A graphviz dot file (`world.dot`), which describes the connectivity of the environment.
+ * A visibility `dat` file (`world.dat`), which describes the comms model of the environment.
+
+All three files must be present for the SubT Simulator to simulate the world.
+
+# Requirements
+
+In order to maximize compatibility, it is necessary for the SDF world to follow certain guidelines.
+
+* The staging area must be located at the world origin, which may require offsetting the remainder of the world tiles.
+  The base station and artifact origin fiducial should be placed based on the staging area being located at the origin.
+
+```
+    <!-- The staging area -->
+    <include>
+      <static>true</static>
+      <name>staging_area</name>
+      <pose>0 0 0 0 0 0</pose>
+      <uri>https://fuel.ignitionrobotics.org/1.0/openrobotics/models/Cave Starting Area Type B</uri>
+    </include>
+
+    <!-- The base station -->
+    <include>
+      <static>true</static>
+      <name>base_station</name>
+      <pose>-8 0 0 0 0 -1.5708</pose>
+      <uri>https://fuel.ignitionrobotics.org/1.0/openrobotics/models/Base Station</uri>
+    </include>
+
+    <!-- Fiducial marking the origin for artifacts reports -->
+    <include>
+      <name>artifact_origin</name>
+      <pose>10.0 0.0 0.0 0 0 0</pose>
+      <uri>https://fuel.ignitionrobotics.org/1.0/openrobotics/models/Fiducial</uri>
+    </include>
+```
+
+* The world name in the `.sdf` file should match the filename.
+* World tiles follow the naming convention `tile_N`, starting at index 1.
+* World tile caps follow the naming convention `cap_N`, starting at index 1.
+
+# Generating the `.dot` file
+
+The first step is to generate the connectivity data for the `.sdf` file.
+
+This is accomplished by using the included `dot_generator` tool:
+
+```
+cd ~/subt_ws/
+source ~/subt_ws/install/setup.bash
+rosrun subt_ign dot_generator ~/subt_ws/src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf
+```
+
+The corresponding connections will be output to the console, where they can be visually inspected and then copied into a corresponding `.dot` file.
+The output can also be redirected to write the `.dot` file directly via.:
+
+```
+cd ~/subt_ws/
+source ~/subt_ws/install/setup.bash
+rosrun subt_ign dot_generator ./src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf > \
+                              ./src/subt/subt_ign/worlds/cave_circuit_practice_01.dot
+```
+
+## Verifying the `.dot` file
+
+In the world, each tile should either be connected to an adjacent tile, or have a cap placed on it. Tile connectivity can be verified by utilizing the [Connections Validator Tool](https://github.com/osrf/subt/wiki/Connections%20Validator%20Tool). Tile connectivity can also be verified without starting the simulator by using:
+
+```
+  cd ~/subt_ws/
+  source ~/subt_ws/install/setup.bash
+
+  # Run a non-GUI version of the connection validator
+  ./devel/lib/subt_ign/TEST_ConnectionValidator cave_circuit_practice_01
+```
+
+If there are any issues in the world, they will be reported as follows:
+
+```
+[ConnectionValidatorPrivate.cc:105] Parsing [/home/developer/subt_ws/install/share/subt_ign/worlds/cave_circuit_practice_01.sdf]
+[Dbg] [ConnectionValidatorPrivate.cc:127] Parsing [/home/developer/subt_ws/install/share/subt_ign/worlds/cave_circuit_practice_01.dot]
+[Wrn] [ConnectionHelper.cc:289] Failed to connect: Cave 4 Way 01 Type A Cave U Turn 01 Type A
+[Wrn] [ConnectionHelper.cc:289] Failed to connect: Cave 4 Way 01 Type A Cave 3 Way 01 Type A
+[Wrn] [ConnectionHelper.cc:289] Failed to connect: Cave 4 Way 01 Type A Cave Corner 02 Type A
+[Dbg] [ConnectionValidatorPrivate.cc:315] Populated 64/67
+[Dbg] [ConnectionValidatorPrivate.cc:340] tile_21 1/2 (Cave U Turn 01 Type A)
+[Dbg] [ConnectionValidatorPrivate.cc:340] tile_22 2/3 (Cave 3 Way 01 Type A)
+[Dbg] [ConnectionValidatorPrivate.cc:340] tile_28 1/2 (Cave Corner 02 Type A)
+[Dbg] [ConnectionValidatorPrivate.cc:332] Found cap!
+[Dbg] [ConnectionValidatorPrivate.cc:340] tile_5 0/4 (Cave 4 Way 01 Type A)
+[Dbg] [ConnectionValidatorPrivate.cc:332] Found cap!
+[Dbg] [ConnectionValidatorPrivate.cc:332] Found cap!
+```
+
+In the above example, we can see several tiles that have failed to connect, along with the corresponding types and number of valid connections.  These need to be resolved before we can move forward in the generation process.
+
+In general, these errors will appear in the cases where:
+
+1. There is a tile that is not connected to anything.
+2. There is a tile that is incorrectly rotated, so it no longer makes connection.
+3. There is a failure to account for elevation change between tiles.
+4. There are tile connection points that do not have caps on them.
+
+This process may be iterative and require adjusting the `.sdf` and `.dot` files and inspecting the results with both the command line and GUI applications until the world is corrected.
+
+# Generating the `.dat` file
+
+Once the `.sdf` and `.dot` files are generated with correct connectivity, the visibility tables can be generated.
+
+This is accomplished by utilizing the `visibility.ign` launch file:
+
+```
+ign launch visibility.ign worldName:=cave_circuit_practice_01
+```
+
+The visibility table may take several minutes to generate, so grab a warm beverage.
+
+Once it is completed, move the output file to be in the same directory as the `.sdf` and `.dot` files.
+
+The results may also be verified by following the [Breadcrumbs and communication visualization](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial) tutorial.
+
+# Generating levels
+
+In order to improve simulator performance in large worlds, it may be necessary to generate
+levels, which allow parts of the environment to be loaded and unloaded based on the location
+of the robots.  This is accomplished via a separate generation stage:
+
+```
+  cd ~/subt_ws/
+  source ~/subt_ws/install/setup.bash
+  ./devel/lib/subt_ign/level_generator \
+      ~/subt_ws/src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf \
+      50 50 50 10 \
+      ~/subt_ws/src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf
+```
+
+The arguments to the level generator define the size in x, y, z of the level bounding boxes, as well as the size of the buffer for loading and unloading levels.  These may vary based on the size of the environment and the size of the tiles used.
