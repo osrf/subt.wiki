@@ -25,3 +25,5 @@
 1. [Marsupial vehicles](https://github.com/osrf/subt/wiki/Marsupial-tutorial): How to use marsupial vehicles, where a quad-copter is mounted on top of a mobile base.
 
 1. [Rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial): How to place rock falls for Cave Circuit worlds.
+
+1. [Communication Model Generation](https://github.com/osrf/subt/wiki/CommsModelGeneration-tutorial): How to generate communication model support files for a SubT world.
