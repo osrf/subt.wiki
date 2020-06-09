@@ -97,6 +97,7 @@ Follow these steps in a new terminal to return back to Ignition Blueprint.
 
 ```
 sudo apt remove ignition-citadel
+sudo apt autoremove
 sudo apt install ignition-blueprint
 cd ~/subt_ws/src/subt
 git checkout master
