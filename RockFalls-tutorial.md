@@ -65,9 +65,10 @@ Take note of the following lines in the above snippet:
 
 First, choose the size of the rock fall from the following options:
 
-1. [Large](https://subtchallenge.world/OpenRobotics/fuel/models/Large%20Rock%20Fall)
-2. [Medium](https://subtchallenge.world/OpenRobotics/fuel/models/Medium%20Rock%20Fall)
-3. [Small](https://subtchallenge.world/OpenRobotics/fuel/models/Small%20Rock%20Fall)
+1. [Large](https://subtchallenge.world/OpenRobotics/fuel/models/Large%20Rock%20Fall). This rock fall can occur once.
+2. [Medium](https://subtchallenge.world/OpenRobotics/fuel/models/Medium%20Rock%20Fall). This rock fall can occur 5 times.
+3. [Medium 3](https://subtchallenge.world/OpenRobotics/fuel/models/Medium%20Rock%20Fall%203). This rock fall can occur 3 times.
+4. [Small](https://subtchallenge.world/OpenRobotics/fuel/models/Small%20Rock%20Fall). This rock fall can occur 5 times.
 
 Next, copy the following snippet into your SDF world file. Make sure to replace the `<uri>` with the rock fall model you chose. The `<name>` of the model should match the name used in the `<output ... />` line in the triggered publisher.
 
