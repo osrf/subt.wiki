@@ -1,9 +1,9 @@
-This tutorial explains how to generate required support files for a SubT world.
+This tutorial explains how to generate required communication model support files for a SubT world.
 
 A SubT world has three main components:
  * An SDF file (`world.sdf`), which is an XML file that Ignition uses to load assets.
  * A graphviz dot file (`world.dot`), which describes the connectivity of the environment.
- * A visibility `dat` file (`world.dat`), which describes the comms model of the environment.
+ * A visibility `dat` file (`world.dat`), which describes the communication model of the environment.
 
 All three files must be present for the SubT Simulator to simulate the world.
 
