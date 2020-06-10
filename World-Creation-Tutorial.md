@@ -83,7 +83,12 @@ In the world, each tile should either be connected to an adjacent tile, or have 
   source ~/subt_ws/install/setup.bash
 
   # Run a non-GUI version of the connection validator
-  ./devel/lib/subt_ign/TEST_ConnectionValidator my_new_world
+  ./devel/lib/subt_ign/TEST_ConnectionValidator my_new_world_without_sdf_extension
+```
+
+For example:
+```
+./devel/lib/subt_ign/TEST_ConnectionValidator simple_cave_01
 ```
 
 If there are any issues in the world, they will be reported as follows:
