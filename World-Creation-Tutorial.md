@@ -83,7 +83,7 @@ The set of `<artifact-type>` names are: `rescue_randy`, `phone`, `backpack`, `dr
 
 For example, the first `rope` artifact would have a model name of `rope_1`.
 
-Take a look at [existing worlds](https://github.com/osrf/subt/tree/master/subt_ign/worlds) for more examples. 
+Take a look at [existing worlds](https://github.com/osrf/subt/tree/master/subt_ign/worlds) for more examples. Once your artifacts are correctly named in the `.sdf` file, the [Artifact Validator Tool](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool) can locate and visualize them.
 
 # Generating the `.dot` file
 
