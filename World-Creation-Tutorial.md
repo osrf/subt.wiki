@@ -53,6 +53,38 @@ Alternatively, you can launch an existing world and make modifications. Try laun
 
 When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
 
+## Artifacts
+
+Up to 20 artifacts can be placed in a world, and these artifacts can be inserted directly from the SubT Tech Repo. Artifacts include:
+
+1. Common artifacts
+    1. [Survivor](https://subtchallenge.world/OpenRobotics/fuel/models/Rescue%20Randy%20Sitting)
+    1. [Cell phone](https://subtchallenge.world/OpenRobotics/fuel/models/Samsung%20J8%20Black)
+    1. [Backpack](https://subtchallenge.world/OpenRobotics/fuel/models/JanSport%20Backpack%20Red)
+1. Tunnel artifacts
+    1. [Drill](https://subtchallenge.world/OpenRobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
+    1. [Fire Extinguisher](https://subtchallenge.world/OpenRobotics/fuel/models/Fire%20Extinguisher)
+1. Urban artifacts
+    1. [Gas](https://subtchallenge.world/OpenRobotics/fuel/models/Gas)
+    1. [Vent](https://subtchallenge.world/OpenRobotics/fuel/models/Vent)
+1. Cave artifacts
+    1. [Helmet](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+    1. [Rope](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+
+Refer to the [artifact specification guide](https://subtchallenge.com/resources/SubT_Cave_Artifacts_Specification.pdf) for more information about artifacts and their usage.
+
+The name of each artifact in your world must follow a specific scheme to facilitate scoring.
+
+```
+<artifact-type>_<artifact-number>
+```
+
+The set of `<artifact-type>` names are: `rescue_randy`, `phone`, `backpack`, `drill`, `extinguisher`, `gas`,  `vent`, `helmet`, and `rope`. The `<artifact-number>` field should start from 1.
+
+For example, the first `rope` artifact would have a model name of `rope_1`.
+
+Take a look at [existing worlds](https://github.com/osrf/subt/tree/master/subt_ign/worlds) for more examples. 
+
 # Generating the `.dot` file
 
 The first step is to generate the connectivity data for the `.sdf` file.
