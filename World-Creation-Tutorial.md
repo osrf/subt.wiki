@@ -1,6 +1,6 @@
-This tutorial explains how to create a SubT world the use of the SubT Simulator's graphical interface and few shell scripts.
+This tutorial explains how to create an underground world using the SubT Simulator's graphical interface and few shell scripts.
 
-A SubT world has three main components:
+A SubT Challenge world has three main components:
  * An SDF file (`world.sdf`), which is an XML file that Ignition uses to load assets.
  * A graphviz dot file (`world.dot`), which describes the connectivity of the environment.
  * A visibility `dat` file (`world.dat`), which describes the communication model of the environment.
@@ -12,7 +12,7 @@ All three files must be present for the SubT Simulator to simulate the world.
 In order to maximize compatibility, it is necessary for the SDF world to follow certain guidelines.
 
 * The staging area must be located at the world origin, which may require offsetting the remainder of the world tiles.
-  The base station and artifact origin fiducial should be placed based on the staging area being located at the origin.
+  The base station and artifact origin fiducial should be placed based on the staging area at the origin.
 
 ```
     <!-- The staging area -->
@@ -45,13 +45,13 @@ In order to maximize compatibility, it is necessary for the SDF world to follow 
 
 # Generating the `.sdf` file
 
-Familiarize yourself with the graphical interface by [reading up on the various options and plugin](https://ignitionrobotics.org/docs/blueprint/gui). Experimentation is also highly encouraged.
+Familiarize yourself with the graphical interface by [reading up on the various options and plugins](https://ignitionrobotics.org/docs/blueprint/gui). Experimentation is also highly encouraged.
 
 You can start creating a world from scratch by running `ign gazebo -v 4`, and then inserting models from the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Click on a model you'd like to insert and use the `drag to simulator` button on the model's detail page. More information about model insertion can be found [here](https://ignitionrobotics.org/docs/blueprint/fuel_insert).
 
-Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch cave_circuit.ign worldName:=simple_cave_01. Use the [model manipulation tools](https://ignitionrobotics.org/docs/blueprint/manipulating_models) to alter the configuration of the cave.
+Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch cave_circuit.ign worldName:=simple_cave_01`. Use the [model manipulation tools](https://ignitionrobotics.org/docs/blueprint/manipulating_models) to alter the configuration of the cave.
 
-When you are happy with your world use the [hamburger button ](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your SubT catkin workspace in the `subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
+When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
 
 # Generating the `.dot` file
 
@@ -60,19 +60,17 @@ The first step is to generate the connectivity data for the `.sdf` file.
 This is accomplished by using the included `dot_generator` tool:
 
 ```
-cd ~/subt_ws/
 source ~/subt_ws/install/setup.bash
-rosrun subt_ign dot_generator ~/subt_ws/src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf
+rosrun subt_ign dot_generator ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.sdf
 ```
 
 The corresponding connections will be output to the console, where they can be visually inspected and then copied into a corresponding `.dot` file.
-The output can also be redirected to write the `.dot` file directly via.:
+The output can also be redirected to write the `.dot` file directly via:
 
 ```
-cd ~/subt_ws/
 source ~/subt_ws/install/setup.bash
-rosrun subt_ign dot_generator ./src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf > \
-                              ./src/subt/subt_ign/worlds/cave_circuit_practice_01.dot
+rosrun subt_ign dot_generator ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.sdf > \
+                              ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.dot
 ```
 
 ## Verifying the `.dot` file
@@ -84,14 +82,14 @@ In the world, each tile should either be connected to an adjacent tile, or have 
   source ~/subt_ws/install/setup.bash
 
   # Run a non-GUI version of the connection validator
-  ./devel/lib/subt_ign/TEST_ConnectionValidator cave_circuit_practice_01
+  ./devel/lib/subt_ign/TEST_ConnectionValidator my_new_world
 ```
 
 If there are any issues in the world, they will be reported as follows:
 
 ```
-[ConnectionValidatorPrivate.cc:105] Parsing [/home/developer/subt_ws/install/share/subt_ign/worlds/cave_circuit_practice_01.sdf]
-[Dbg] [ConnectionValidatorPrivate.cc:127] Parsing [/home/developer/subt_ws/install/share/subt_ign/worlds/cave_circuit_practice_01.dot]
+[ConnectionValidatorPrivate.cc:105] Parsing [/home/developer/subt_ws/install/share/subt_ign/worlds/my_new_world.sdf]
+[Dbg] [ConnectionValidatorPrivate.cc:127] Parsing [/home/developer/subt_ws/install/share/subt_ign/worlds/my_new_world.dot]
 [Wrn] [ConnectionHelper.cc:289] Failed to connect: Cave 4 Way 01 Type A Cave U Turn 01 Type A
 [Wrn] [ConnectionHelper.cc:289] Failed to connect: Cave 4 Way 01 Type A Cave 3 Way 01 Type A
 [Wrn] [ConnectionHelper.cc:289] Failed to connect: Cave 4 Way 01 Type A Cave Corner 02 Type A
@@ -123,12 +121,12 @@ Once the `.sdf` and `.dot` files are generated with correct connectivity, the vi
 This is accomplished by utilizing the `visibility.ign` launch file:
 
 ```
-ign launch visibility.ign worldName:=cave_circuit_practice_01
+ign launch visibility.ign worldName:=my_new_world
 ```
 
 The visibility table may take several minutes to generate, so grab a warm beverage.
 
-Once it is completed, move the output file to be in the same directory as the `.sdf` and `.dot` files.
+Once it is completed, move the output `.dat` file to `~/subt_ws/src/subt/subt_ign/worlds/`.
 
 The results may also be verified by following the [Breadcrumbs and communication visualization](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial) tutorial.
 
@@ -136,15 +134,28 @@ The results may also be verified by following the [Breadcrumbs and communication
 
 In order to improve simulator performance in large worlds, it may be necessary to generate
 levels, which allow parts of the environment to be loaded and unloaded based on the location
-of the robots.  This is accomplished via a separate generation stage:
+of the robots.  This is accomplished via a separate generation stage, which adds levels to the `.sdf` file:
 
 ```
   cd ~/subt_ws/
   source ~/subt_ws/install/setup.bash
   ./devel/lib/subt_ign/level_generator \
-      ~/subt_ws/src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf \
+      ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.sdf \
       50 50 50 10 \
-      ~/subt_ws/src/subt/subt_ign/worlds/cave_circuit_practice_01.sdf
+      ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.sdf
 ```
 
-The arguments to the level generator define the size in x, y, z of the level bounding boxes, as well as the size of the buffer for loading and unloading levels.  These may vary based on the size of the environment and the size of the tiles used.
+The arguments to the level generator define the size in x, y, z of the level bounding boxes, as well as the size of the buffer for loading and unloading levels.  These may vary based on the size of the environment and the size of the tiles used.  You can check out the other worlds in `~/subt_ws/src/subt/subt_ign/worlds` for examples.
+
+# Launching the new world
+
+Now, to launch your world, you only have to rebuild your workspace and launch it using the `worldName` argument:
+
+```
+  cd ~/subt_ws/
+  catkin_make install
+  source ~/subt_ws/install/setup.bash
+  ign launch -v 4 cave_circuit.ign worldName:=my_new_world
+```
+
+Now you can test your autonomous robots in a custom underground world!
