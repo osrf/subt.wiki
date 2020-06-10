@@ -111,16 +111,15 @@ In the world, each tile should either be connected to an adjacent tile, or have 
 
 ```
   cd ~/subt_ws/
-  catkin_make tests
   source ~/subt_ws/install/setup.bash
 
   # Run a non-GUI version of the connection validator
-  ./devel/lib/subt_ign/TEST_ConnectionValidator my_new_world_without_sdf_extension
+  ./install/bin/validate_connections my_new_world_without_sdf_extension
 ```
 
 For example:
 ```
-./devel/lib/subt_ign/TEST_ConnectionValidator simple_cave_01
+./install/bin/validate_connections simple_cave_01
 ```
 
 If there are any issues in the world, they will be reported as follows:
