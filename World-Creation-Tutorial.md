@@ -79,6 +79,7 @@ In the world, each tile should either be connected to an adjacent tile, or have 
 
 ```
   cd ~/subt_ws/
+  catkin_make tests
   source ~/subt_ws/install/setup.bash
 
   # Run a non-GUI version of the connection validator
