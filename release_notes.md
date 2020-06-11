@@ -1,3 +1,17 @@
+### **2020-06-10**
+
+1. Added [rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial) to all three cave practice worlds.
+2. Tutorials and graphical interfaces are available for [world creation](https://github.com/osrf/subt/wiki/World-Creation-Tutorial).
+3. Adjusted the [communication model for Cave worlds](https://github.com/osrf/subt/pull/441).
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632?context=repo)
+    * DIGEST:sha256:7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-ed8a797676d005690fc1a2e0aed83af98b3630873bc9c011e376bd743f3c6b52?context=repo)
+    * DIGEST:sha256:ed8a797676d005690fc1a2e0aed83af98b3630873bc9c011e376bd743f3c6b52
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-3969bea72f81a61b24a7dd823215f9a517b7878a1cf675942c7faf4e5f96adfb?context=repo)
+    * DIGEST:sha256:3969bea72f81a61b24a7dd823215f9a517b7878a1cf675942c7faf4e5f96adfb
+
 ### **2020-05-25**
 
 * Added three Cave Circuit practice worlds:
