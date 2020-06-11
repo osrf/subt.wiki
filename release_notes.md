@@ -1,4 +1,4 @@
-### **2020-06-10**
+### **2020-06-11**
 
 1. Added [rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial) to all three cave practice worlds.
 2. Tutorials and graphical interfaces are available for [world creation](https://github.com/osrf/subt/wiki/World-Creation-Tutorial).
