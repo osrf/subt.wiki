@@ -85,6 +85,10 @@ For example, the first `rope` artifact would have a model name of `rope_1`.
 
 Take a look at [existing worlds](https://github.com/osrf/subt/tree/master/subt_ign/worlds) for more examples. Once your artifacts are correctly named in the `.sdf` file, the [Artifact Validator Tool](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool) can locate and visualize them.
 
+## Dynamic obstacles
+
+Obstacles that move in response to a nearby robot can also be placed in virtual worlds. See [how to add falling rocks to a world](https://github.com/osrf/subt/wiki/RockFalls-tutorial).
+
 # Generating the `.dot` file
 
 The first step is to generate the connectivity data for the `.sdf` file.
