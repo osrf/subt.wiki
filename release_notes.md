@@ -3,7 +3,7 @@
 1. Added [rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial) to all three cave practice worlds.
 2. Tutorials and graphical interfaces are available for [world creation](https://github.com/osrf/subt/wiki/World-Creation-Tutorial).
 3. Adjusted the [communication model for Cave worlds](https://github.com/osrf/subt/pull/441).
-4. Adjusted the [Battery Plugin](https://github.com/osrf/subt/wiki/Battery-Model-Tutorial) to discharge only when a vehicle is commanded.
+4. Adjusted the [battery plugin](https://github.com/osrf/subt/wiki/Battery-Model-Tutorial) to discharge only when a vehicle is commanded.
 
 #### Docker Images
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632?context=repo)
