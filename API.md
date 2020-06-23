@@ -58,26 +58,37 @@ ign launch -v 4 competition.ign robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 
 
 Each sensor publishes data over a ROS topic. Here's a summary of the topics used by each sensor type.
 
-| Sensor type     | ROS topic                                | Message type              |
-|-----------------|------------------------------------------|---------------------------|
-| Planar Lidar    | `/<ROBOT_NAME>/front_scan`               | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
-| 3D Lidar        | `/<ROBOT_NAME>/points`                   | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
-| 2D camera       | `/<ROBOT_NAME>/front/image_raw`          | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
-|                 | `/<ROBOT_NAME>/front/camera_info`        | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
-| Stereo camera   | `/<ROBOT_NAME>/front/left/image_raw`     | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
-|                 | `/<ROBOT_NAME>/front/left/camera_info`   | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
-|                 | `/<ROBOT_NAME>/front/right/image_raw`    | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
-|                 | `/<ROBOT_NAME>/front/right/camera_info`  | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
-| RGBD camera     | `/<ROBOT_NAME>/rgbd_camera/depth/points/`| [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
-|                 | `/<ROBOT_NAME>/front/camera_info`        | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
-|                 | `/<ROBOT_NAME>/front/image_raw`          | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
-|                 | `/<ROBOT_NAME>/front/depth`              | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
-| IMU             | `/<ROBOT_NAME>/imu/data`                 | [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)           |
-| Magnetometer    | `/<ROBOT_NAME>/magnetic_field`           | [sensor_msgs/MagneticField](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/MagneticField.html) |
-| Pressure sensor | `/<ROBOT_NAME>/air_pressure`             | [sensor_msgs/FluidPressure](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/FluidPressure.html) |
-| Battery state   | `/<ROBOT_NAME>/battery_state`            | [sensor_msgs/BatteryState](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/BatteryState.html) |
-| Gas detector    | `/<ROBOT_NAME>/gas_detected`             | [std_msgs/Bool Message](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) |
-| Point lidar   | `/<ROBOT_NAME>/front_cliff_scan`               | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
+| Sensor type     | ROS topic                                     | Message type              |
+|-----------------|-----------------------------------------------|---------------------------|
+| Planar Lidar    | `/<ROBOT_NAME>/front_scan`                    | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
+| 3D Lidar        | `/<ROBOT_NAME>/points`                        | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
+| 2D camera       | `/<ROBOT_NAME>/front/image_raw`               | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/camera_info`             | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+|                 | `/<ROBOT_NAME>/front/optical/image_raw`       | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)   
+| Stereo camera   | `/<ROBOT_NAME>/front/left/image_raw`          | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/left/camera_info`        | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+|                 | `/<ROBOT_NAME>/front/right/image_raw`         | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/right/camera_info`       | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+|                 | `/<ROBOT_NAME>/front/left/optical/image_raw`  | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/left/optical/camera_info`| [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+|                 | `/<ROBOT_NAME>/front/right/optical/image_raw` | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/right/optical/camera_info`| [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+| RGBD camera     | `/<ROBOT_NAME>/rgbd_camera/depth/points/`     | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
+|                 | `/<ROBOT_NAME>/front/camera_info`             | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+|                 | `/<ROBOT_NAME>/front/image_raw`               | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/depth`                   | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
+|                 | `/<ROBOT_NAME>/front/optical/image_raw`       | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/front/optical/depth`           | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+| IMU             | `/<ROBOT_NAME>/imu/data`                      | [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)           |
+| Magnetometer    | `/<ROBOT_NAME>/magnetic_field`                | [sensor_msgs/MagneticField](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/MagneticField.html) |
+| Pressure sensor | `/<ROBOT_NAME>/air_pressure`                  | [sensor_msgs/FluidPressure](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/FluidPressure.html) |
+| Battery state   | `/<ROBOT_NAME>/battery_state`                 | [sensor_msgs/BatteryState](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/BatteryState.html) |
+| Gas detector    | `/<ROBOT_NAME>/gas_detected`                  | [std_msgs/Bool Message](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) |
+| Point lidar     | `/<ROBOT_NAME>/front_cliff_scan`              | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
+
+For 2D camera, Stereo camera, and RGBD camera sensors, the image and depth data are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
 
 # Communications
 
