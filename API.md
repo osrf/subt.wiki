@@ -2,25 +2,29 @@ The control of a SubT team encompasses the access to each robot's sensors and ac
 
 # Navigation
 
-## UGVs
+## Unmanned Ground Vehicles (UGVs)
 
-The UGVs (X1 and X2) implement velocity controllers. They accept `Twist` messages and continuously publish `Odometry` messages. With this interface, you should be able to command linear and angular velocities to each robot and get its current position estimation.
+The UGVs implement velocity controllers. They accept `Twist` messages and continuously publish `Odometry` messages. With this interface, you should be able to command linear and angular velocities to each robot and get its current position estimation.
 
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
 | `/<ROBOT_NAME>/cmd_vel` | Target velocity      | [geometry_msgs/Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) |
 | `/<ROBOT_NAME>/odom`    | Odometry | [nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html) |
 
-## UAVs
+The following robots have unique control interfaces while still utilizing a `cmd_vel` (geometry_msgs/Twist) message for commands: 
+* The *CERBERUS ANYmal B* legged robot has a [`cerberus_anymal_locomotion`](https://github.com/leggedrobotics/cerberus_anymal_locomotion) package to interface between commanded velocities and leg control. This can be integrated into your robot's solution docker container. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/cerberus_anymal_b_sensor_config_1/specifications.md) for details.
+* The *Robotika Kloubak* two-section wheeled robot uses separate velocity controllers on topics `cmd_vel/front` and `cmd_vel/rear` for the two sections, which are connected by a passive joint. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/robotika_kloubak_sensor_config_1/specifications.md) for details.
 
-The linear velocity and yaw angle velocity of UAVs (X3 and X4) can be controlled through `Twist` messages. The velocities are expressed in the body frame of the UAVs. The vehicles also have a topic that can be used to enable or disable the controller. The controller starts in the enabled state by default. If a disable message (a value of `false`) is received, the controller sends a final zero velocity command to the rotors and disables itself. If the vehicle is in the air, disabling the controller will cause it to fall. If an enable message (a value of `true`) is received, the controller becomes enabled and waits for `Twist` messages.
+## Unmanned Aerial Vehicles (UAVs)
+
+The linear velocity and yaw angle velocity of UAVs can be controlled through `Twist` messages. The velocities are expressed in the body frame of the UAVs. The vehicles also have a topic that can be used to enable or disable the controller. The controller starts in the enabled state by default. If a disable message (a value of `false`) is received, the controller sends a final zero velocity command to the rotors and disables itself. If the vehicle is in the air, disabling the controller will cause it to fall. If an enable message (a value of `true`) is received, the controller becomes enabled and waits for `Twist` messages.
 
 | ROS Topic               | Description                     | Message type |
 |-------------------------|---------------------------------|--------------|
 | `/<ROBOT_NAME>/cmd_vel` | Target velocity |[geometry_msgs/Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) |
 | `/<ROBOT_NAME>/velocity_controller/enable` | Velocity controller state | [std_msgs/Bool](http://docs.ros.org/api/std_msgs/html/msg/Bool.html) |
 
-> Note that for Tunnel circuit, the `/<ROBOT_NAME>/cmd_vel` topic used to be an interface for a type of thrust controller. For Urban circuit and later, the topic has become an interface for a built-in velocity controller. 
+> Note that for Tunnel Circuit, the `/<ROBOT_NAME>/cmd_vel` topic used to be an interface for a type of thrust controller. For Urban Circuit and later, the topic has become an interface for a built-in velocity controller. 
 
 
 # Sensors
@@ -30,27 +34,28 @@ These are the sensor specifications:
 | Sensor type                   | Specification                            |
 |-------------------------------|------------------------------------------|
 | 2D short range 270-deg lidar  | 5m 270-deg planar lidar                  |
-| 2D long range 270-deg lidar   | 30m 270-deg planar lidar                 |
+| 2D long range 270-deg lidar   | 30m 270-deg planar lidar**               |
 | 2D long range 360-deg lidar   | 25m 360-deg planar lidar                 |
-| 3D medium range lidar         | 100m 360-deg +/-15 deg vertical lidar    |
+| 3D medium range lidar         | 100m 360-deg +/-15 deg vertical lidar**  |
 | 3D long range lidar           | 300m 360-deg +/-15 deg vertical lidar    |
 | Point lidar                   | range sensor (40m)                       |
 | HD camera                     | 1280x960 60-deg 2D camera                |
-| HD wide-FOV camera            | 1280x960 115-deg 2D camera               |
-| QVGA camera                   | 320x240 2D camera                        |
-| QVGA RGBD camera              | 320x240 60-deg RGBD camera, 10m range    |
-| VGA RGBD camera               | 640x480 60-deg RGBD camera, 10m range    |
-| 640x360 RGBD camera           | 640x360 60-deg RGBD camera, 10m range    |
+| HD wide camera                | 1280x960 115-deg 2D camera**             |
+| VGA wide camera               | 640x360 130-deg 2D camera                |
+| QVGA camera                   | 320x240 60-deg 2D camera                 |
+| QVGA RGBD camera              | 320x240 60-deg RGBD camera, 10m range**  |
+| VGA RGBD camera               | 640x480 60-deg RGBD camera, 10m range**  |
+| RGBD ToF camera               | 224x171 62-deg RGBD camera, 4m range     |
 | IMU                           | 3-axis accelerometer and gyroscope       |
 | Magnetometer                  | returns the magnetic field vector        |
 | Air pressure sensor           | returns absolute fluid pressure          |
 | Gas detector                  | returns true when in a gas-emitting room |
 
-Each robot can be configured with different sensor suites. The table in the [Robots Wiki](https://github.com/osrf/subt/wiki/Robots) summarizes all payload options for each robot. Notice that all configurations have an inertial measurement unit (IMU) and a Gas detector.
+Each robot can be configured with different sensor suites. The table in the [Robots Wiki](https://github.com/osrf/subt/wiki/Robots) summarizes all payload options for each robot. Notice that all configurations have at least one inertial measurement unit (IMU) and a gas detector. 
 
-The selection of each sensor suite is done via ign launch command line arguments.
+> **Note: Some team-submitted models have slightly different sensor specifications to better match real sensors. Details can be found in each robot's [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo) item and the `submitted_models/<ROBOT_NAME>/specifications.md` file.
 
-Next is an example where we're launching our team of robots where X1, X2, X3 and X4 are configured to use the sensor configuration `#1`, `#1`, `#3` and `$4` respectively.
+The selection of each sensor suite is done via ign launch command line arguments. Next is an example where we're launching our team of robots where X1, X2, X3 and X4 are configured to use the sensor configuration `#1`, `#1`, `#3` and `$4` respectively.
 
 ```
 ign launch -v 4 competition.ign robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1 robotName3:=X3 robotConfig3:=X3_SENSOR_CONFIG_1 robotName4:=X4 robotConfig4:=X4_SENSOR_CONFIG_1
@@ -89,6 +94,18 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 | Point lidar     | `/<ROBOT_NAME>/front_cliff_scan`              | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
 
 For 2D camera, Stereo camera, and RGBD camera sensors, the image and depth data are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
+
+# Gimbal
+
+Some robots utilize a gimbal to rotate sensors to see different view angles around the robot. 
+
+The position of the pan and tilt axes can be accessed through the `<ROBOT_NAME>/joint_state` topic with the names `pan_gimbal_joint` and `tilt_gimbal_joint`. The gimbal pan and tilt angles may be controlled by publishing ROS messages on the command topics listed below.
+
+| ROS Topic               | Description          | Message type |
+|-------------------------|----------------------|--------------|
+| `/<ROBOT_NAME>/joint_state` | Gimbal and wheel joint information | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) |
+| `/<ROBOT_NAME>/pan_tilt/pan_rate_cmd_double` | Gimbal pan angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) |
+| `/<ROBOT_NAME>/pan_tilt/tilt_rate_cmd_double` | Gimbal tilt angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
 
 # Communications
 
@@ -151,7 +168,7 @@ string representing a unique identifier.
 
 A breadcrumb is a communications device attached to a ground vehicle than can be dropped into the world.  The goal of breadcrumbs is to extend the communication range among the team. In the SubT context, once a breadcrumb is deployed, it cannot move. It operates as a static network relay.
 
-A breadcrumb deployment can be requested by publishing a ROS message on topic `/<robot_name>/breadcrumb/deploy` (e.g.: `/X1/breadcrumb/deploy`). The type of the message is `std_msgs/Empty`. The ground vehicle configurations that include breadcrumbs, and the finite number available, are listed on the [Robots Wiki](https://github.com/osrf/subt/wiki/robots). 
+A breadcrumb deployment can be requested by publishing a ROS message on topic `/<ROBOT_NAME>/breadcrumb/deploy` (e.g.: `/X1/breadcrumb/deploy`). The type of the message is `std_msgs/Empty`. The ground vehicle configurations that include breadcrumbs, and the finite number available, are listed on the [Robots Wiki](https://github.com/osrf/subt/wiki/robots). 
 
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
