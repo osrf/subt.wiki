@@ -1,4 +1,8 @@
-Five robot platforms are available, and more will be added over time. Three of these four robots are skid-steer UGVs and the remaining two are UAVs.
+Eleven robot platforms are available, and more will be added over time. Currently available:
+* 5 skid-steer UGVs
+* 1 legged UGV
+* 1 tracked UGV
+* 4 UAVs
 
 Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
@@ -36,7 +40,15 @@ curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collecti
 |[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 390 |
 | [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 440 |
 
-## HUSKY: Large skid-steer UGV
+## CERBERUS_ANYMAL_B: Large legged UGV
+
+![CERBERUS_ANYmal_B_small.png](https://github.com/osrf/subt/wiki/images/cerberus-anymal-b.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 0 | 435  |
+
+## COSTAR_HUSKY: Large skid-steer UGV
 
 ![CoSTAR_Husky_small.png](https://github.com/osrf/subt/wiki/images/costar-husky.png)
 
@@ -44,6 +56,38 @@ curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collecti
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 0 | 335  |
 | [#2](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 12 | 385  |
+
+## MARBLE_HUSKY: Large skid-steer UGV
+
+![MARBLE_Husky_small.png](https://github.com/osrf/subt/wiki/images/marble-husky.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 445  |
+
+## MARBLE_HD2: Medium tracked UGV
+
+![MARBLE_HD2_small.png](https://github.com/osrf/subt/wiki/images/marble-hd2.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 315  |
+
+## ROBOTIKA_KLOUBAK: Medium hinged skid-steer UGV
+
+![Robotika_Kloubak_small.png](https://github.com/osrf/subt/wiki/images/robotika-kloubak.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 0 | 290  |
+
+## ROBOTIKA_FREYJA: Small skid-steer UGV
+
+![Robotika_Freyja_small.png](https://github.com/osrf/subt/wiki/images/robotika-freyja.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 0 | 315  |
 
 ## X2: Small skid-steer UGV
 
@@ -67,7 +111,7 @@ curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collecti
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/ROBOTIKA_X2_SENSOR_CONFIG_1)       |  2D long range (30m) lidar  |   640x360 RGBD camera   | IMU        | Gas detector |                    |              | 0 | 190  |
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/ROBOTIKA_X2_SENSOR_CONFIG_1)       |  2D long range (30m) lidar  |   VGA RGBD camera   | IMU        | Gas detector |                    |              | 0 | 190  |
 
 ## SSCI_X2: Small skid-steer UGV
 
@@ -83,7 +127,7 @@ curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collecti
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X2_SENSOR_CONFIG_1)       |  wide-FOV HD camera  |  wide-FOV HD camera   | IMU        | Gas detector |         |              | 0 | 180  |
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X2_SENSOR_CONFIG_1)       |  HD wide camera  |  HD wide camera   | IMU        | Gas detector |         |              | 0 | 180  |
 
 
 ## X3: Small UAV
@@ -97,6 +141,22 @@ curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collecti
 | [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%203) |                       | QVGA RGBD camera     | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 90   |
 | [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%204) |                       | VGA RGBD camera      | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 100  |
 | [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%205) |  | VGA RGBD camera | IMU   | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 110  |
+
+## MARBLE_QAV500: Small UAV
+
+![MARBLE_QAV500_small.png](https://github.com/osrf/subt/wiki/images/marble-qav500.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_QAV500_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  VGA RGBD camera | 2 x RGBD ToF cameras  | IMU | Gas detector |  |  0 | 200  |
+
+## CERBERUS_M100: Medium UAV
+
+![CERBERUS_M100_small.png](https://github.com/osrf/subt/wiki/images/cerberus-m100.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_M100_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  HD wide camera | IMU        | Gas detector |  |  | 0 | 195  |
 
 ## X4: Large UAV
 
@@ -117,7 +177,7 @@ curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collecti
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|     
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X4_SENSOR_CONFIG_1) | wide-FOV HD camera | wide-FOV HD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 160  |                                                                                                 
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X4_SENSOR_CONFIG_1) | HD wide camera | HD wide camera | IMU  | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 160  |                                                                                                 
 
 ## SSCI_X4: Large UAV
 
