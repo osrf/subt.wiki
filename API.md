@@ -103,7 +103,7 @@ The position of the pan and tilt axes can be accessed through the `<ROBOT_NAME>/
 
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
-| `/<ROBOT_NAME>/joint_state` | Gimbal and wheel joint information | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) |
+| `/<ROBOT_NAME>/joint_state` | Gimbal joint angles [rad] and rates [rad/s] | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) |
 | `/<ROBOT_NAME>/pan_tilt/pan_rate_cmd_double` | Gimbal pan angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) |
 | `/<ROBOT_NAME>/pan_tilt/tilt_rate_cmd_double` | Gimbal tilt angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
 
