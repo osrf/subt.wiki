@@ -97,9 +97,9 @@ For 2D camera, Stereo camera, and RGBD camera sensors, the image and depth data 
 
 # Gimbal
 
-Some robots utilize a gimbal to rotate sensors to see different view angles around the robot. 
+Some robots utilize a pan/tilt gimbal to rotate sensors to see different view angles around the robot. 
 
-The position of the pan and tilt axes can be accessed through the `<ROBOT_NAME>/joint_state` topic with the names `pan_gimbal_joint` and `tilt_gimbal_joint`. The gimbal pan and tilt angles may be controlled by publishing ROS messages on the command topics listed below.
+The angles of the pan and tilt axes can be accessed through the `<ROBOT_NAME>/joint_state` topic with the names `pan_gimbal_joint` and `tilt_gimbal_joint`. The gimbal pan and tilt angles may be controlled by publishing ROS messages on the command topics listed below.
 
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
