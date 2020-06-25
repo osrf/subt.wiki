@@ -1,3 +1,23 @@
+### **2020-06-25**
+
+1. New robot models are available including:
+    1. [CERBERUS_M100](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_M100_SENSOR_CONFIG_1)
+    2. [MARBLE_HD2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_1)
+    3. [MARBLE_HUSKY](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_1)
+    4. [CERBERUS_ANYMAL_B](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1)
+    5. [MARBLE_QAV500](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_QAV500_SENSOR_CONFIG_1)
+    6. [ROBOTIKA_FREYJA](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Freyja_Sensor_Config_1)
+    7. [ROBOTIKA_KLOUBAK](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Kloubak_Sensor_Config_1)
+1. [Velocity and acceleration limits](https://github.com/osrf/subt/pull/453) are in place for robot models.
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632?context=repo)
+    * DIGEST:sha256:7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-782985bb8870f0b5fb112dd35f2753b620c5da7e372b354f69abec3785d20c59?context=repo)
+    * DIGEST:sha256:782985bb8870f0b5fb112dd35f2753b620c5da7e372b354f69abec3785d20c59
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-e12aab6d980e42f9c11cd3f395983ef85649b701e0d034bbb598214c64a95a54?context=repo)
+    * DIGEST:sha256:e12aab6d980e42f9c11cd3f395983ef85649b701e0d034bbb598214c64a95a54
+
 ### **2020-06-11**
 
 1. Added [rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial) to all three cave practice worlds.
