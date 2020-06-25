@@ -11,12 +11,12 @@
 1. [Velocity and acceleration limits](https://github.com/osrf/subt/pull/453) are in place for robot models.
 
 #### Docker Images
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632?context=repo)
-    * DIGEST:sha256:7e52def6c9eaf3fd16c178d1da88c3ee59e43cd2c638441e56b0b79adae3d632
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-782985bb8870f0b5fb112dd35f2753b620c5da7e372b354f69abec3785d20c59?context=repo)
-    * DIGEST:sha256:782985bb8870f0b5fb112dd35f2753b620c5da7e372b354f69abec3785d20c59
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-e12aab6d980e42f9c11cd3f395983ef85649b701e0d034bbb598214c64a95a54?context=repo)
-    * DIGEST:sha256:e12aab6d980e42f9c11cd3f395983ef85649b701e0d034bbb598214c64a95a54
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-1c5ddb15180ba61d38d1b6bc4220d2c0d3239e897dfb6280ec788c2a4a48cee3?context=repo)
+    * DIGEST:sha256:1c5ddb15180ba61d38d1b6bc4220d2c0d3239e897dfb6280ec788c2a4a48cee3
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-55707f49a0f6c24acafcc95820ab0070e745df55697e165861757e4c9028bb1c?context=repo)
+    * DIGEST:sha256:55707f49a0f6c24acafcc95820ab0070e745df55697e165861757e4c9028bb1c
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-b2f31b781d59c49265e73e7b99590c262eb7d9c97f3f529b223ee7978d239134?context=repo)
+    * DIGEST:sha256:b2f31b781d59c49265e73e7b99590c262eb7d9c97f3f529b223ee7978d239134
 
 ### **2020-06-11**
 
