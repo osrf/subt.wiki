@@ -12,3 +12,7 @@ The current battery state for each robot can be obtained through topic `<robot n
     * `4` for `POWER_SUPPLY_STATUS_FULL`, while it hasn't started discharging
     * `2` for `POWER_SUPPLY_STATUS_DISCHARGING`, while it is discharging
 * `percentage`, which goes from `1.0` (full) to `0.0` (empty)
+
+To tune the `battery_plugin` module to have a specific amount of battery life, start with parameters for the `battery_plugin` with a known amount of battery life (i.e. X1/X2 parameters for 90 minutes or X3/X4 for 20 minutes) then adjust the `power_load` parameter.  For example:
+* To tune the `battery_plugin` module from the X1/X2 to have 60 minutes of battery life one would adjust the `power_load` parameter as follows:
+    * The default for `power_load` is `6.6` for 90 minutes. 90 minutes/60 minutes * 6.6 = 9.9 for the `power_load` parameter to reach 60 minutes of battery life.
