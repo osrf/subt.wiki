@@ -50,7 +50,7 @@ Next, we're going to use the tool to visualize the communications. Open a new te
 ```
 cd ~/subt_ws/
 . install/setup.bash
-ign service -s /subt/comms_model/visualize --reqtype ignition.msgs.StringMsg --reptype ignition.msgs.Boolean --timeout 10000 --req 'data: "X2"'
+ign service -s /subt/comms_model/visualize --reqtype ignition.msgs.StringMsg --reptype ignition.msgs.Boolean --timeout 100000 --req 'data: "X2"'
 ```
 
 Zoom out of the scene to visualize a bigger part of the cave. You should observe something similar to the next picture:
