@@ -137,10 +137,12 @@ Please verify your model using this checklist before submitting a PR.
 Data streams are properly routed to ROS:
 
 - [ ] Sensor data streams are correctly routed to ROS topics
+- [ ] Robot moves as expected in response to velocity commands on `cmd_vel` topic
 - [ ] Topic naming conventions match the [API](https://github.com/osrf/subt/wiki/api#sensors)
 - [ ] Optical frame publishers are added (see [API on Sensors](https://github.com/osrf/subt/wiki/api#sensors))
 - [ ] Static transform publishers are utilized for static links (see [this PR](https://github.com/osrf/subt/pull/402/commits/4c4c22c305839f789bbd91dc417602a0c5997fec))
 - [ ] Ground truth data is only routed to ROS topics when `enableGroundTruth:=true` (see [API on Ground Truth](https://github.com/osrf/subt/wiki/API#ground-truth-pose))
+- [ ] If the robot includes active payload components (e.g., gimbal, droppable communication breadcrumbs, or marsupial child), the command topic(s) are routed to ROS
 
 Mesh components are reasonable:
 
@@ -148,9 +150,12 @@ Mesh components are reasonable:
 - [ ] All colliders and meshes align (i.e., mesh does not pierce or float above the ground plane -- typically occurs with wheels)
 - [ ] Sensors are correctly oriented and not obstructed by other parts of the model
 
-Model features match those listed in `specifications.md`:
+Model features match the physical robot as listed in `specifications.md`:
 
 - [ ] Total mass in `model.sdf` matches physical robot mass
 - [ ] Battery model matches physical robot endurance duration (see [Battery Model Tutorial](https://github.com/osrf/subt/wiki/Battery%20Model%20Tutorial))
 - [ ] Robot moves as expected in response to velocity and angular velocity commands, including adherence to velocity and acceleration limits
 - [ ] Sensor specifications in `model.sdf` match the listed sensor datasheets
+- [ ] If the robot includes an active or passive joint, the friction and angle limits are properly modeled and noted in `specifications.md` (for active joints, see [API on Gimbals](https://github.com/osrf/subt/wiki/api#gimbal))
+- [ ] If the robot includes droppable communication breadcrumbs, the quantity is modeled and noted in `specifications.md` (see [API on Breadcrumbs](https://github.com/osrf/subt/wiki/api#breadcrumbs))
+- [ ] If the physical robot is capable of carrying another robot, the model includes marsupial deployment functionality and the parent and child models are submitted separately (see [Marsupial Tutorial](https://github.com/osrf/subt/wiki/Marsupial-tutorial))
