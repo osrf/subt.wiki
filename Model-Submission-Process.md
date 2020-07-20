@@ -1,6 +1,6 @@
 This Wiki outlines the process for submitting a new vehicle model or sensor configuration to the SubT Tech Repo. 
 
-# Preparing Models for Contribution to SubT
+# Preparing Models for Contribution
 
 This section describes the directory structure and contents of vehicle models to be submitted by competitors and other organizations. The following flowchart outlines the process for vehicle model submission. This Wiki covers the **Submits Pull Request to SubT Virtual Testbed Software Repository** step. For Gazebo9 models, the  **Transitions URDF to SDF** process is described in [Model Migration from Gazebo9 to Ignition Gazebo](https://github.com/osrf/subt/wiki/Model%20Migration%20Guide). Models submitted to the SubT Tech Repo must be accompanied by validation data according to DARPA's Model Preparation Guide located at the [SubT Challenge Resources page](https://www.subtchallenge.com/resources.html). 
 
