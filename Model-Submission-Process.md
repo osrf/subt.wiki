@@ -97,8 +97,8 @@ Please note the process for incorporating user-contributed sensor configurations
 
 # Submitting a Pull Request
 
-This section covers the step-by-step process to completing a pull-request submission to the [SubT Virtual Testbed software repository](https://github.com/osrf/subt).
- HERE 
+This section covers the step-by-step process to completing a pull-request submission to the [SubT Virtual Testbed software repository](https://github.com/osrf/subt). Before you submit a PR, please go through the [Robot Model Checklist](#robot-model-checklist).
+  
 1. Fork the public repository by clicking the **Fork** button at the top right on the subt repository home page.  
 
 2. Name the forked repository.  The recommended naming scheme is `subt_<organization_name>_<robot_ name>`. For this example, we will use `subt_darpa_x1_sensor_config_1` as the repository name and `darpa_x1_sensor_config_1` as the model directory/variable name.  
@@ -129,3 +129,28 @@ This section covers the step-by-step process to completing a pull-request submis
 10. On **New pull request**, check to ensure the source branch is correct and that your pull request is being sent to the `osrf/subt` repository’s `master` branch.  Ensure that the pull request’s title is “Model submission for `<robot_name> sensor configuration # by <organization_name>`.”  Include comments in the description as necessary.  When finished, click the **Create pull request** link.  
 
 11. Check the status of your pull request periodically for feedback and action items prior to approval for merging into the `subt` repository.  
+
+# Robot Model Checklist
+
+Please verify your model using this checklist before submitting a PR.
+
+Data streams are properly routed to ROS:
+
+- [ ] Sensor data streams are correctly routed to ROS topics
+- [ ] Topic naming conventions match the [API](https://github.com/osrf/subt/wiki/api#sensors)
+- [ ] Optical frame publishers are added (see [API on Sensors](https://github.com/osrf/subt/wiki/api#sensors))
+- [ ] Static transform publishers are utilized for static links (see [this PR](https://github.com/osrf/subt/pull/402/commits/4c4c22c305839f789bbd91dc417602a0c5997fec))
+- [ ] Ground truth data is only routed to ROS topics when `enableGroundTruth:=true` (see [API on Ground Truth](https://github.com/osrf/subt/wiki/API#ground-truth-pose))
+
+Mesh components are reasonable:
+
+- [ ] All parts have both visual and collision components and are attached to the vehicle (not floating)
+- [ ] All colliders and meshes align (i.e., mesh does not pierce or float above the ground plane -- typically occurs with wheels)
+- [ ] Sensors are correctly oriented and not obstructed by other parts of the model
+
+Model features match those listed in `specifications.md`:
+
+- [ ] Total mass in `model.sdf` matches physical robot mass
+- [ ] Battery model matches physical robot endurance duration (see [Battery Model Tutorial](https://github.com/osrf/subt/wiki/Battery%20Model%20Tutorial))
+- [ ] Robot moves as expected in response to velocity and angular velocity commands, including adherence to velocity and acceleration limits
+- [ ] Sensor specifications in `model.sdf` match the listed sensor datasheets
