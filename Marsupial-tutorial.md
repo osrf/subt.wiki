@@ -20,6 +20,6 @@ The following example mimics the local deployment above.
 curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="MyMarsupialTest" -F owner="YOUR_ORG" -F circuit="Cave Practice 1" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_1" -F robot_image="YOUR_DOCKER_IMAGE" -F robot_name="X3" -F robot_type="X3_SENSOR_CONFIG_1" -F robot_image="YOUR_DOCKER_IMAGE" -F marsupial="X1:X3" --header "Private-Token: YOUR_PRIVATE_TOKEN"
 ```
 
-# Cloudsim deployment via the SubT Portal
+# Cloudsim deployment via the SubT Virtual Portal
 
-TBD
+You can deploy a simulation on Cloudsim with a marsupial pair by selecting a valid parent robot (e.g., `X1` or `EXPLORER_R2`) in the “Robot type” field and filling in the name of the child robot in the "Marsupial Partner" field that appears. Click "Add", then create the child robot as a separate robot entry as usual. 
