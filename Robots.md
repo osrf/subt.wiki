@@ -1,4 +1,4 @@
-Eleven robot platforms are available, and more will be added over time. Currently available:
+Thirteen robot platforms are available, and more will be added over time. Currently available:
 * 6 skid-steer UGVs
 * 1 legged UGV
 * 1 tracked UGV
