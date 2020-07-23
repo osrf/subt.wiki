@@ -39,8 +39,8 @@
 1. Joint state publication for the `MARBLE_HD2` and `MARBLE_HUSKY` models has been limited to the gimbal joints in [#485](https://github.com/osrf/subt/pull/485/files).
 
 #### Docker Images
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-1c5ddb15180ba61d38d1b6bc4220d2c0d3239e897dfb6280ec788c2a4a48cee3?context=repo)
-    * DIGEST:sha256:1c5ddb15180ba61d38d1b6bc4220d2c0d3239e897dfb6280ec788c2a4a48cee3
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-6af039f3def9facea4afaaee9da61052a2716d986731dd0486451dcf714c6b09?context=repo)
+    * DIGEST:sha256:6af039f3def9facea4afaaee9da61052a2716d986731dd0486451dcf714c6b09
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-c30b202983c838d7d7137b0b615c7e53a7ca56592cacd177dda253eb315e47a4?context=repo)
     * DIGEST:sha256:c30b202983c838d7d7137b0b615c7e53a7ca56592cacd177dda253eb315e47a4
 * [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-86be533eb282a6ce038e5a529916215fc4465af1262e19a1f268b5d2c85cb45d?context=repo)
