@@ -1,3 +1,51 @@
+### **2020-07-23**
+
+1. New robot models are available including:
+    1. [ROBOTIKA_FREYJA_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Freyja_Sensor_Config_2)
+    2. [EXPLORER_R2_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_2)
+    3. [ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Kloubak_Sensor_Config_2)
+    4. [MARBLE_HD2_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_2)
+    5. [MARBLE_HUSKY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_2)
+    6. [CERBERUS_ANYMAL_B_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_2)
+    7. [EXPLORER_DS1_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)
+    8. [EXPLORER_R2_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_1)
+
+1. A new `run.yml` file will appear in your simulation logs that includes the following information:
+    1. Number of artifacts found.
+    2. Robot count
+    3. Unique robot count (for example, a team of two X1_SENSOR_CONFIG_1 robots would have a unique count of 1).
+    4. Total simulation time.
+    5. Total real time.
+    6. Number of artifact report attempts
+    7. Number of duplicate artifact reports.
+    8. Closest artifact report:
+        a. Distance in meters.
+        b. True position of the artifact.
+        c. Reported position.
+        d. Artifact type and name.
+    9. First artifact report time.
+    10. Last artifact report time.
+    11. Mean time between success reports
+
+1. A new `events.yml` file will appear in your simulation logs that includes a list of events. An event can include the following:
+    1. Robot enters or leaves a region of interest, such as the staging area.
+    2. A robot triggers a dynamic obstacle.
+    3. Marsupial deployment.
+    4. Artifact report attempt.
+    5. Successfully scoring a point.
+    6. Competition run start.
+    7. Competition run finish.
+
+1. Joint state publication for the `MARBLE_HD2` and `MARBLE_HUSKY` models has been limited to the gimbal joints in [#485](https://github.com/osrf/subt/pull/485/files).
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-1c5ddb15180ba61d38d1b6bc4220d2c0d3239e897dfb6280ec788c2a4a48cee3?context=repo)
+    * DIGEST:sha256:1c5ddb15180ba61d38d1b6bc4220d2c0d3239e897dfb6280ec788c2a4a48cee3
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-c30b202983c838d7d7137b0b615c7e53a7ca56592cacd177dda253eb315e47a4?context=repo)
+    * DIGEST:sha256:c30b202983c838d7d7137b0b615c7e53a7ca56592cacd177dda253eb315e47a4
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-86be533eb282a6ce038e5a529916215fc4465af1262e19a1f268b5d2c85cb45d?context=repo)
+    * DIGEST:sha256:86be533eb282a6ce038e5a529916215fc4465af1262e19a1f268b5d2c85cb45d
+
 ### **2020-06-25**
 
 1. New robot models are available including:
