@@ -1,7 +1,7 @@
 ![SubTCA.png](https://github.com/osrf/subt/wiki/images/SubTCA.png)
 
 ## Configuration Overview
-[AWS G3 EC2](https://gitlab.com/ignitionrobotics/web/cloudsim/-/blob/master/k8-readme.md#we-are-using-the-following-amis) instances are used for the simulation and for each robot solution configuration. Communication between EC2 instances relies on [Ignition Transport](Lhttps://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
+[AWS g3.4xlarge](https://aws.amazon.com/ec2/instance-types/g3/) instances are used for running simulation and for each robot solution. A `g3.4xlarge` instance has 1 GPU with 8 GiB of GPU memory, and 16 vCPUs with 122 GIB of CPU memory. The Amazon Machine Image (AMI) deployed on these instances supports CUDA 10 with nvidia-docker2. Communication between EC2 instances relies on [Ignition Transport](https://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
 
 There are two docker containers running on each robot EC2 instance. The Bridge Container; which cannot be modified by a competitor, is responsible of starting the VPN client, the ROS master, and the ROS1 Ignition Transport bridge. The Solution Container, consists of a competitor’s control code for the robot and the competitor can submit one docker image per robot; where each image can be different or identical.
 
