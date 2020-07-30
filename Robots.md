@@ -13,7 +13,7 @@ The X1 and Explorer R2 (large UGVs) may carry UAVs for [marsupial deployment](ht
 You can get an incomplete list of the models in the SubT Tech Repo using the following `curl` command:
 
 ```
-curl -k -X GET --url https://fuel.ignitionrobotics.org/1.0/OpenRobotics/collections/SubT%20Tech%20Repo/models | python -m json.tool
+curl -k -X GET --url "https://fuel.ignitionrobotics.org/1.0/models?per_page=100&q=collections:SubT%20Tech%20Repo%26categories:Robots" | python -m json.tool
 ```
 
 ## X1: Large skid-steer UGV
