@@ -244,29 +244,35 @@ rostopic echo /subt/score
 |--------------|---------------|
 | `/subt/score`| Current score |
 
-See also: *[/clock](http://wiki.ros.org/Clock)* ROS topic
-
 # Competition Clock
-
-This feature is available in this pull request: https://github.com/osrf/subt/pull/507.
 
 The competition clock counts down the time remaining in a phase. There are three phases:
 
-1. `warmup`: This phase is active when simulation starts and ends when a run starts.
-2. `run`: This phase is active when the competition run has started and ends when competition run finishes. See [Starting and Finishing a Trial](https://github.com/osrf/subt/wiki/api#starting-and-finishing-a-trial).
-3. `finished`: This phase is active when the competition run finishes. See [Starting and Finishing a Trial](https://github.com/osrf/subt/wiki/api#starting-and-finishing-a-trial).
+1. `setup`: This phase is active from when simulation starts to when the scored run period starts.
+2. `run`: This phase is active from when the scored competition run starts to when the run duration has elapsed, or earlier if the run is ended manually. See [Starting and Finishing a Trial](https://github.com/osrf/subt/wiki/api#starting-and-finishing-a-trial) for instructions on manually starting/ending this phase.
+3. `finished`: This phase is active when the competition run finishes.
 
 ```
-rostopic echo /subt/clock
+rostopic echo /subt/run_clock
 ```
 
 | Topic        | Description                      |
 |--------------|----------------------------------|
-| `/subt/clock`| Current phase and time remaining |
+| `/subt/run_clock`| Current phase and time remaining |
+
+See also: *[/clock](http://wiki.ros.org/Clock)* ROS topic for tracking simulation time.
 
 # Starting and Finishing a Trial
 
-Two ROS services are provided for starting and finishing a trial. Both of these services are optional. The start service can be called whenever you are ready to begin the competition. The start service is also automatically called when the first robot leaves the staging area. It's good practice to call the finish service when you are done with a competition run. If any robot instance calls the `/subt/finish` service, the entire simulation instance will be terminated. The finish service will automatically be called when any of the termination criteria are met (refer to the SubT Challenge rules document).
+Two ROS services are provided for manually starting and finishing the "run" phase when competition scoring is active. Both of these services are optional. 
+
+The `/subt/start` service can be called:
+
+* manually whenever your robots are ready to begin the competition run, OR
+* automatically when the first robot leaves the staging area, OR
+* automatically after 15 minutes of simulation time have passed
+
+It's good practice to call the finish service when you are done with a competition run. If any robot instance calls the `/subt/finish` service, the run will end and the simulation instance will be terminated. The finish service will be automatically be called when any of the termination criteria are met (refer to the SubT Challenge Rules document at the [Resources page](https://subtchallenge.com/resources.html)).
 
 | Service        | Description      | Request Message              | Response Message              |
 |----------------|------------------|------------------------------|-------------------------------|
