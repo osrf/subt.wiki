@@ -81,7 +81,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
     * TEAM_NAME: This is the name of your team. This is equivalent to the "Owner" field on the web interface.
-    * CIRCUIT_EVENT: This is the name of the event, and is equivalent to the `Circuit` field on the web interface. The possible values include:
+    * CIRCUIT_EVENT: This is the name of the scenario, and is equivalent to the `Scenario` field on the web interface. The possible values include:
         * "Virtual Stix"
         * "Tunnel Circuit"
         * "Tunnel Practice 1"
