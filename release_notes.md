@@ -1,3 +1,32 @@
+### **2020-07-31**
+
+1. Web visualization of active runs are accessible through the [SubT Portal](https://subtchallenge.world). This feature is limited to registered teams.
+
+2. A [competition clock](https://github.com/osrf/subt/wiki/api#competition-clock) is available on a ROS topic. The competition clock contains the current phase of a run and the time remaining.
+
+3. Expanded the `run.yml` log file to include:
+    1. Greatest cumulative elevation gain by a robot on the team
+    2. Greatest cumulative elevation loss by a robot on the team
+    3. Total cumulative elevation gain by all the robots.
+    4. Total cumulative elevation loss by all the robots.
+    5. Max elevation reached by a robot
+    6. Min elevation reached by a robot
+    7. Greatest distance traveled by a robot on the team.
+    8. Greatest euclidean distance traveled by a robot from the staging area.
+    9. Total distance traveled by all the robots.
+    10. Greatest maximum velocity by a robot.
+    11. Greatest average velocity.
+
+4. Robot position data are streamed to individual log files in the `pos-data` subdirectory, named as <robot_name>-pos.data. The position samples are taken when the robot has moved more than 1m. Each entry in the position data log file consists of space delimited numbers in the format of `<second> <nanosecond> <x> <y> <z>`.
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-708ba026088f1cdc809b64ab0afd5bb7a2ed4872a3585e6b633309c1510316f8?context=repo)
+    * DIGEST:sha256:708ba026088f1cdc809b64ab0afd5bb7a2ed4872a3585e6b633309c1510316f8
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-a43e1d6ff31785fe8fc8258d9f8353b5201b76abc4675fe891e7e0ab13686c8a?context=repo)
+    * DIGEST:sha256:a43e1d6ff31785fe8fc8258d9f8353b5201b76abc4675fe891e7e0ab13686c8a
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-91124adf19e2d81bd7f4c3dc60cc569fae3bc70ab3aab18a08ae02ded8729dc9?context=repo)
+    * DIGEST:sha256:91124adf19e2d81bd7f4c3dc60cc569fae3bc70ab3aab18a08ae02ded8729dc9
+
 ### **2020-07-23**
 
 1. New robot models are available including:
