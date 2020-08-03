@@ -325,11 +325,10 @@ This corresponds to the `.xacro` generated from the "Rviz Visualization" section
 ```
 
 **3\.** To spawn a vehicle into one of the SubT world environments, add two functions similar to the following to include all necessary plugins (e.g. diff-drive for the husky model) to `spawner.rb`.  Integrating a custom model into the vehicle and sensor configuration case statements requires creating and including a custom vehicle spawning function.  
-```
+```ruby
 def spawner(_name, _modelURI, _worldName, _x, _y, _z, _roll, _pitch, _yaw)
   <<-HEREDOC
-  <plugin name="ignition::launch::GazeboFactory"
-          filename="libignition-launch-gazebo-factory.so">
+  <spawn name='#{_name}'>
     <name>#{_name}</name>
     <allow_renaming>false</allow_renaming>
     <pose>#{_x} #{_y} #{_z + 0.2} #{_roll} #{_pitch} #{_yaw}</pose>
@@ -375,7 +374,7 @@ def spawner(_name, _modelURI, _worldName, _x, _y, _z, _roll, _pitch, _yaw)
       </plugin>
     </include>
     </sdf>
-  </plugin>
+  </spawn>
   HEREDOC
 end
 
