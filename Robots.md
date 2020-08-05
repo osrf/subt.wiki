@@ -24,14 +24,14 @@ The X1 UGV is available with the following payload configurations. Any X1 config
                                                                                                     
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 | Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%201)       | 2D short range (5m) lidar  | QVGA camera     | IMU        | Gas detector |                    |              | 0 | 270 |
-| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%202)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 0 | 300 |
-| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%203)       | 3D medium range (100m) lidar | QVGA camera   | IMU        | Gas detector |                    |              | 0 | 320 |
-| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%204)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 0 | 370 |
-| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%205)       | HD camera             | HD camera            | IMU        | Gas detector |                    |              | 0 | 290 |
-| [#6](https://subtchallenge.world/openrobotics/fuel/models/X1%20CONFIG%206)       | 3D long range (300m) lidar   |  HD camera         | IMU        | Gas detector |         Front point lidar (40m)           |       Rear point lidar (40m)       | 0 | 380 |
-| [#7](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 12 | 420 |
-| [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%208)       | 3D medium range (100m) lidar | QVGA camera   | IMU        | Gas detector |                    |              | 12 | 370 |
+| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%201)       | 2D short range (5m) lidar  | QVGA camera     | IMU        | Gas detector |                    |              | 0 | 135 |
+| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%202)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 0 | 150 |
+| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%203)       | 3D medium range (100m) lidar | QVGA camera   | IMU        | Gas detector |                    |              | 0 | 160 |
+| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%204)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 0 | 185 |
+| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%205)       | HD camera             | HD camera            | IMU        | Gas detector |                    |              | 0 | 145 |
+| [#6](https://subtchallenge.world/openrobotics/fuel/models/X1%20CONFIG%206)       | 3D long range (300m) lidar   |  HD camera         | IMU        | Gas detector |         Front point lidar (40m)           |       Rear point lidar (40m)       | 0 | 190 |
+| [#7](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 12 | 210 |
+| [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X1%20Config%208)       | 3D medium range (100m) lidar | QVGA camera   | IMU        | Gas detector |                    |              | 12 | 185 |
 
 ## EXPLORER_X1: Large skid-steer UGV
 
@@ -39,8 +39,8 @@ The X1 UGV is available with the following payload configurations. Any X1 config
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 390 |
-| [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 440 |
+|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 195 |
+| [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_X1_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 220 |
 
 ## EXPLORER_R2: Large roll-hinged skid-steer UGV
 
@@ -50,8 +50,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 470 |
-| [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 520 |
+|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 235 |
+| [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 260 |
 
 ## CERBERUS_ANYMAL_B: Large legged UGV
 
@@ -59,8 +59,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 0 | 435  |
-| [#2](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 12 | 485  |
+| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 0 | 215  |
+| [#2](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 12 | 240  |
 
 ## COSTAR_HUSKY: Large skid-steer UGV
 
@@ -68,8 +68,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 0 | 335  |
-| [#2](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 12 | 385  |
+| [#1](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 0 | 165  |
+| [#2](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 12 | 190  |
 
 ## MARBLE_HUSKY: Large skid-steer UGV
 
@@ -77,8 +77,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 445  |
-| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 495  |
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 220  |
+| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 245  |
 
 ## MARBLE_HD2: Medium tracked UGV
 
@@ -86,8 +86,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 315  |
-| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 365  |
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 155  |
+| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 180  |
 
 ## ROBOTIKA_KLOUBAK: Medium yaw-hinged skid-steer UGV
 
@@ -95,8 +95,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 0 | 290  |
-| [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 12 | 340  |
+| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 0 | 145  |
+| [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 12 | 170  |
 
 ## ROBOTIKA_FREYJA: Small skid-steer UGV
 
@@ -104,8 +104,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 0 | 315  |
-| [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 6 | 340  |
+| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 0 | 155  |
+| [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 6 | 170  |
 
 ## X2: Small skid-steer UGV
 
@@ -113,15 +113,15 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%201)       | 2D short range (5m) lidar  | QVGA camera     | IMU        | Gas detector |                    |              | 0 | 150  |
-| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%202)       | 2D short range (5m) lidar  | HD camera       | IMU        | Gas detector |                    |              | 0 | 160  |
-| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%203)       | 2D long range (30m) lidar   | QVGA camera    | IMU        | Gas detector |                    |              | 0 | 170  |
-| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%204)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 0 | 180  |
-| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%205)       | HD camera             | HD camera            | IMU        | Gas detector |                    |              | 0 | 170  |
-| [#6](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%206)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 0 | 250  |
-| [#7](https://subtchallenge.world/openrobotics/fuel/models/X2%20CONFIG%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |           Front point lidar (40m)         |       Rear point lidar (40m)       | 0 | 260  |
-| [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%208)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 6 | 275  |
-| [#9](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%209)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 6 | 205  |
+| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%201)       | 2D short range (5m) lidar  | QVGA camera     | IMU        | Gas detector |                    |              | 0 | 75  |
+| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%202)       | 2D short range (5m) lidar  | HD camera       | IMU        | Gas detector |                    |              | 0 | 80  |
+| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%203)       | 2D long range (30m) lidar   | QVGA camera    | IMU        | Gas detector |                    |              | 0 | 85  |
+| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%204)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 0 | 90  |
+| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%205)       | HD camera             | HD camera            | IMU        | Gas detector |                    |              | 0 | 85  |
+| [#6](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%206)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 0 | 125  |
+| [#7](https://subtchallenge.world/openrobotics/fuel/models/X2%20CONFIG%207)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |           Front point lidar (40m)         |       Rear point lidar (40m)       | 0 | 130  |
+| [#8](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%208)       | 3D long range (300m) lidar   | HD camera     | IMU        | Gas detector |                    |              | 6 | 135  |
+| [#9](https://app.ignitionrobotics.org/openrobotics/fuel/models/X2%20Config%209)       | 2D long range (30m) lidar   | HD camera      | IMU        | Gas detector |                    |              | 6 | 100  |
 
 ## ROBOTIKA_X2: Small skid-steer UGV
 
@@ -129,7 +129,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/ROBOTIKA_X2_SENSOR_CONFIG_1)       |  2D long range (30m) lidar  |   VGA RGBD camera   | IMU        | Gas detector |                    |              | 0 | 190  |
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/ROBOTIKA_X2_SENSOR_CONFIG_1)       |  2D long range (30m) lidar  |   VGA RGBD camera   | IMU        | Gas detector |                    |              | 0 | 95  |
 
 ## SSCI_X2: Small skid-steer UGV
 
@@ -137,7 +137,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/SSCI_X2_SENSOR_CONFIG_1)       |  2D long range (25m, 360-deg FOV) lidar  |  2 x VGA RGBD cameras   | IMU        | Gas detector |   Upward point lidar (40m)  |              | 0 | 230  |
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/SSCI_X2_SENSOR_CONFIG_1)       |  2D long range (25m, 360-deg FOV) lidar  |  2 x VGA RGBD cameras   | IMU        | Gas detector |   Upward point lidar (40m)  |              | 0 | 115  |
 
 ## SOPHISTICATED_ENGINEERING_X2: Small skid-steer UGV
 
@@ -145,7 +145,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X2_SENSOR_CONFIG_1)       |  HD wide camera  |  HD wide camera   | IMU        | Gas detector |         |              | 0 | 180  |
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X2_SENSOR_CONFIG_1)       |  HD wide camera  |  HD wide camera   | IMU        | Gas detector |         |              | 0 | 90  |
 
 
 ## X3: Small UAV
@@ -154,11 +154,11 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%201) |                       | QVGA camera          | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 80   |
-| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%202) |                       | HD camera            | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 90   |
-| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%203) |                       | QVGA RGBD camera     | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 90   |
-| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%204) |                       | VGA RGBD camera      | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 100  |
-| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%205) |  | VGA RGBD camera | IMU   | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 110  |
+| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%201) |                       | QVGA camera          | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 40   |
+| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%202) |                       | HD camera            | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 45   |
+| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%203) |                       | QVGA RGBD camera     | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 45   |
+| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%204) |                       | VGA RGBD camera      | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 50  |
+| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X3%20UAV%20Config%205) |  | VGA RGBD camera | IMU   | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 55  |
 
 ## MARBLE_QAV500: Small UAV
 
@@ -166,7 +166,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_QAV500_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  VGA RGBD camera | 2 x ToF depth cameras  | IMU | Gas detector | Air pressure sensor, Magnetometer |  0 | 200  |
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_QAV500_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  VGA RGBD camera | 2 x ToF depth cameras  | IMU | Gas detector | Air pressure sensor, Magnetometer |  0 | 100  |
 
 ## CERBERUS_M100: Medium UAV
 
@@ -174,7 +174,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_M100_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  HD wide camera | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 195  |
+| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_M100_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  HD wide camera | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 95  |
 
 ## EXPLORER_DS1: Medium UAV
 
@@ -182,7 +182,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 3 x QVGA RGBD cameras   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 230 |
+|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 3 x QVGA RGBD cameras   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 115 |
 
 ## X4: Large UAV
 
@@ -190,12 +190,12 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%201) |                       | HD camera            | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 130  |
-| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%202) |                       | QVGA RGBD camera     | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 130  |
-| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%203) | 2D short range (5m) lidar  | QVGA camera          | IMU   | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 130  |
-| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%204) | 2D long range (30m) lidar   | HD camera            | IMU  | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 160  |
-| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%205) | HD camera             | HD camera            | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 150  |
-| [#6](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%206) |  | QVGA RGBD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 140  |
+| [#1](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%201) |                       | HD camera            | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 65  |
+| [#2](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%202) |                       | QVGA RGBD camera     | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 65  |
+| [#3](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%203) | 2D short range (5m) lidar  | QVGA camera          | IMU   | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 65  |
+| [#4](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%204) | 2D long range (30m) lidar   | HD camera            | IMU  | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 80  |
+| [#5](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%205) | HD camera             | HD camera            | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 75  |
+| [#6](https://app.ignitionrobotics.org/openrobotics/fuel/models/X4%20UAV%20Config%206) |  | QVGA RGBD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 70  |
 
 ## SOPHISTICATED_ENGINEERING_X4: Large UAV
 
@@ -203,7 +203,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|     
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X4_SENSOR_CONFIG_1) | HD wide camera | HD wide camera | IMU  | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 160  |                                                                                                 
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/SOPHISTICATED_ENGINEERING_X4_SENSOR_CONFIG_1) | HD wide camera | HD wide camera | IMU  | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 80  |                                                                                                 
 
 ## SSCI_X4: Large UAV
 
@@ -211,5 +211,5 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-| [#1](https://subtchallenge.world/openrobotics/fuel/models/SSCI_X4_SENSOR_CONFIG_1) | 3D medium range (100m) lidar | HD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 200  |   
-| [#2](https://subtchallenge.world/openrobotics/fuel/models/SSCI_X4_SENSOR_CONFIG_2) | 2D long range (25m, 360-deg FOV) lidar | VGA RGBD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 185  |  
+| [#1](https://subtchallenge.world/openrobotics/fuel/models/SSCI_X4_SENSOR_CONFIG_1) | 3D medium range (100m) lidar | HD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 100  |   
+| [#2](https://subtchallenge.world/openrobotics/fuel/models/SSCI_X4_SENSOR_CONFIG_2) | 2D long range (25m, 360-deg FOV) lidar | VGA RGBD camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 2 x long range (40m) point lidars (top and bottom) | 0 | 90  |  
