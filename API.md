@@ -45,7 +45,7 @@ These are the sensor specifications:
 | QVGA camera                   | 320x240 60-deg 2D camera                 |
 | QVGA RGBD camera              | 320x240 60-deg RGBD camera, 10m range**  |
 | VGA RGBD camera               | 640x480 60-deg RGBD camera, 10m range**  |
-| RGBD ToF camera               | 224x171 62-deg RGBD camera, 4m range     |
+| ToF camera                    | 224x171 62-deg depth camera, 4m range    |
 | IMU                           | 3-axis accelerometer and gyroscope       |
 | Magnetometer                  | returns the magnetic field vector        |
 | Air pressure sensor           | returns absolute fluid pressure          |
@@ -79,13 +79,18 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 |                 | `/<ROBOT_NAME>/front/left/optical/camera_info`| [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
 |                 | `/<ROBOT_NAME>/front/right/optical/image_raw` | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 |                 | `/<ROBOT_NAME>/front/right/optical/camera_info`| [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
-| RGBD camera     | `/<ROBOT_NAME>/rgbd_camera/depth/points/`     | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
+| RGBD camera     | `/<ROBOT_NAME>/rgbd_camera/depth/points`     | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
 |                 | `/<ROBOT_NAME>/front/camera_info`             | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
 |                 | `/<ROBOT_NAME>/front/image_raw`               | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 |                 | `/<ROBOT_NAME>/front/depth`                   | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 |                 | `/<ROBOT_NAME>/front/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
 |                 | `/<ROBOT_NAME>/front/optical/image_raw`       | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 |                 | `/<ROBOT_NAME>/front/optical/depth`           | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+| TOF camera     | `/<ROBOT_NAME>/tof_front/depth/points`         | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
+|                 | `/<ROBOT_NAME>/tof_front/camera_info`             | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)    |
+|                 | `/<ROBOT_NAME>/tof_front/depth`                   | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/tof_front/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)    |
+|                 | `/<ROBOT_NAME>/tof_front/optical/depth`           | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 | IMU             | `/<ROBOT_NAME>/imu/data`                      | [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)           |
 | Magnetometer    | `/<ROBOT_NAME>/magnetic_field`                | [sensor_msgs/MagneticField](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/MagneticField.html) |
 | Pressure sensor | `/<ROBOT_NAME>/air_pressure`                  | [sensor_msgs/FluidPressure](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/FluidPressure.html) |
