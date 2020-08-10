@@ -100,19 +100,20 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 
 For 2D camera, Stereo camera, and RGBD camera sensors, the image and depth data are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
 
-# Gimbal
+# Joints & Gimbals
 
-Some robots utilize a gimbal to rotate sensors to see different view angles around the robot. 
+Some robots utilize a gimbal to rotate sensors to see different view angles around the robot or have other active joints (e.g., legs or flippers) for increasing maneuverability over uneven terrain.
 
-The angles of the gimbal axes can be accessed through the `<ROBOT_NAME>/joint_state` topic. For example, the MARBLE Husky's pan-tilt gimbal has joints named `pan_gimbal_joint` and `tilt_gimbal_joint`. The gimbal angles may be controlled by publishing ROS messages on the command topics listed below. You can check which control topics are active for your gimbal-carrying robot using `rostopic list | grep rate_cmd`.
+The angles of relevant robot joints can be accessed through the `<ROBOT_NAME>/joint_state` topic. For example, the MARBLE Husky's pan-tilt gimbal has joints named `pan_gimbal_joint` and `tilt_gimbal_joint`. The joint angles may be controlled by publishing ROS messages on the command topics listed below. As robot models were submitted by Systems Track teams to match their hardware counterparts, the message and command type varies across different robots as listed.
 
-| ROS Topic               | Description          | Message type |
-|-------------------------|----------------------|--------------|
-| `/<ROBOT_NAME>/joint_state` | Gimbal joint angles [rad] and rates [rad/s] | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) |
-| `/<ROBOT_NAME>/pan_tilt/pan_rate_cmd_double` | Gimbal pan angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) |
-| `/<ROBOT_NAME>/pan_tilt/tilt_rate_cmd_double` | Gimbal tilt angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
-| `/<ROBOT_NAME>/lidar_gimbal/roll_rate_cmd_double` | Gimbal roll angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
-| `/<ROBOT_NAME>/lidar_gimbal/pan_rate_cmd_double` | Gimbal pan angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
+| ROS Topic               | Description          | Message type | Applicable Robot(s) |
+|-------------------------|----------------------|--------------|---------------------|
+| `/<ROBOT_NAME>/joint_state` | Joint angles [rad] and rates [rad/s] | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) | All with active joints |
+| `/<ROBOT_NAME>/pan_tilt/<AXIS>_rate_cmd_double` | Angular rate command for a single axis of a pan/tilt gimbal | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) | MARBLE Husky, MARBLE HD2 | 
+| `/<ROBOT_NAME>/lidar_gimbal/<AXIS>_rate_cmd_double` | Angular rate command for a a single axis of a lidar gimbal (roll or pan axes) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CSIRO Data61 OzBot ATR, CTU-CRAS-NORLAB Absolem |
+| `/<ROBOT_NAME>/flippers_cmd_pos/<FLIPPER>` | Flipper angular position command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem |
+| `/<ROBOT_NAME>/flippers_cmd_vel/<FLIPPER>` | Flipper angular velocity command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem | 
+| `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | CERBERUS ANYmal B | 
 
 # Communications
 
