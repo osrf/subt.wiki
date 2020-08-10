@@ -39,7 +39,7 @@ These are the sensor specifications:
 | 3D medium range lidar         | 100m 360-deg +/-15 deg vertical lidar**  |
 | 3D long range lidar           | 300m 360-deg +/-15 deg vertical lidar    |
 | Point lidar                   | range sensor (40m)                       |
-| HD camera                     | 1280x960 60-deg 2D camera                |
+| HD camera                     | 1280x960 60-deg 2D camera**              |
 | HD wide camera                | 1280x960 115-deg 2D camera**             |
 | VGA wide camera               | 640x360 130-deg 2D camera                |
 | QVGA camera                   | 320x240 60-deg 2D camera                 |
@@ -102,15 +102,17 @@ For 2D camera, Stereo camera, and RGBD camera sensors, the image and depth data 
 
 # Gimbal
 
-Some robots utilize a pan/tilt gimbal to rotate sensors to see different view angles around the robot. 
+Some robots utilize a gimbal to rotate sensors to see different view angles around the robot. 
 
-The angles of the pan and tilt axes can be accessed through the `<ROBOT_NAME>/joint_state` topic with the names `pan_gimbal_joint` and `tilt_gimbal_joint`. The gimbal pan and tilt angles may be controlled by publishing ROS messages on the command topics listed below.
+The angles of the gimbal axes can be accessed through the `<ROBOT_NAME>/joint_state` topic. For example, the MARBLE Husky's pan-tilt gimbal has joints named `pan_gimbal_joint` and `tilt_gimbal_joint`. The gimbal angles may be controlled by publishing ROS messages on the command topics listed below. You can check which control topics are active for your gimbal-carrying robot using `rostopic list | grep rate_cmd`.
 
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
 | `/<ROBOT_NAME>/joint_state` | Gimbal joint angles [rad] and rates [rad/s] | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) |
 | `/<ROBOT_NAME>/pan_tilt/pan_rate_cmd_double` | Gimbal pan angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) |
 | `/<ROBOT_NAME>/pan_tilt/tilt_rate_cmd_double` | Gimbal tilt angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
+| `/<ROBOT_NAME>/lidar_gimbal/roll_rate_cmd_double` | Gimbal roll angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
+| `/<ROBOT_NAME>/lidar_gimbal/pan_rate_cmd_double` | Gimbal pan angular rate command | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) |
 
 # Communications
 
