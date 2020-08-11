@@ -5,4 +5,4 @@
 * [API](https://github.com/osrf/subt/wiki/api)
 * [Robots](https://github.com/osrf/subt/wiki/Robots)
 * [System Requirements](https://github.com/osrf/subt/wiki/System%20Requirements)
-* [Forum](https://community.subtchallenge.com)
+* [SubT Challenge Community Forum](https://community.subtchallenge.com)
