@@ -8,7 +8,7 @@ Docker images are required. Registered teams can utilize a private Docker reposi
 
 2. Create and [test your Docker image](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose). This docker image must contain your solution, and your solution must [run automatically](https://docs.docker.com/engine/reference/builder/#entrypoint). There are numerous resources online that describe how to install, setup, and use Docker. If you want a good starting point, please look at [this tutorial](https://github.com/osrf/subt/wiki/Docker%20System%20Setup).
 
-3. Upload your Docker image to a repository. The following instructions assume you are using a provided AWS ERC based repository.
+3. Upload your Docker image to a repository. The following instructions assume you are using a provided AWS ECR based repository.
 
     Make sure you have installed the [AWS CLI](https://aws.amazon.com/cli/) tool, and configured it with your team's credentials. These credentials will be provided to you. If you don't have credentials, then please contact us at nate@osrfoundation.org.
 
