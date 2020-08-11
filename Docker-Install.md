@@ -37,6 +37,8 @@ Docker has two available versions: Community Edition (CE) and Enterprise Edition
 
 ## Install Nvidia Docker
 
+Make sure you have followed the instructions above to install Docker first.
+
 1. Remove old versions of [Nvidia Docker](https://github.com/NVIDIA/nvidia-docker):
 
         docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f
