@@ -11,6 +11,7 @@ There are a few options to install the **SubT Simulator** software on your syste
 # Next Steps
 
 1. Run through the [tutorials](https://github.com/osrf/subt/wiki/Tutorials).
-3. Learn about [Cloudsim](https://github.com/osrf/subt/wiki/Cloudsim).
+1. Learn about [Cloudsim](https://github.com/osrf/subt/wiki/Cloudsim).
 1. Configure your [robot team](https://github.com/osrf/subt/wiki/Robots).
-2. Review the SubT Virtual Testbed ROS [API](https://github.com/osrf/subt/wiki/API).
+1. Review the SubT Virtual Testbed ROS [API](https://github.com/osrf/subt/wiki/API).
+1. Try the [Hello World examples](https://github.com/osrf/subt_hello_world).
