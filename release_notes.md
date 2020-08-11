@@ -1,3 +1,28 @@
+### **2020-08-11**
+
+1. Updates to the `events.yml` log file include:
+    1. [Log dead battery events](https://github.com/osrf/subt/pull/533).
+    2. [Log vehicle flip events](https://github.com/osrf/subt/pull/519).
+
+1. [A record of marsupial pairs](https://github.com/osrf/subt/pull/531) is stored in the `summary.yml` log file. 
+
+1. [Fix optical frames for cerberus_m100, marble_qav500, robotika_freyja](https://github.com/osrf/subt/pull/525) models.
+
+1. New robot models
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2)
+    1. [CERBERUS_GAGARIN_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_GAGARIN_SENSOR_CONFIG_1)
+    1. [CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_1)
+    1. [CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_2)
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-4730ea19414e78f383f93a5f4a2c06d0f45022fbf683c58ac89ce3a177d5b002?context=repo)
+    * DIGEST:sha256:4730ea19414e78f383f93a5f4a2c06d0f45022fbf683c58ac89ce3a177d5b002
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-b59696baa3e92a86b2647cfc3006d4ec1fc607e57e48c77abb27014efe95189d?context=repo)
+    * DIGEST:sha256:b59696baa3e92a86b2647cfc3006d4ec1fc607e57e48c77abb27014efe95189d
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-a06c7fbc4eeb3607e841ecbe5b013dcf0aa112b8e6557ecc7880d9f0223ec565?context=repo)
+    * DIGEST:sha256:a06c7fbc4eeb3607e841ecbe5b013dcf0aa112b8e6557ecc7880d9f0223ec565
+
 ### **2020-07-31**
 
 1. Web visualization of active runs are accessible through the [SubT Portal](https://subtchallenge.world). This feature is limited to registered teams.
