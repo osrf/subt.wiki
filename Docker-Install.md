@@ -99,37 +99,3 @@ Then you probably need to install nvidia drivers on your host machine using:
         sudo apt-get install nvidia-384
 
 Reboot your machine after installing the drivers.
-
-## Build the SubT image ##
-
-**WARNING** These are legacy instructions that use Gazebo9. As of May 2019, SubT requires the use of Ignition Gazebo.
-
-1. Download the Docker SubT image and some scripts:
-
-
-        mkdir -p ~/subt_docker/subt && cd ~/subt_docker/subt
-        wget https://raw.githubusercontent.com/osrf/subt/master/docker/subt_sim_entry/Dockerfile 
-        cd ..
-        wget https://raw.githubusercontent.com/osrf/subt/master/docker/build.bash
-        wget https://raw.githubusercontent.com/osrf/subt/master/docker/run.bash
-        wget https://raw.githubusercontent.com/osrf/subt/master/docker/join.bash
-        chmod u+x build.bash run.bash join.bash
-
-1. Build the SubT Docker image:
-
-
-        ./build.bash subt
-
-1. Run the SubT container:
-
-
-        ./run.bash subt
-
-1. Test your SubT installation:
-
-        roslaunch subt_gazebo competition.launch
-
-1. You can also open another terminal and join the running docker instance using:
-
-        ./join.bash subt
-
