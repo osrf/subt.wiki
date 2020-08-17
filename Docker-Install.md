@@ -61,7 +61,7 @@ Make sure you have followed the instructions above to install Docker first.
 
 1. Verify the installation:
 
-        docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi
+        docker run --runtime=nvidia --rm nvidia/cuda:10.2-base nvidia-smi
         # if that command fails because it requires CUDA 10
         # but you have CUDA 9, try the following instead:
         docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
