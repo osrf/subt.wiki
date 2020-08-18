@@ -105,12 +105,26 @@ Potential `key:value` pairs include:
     3. `type:decision` Indicates a robot has reached a branch in the tunnel.
     4. `type:elevation` Indicates a robot is traversing a tile with elevation.
 
-1. **Artifact report** Logged when an artifact report is attempted.
+1. **Failed artifact report** Logged when an artifact report is attempted, but fails due to a rule violation.
 
 ```
 - event:
-  type: [artifact_report_score_finished, artifact_report_not_started, artifact_report_limit_exceeded, artifact_report_unknown_artifact, artifact_report_scored]
+  type: [artifact_report_score_finished, artifact_report_not_started, artifact_report_limit_exceeded, artifact_report_unknown_artifact]
   time_sec: <sim_time_seconds>
+  total_score: <total_score>
+```
+
+1. **Attempted artifact report** Logged when an artifact report is attempted.
+
+```
+- event:
+  type: artifact_report_attempt
+  time_sec: <sim_time_seconds>
+  reported_pose: <reported_pose_of_the_artifact>
+  reported_artifact_type: <artifact_type>
+  closest_artifact_name: <model_name_of_the_artifact>
+  distance: <distance_between_reported_and_actual_pose>
+  points_scored: <points_scored_from_this_attempt>
   total_score: <total_score>
 ```
 
