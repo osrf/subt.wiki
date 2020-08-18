@@ -138,3 +138,46 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
       elapsed_sim_time: <elapsed_sim_time_seconds>
       total_score: <total_score>
     ```
+
+# Run log
+
+The `run.yml` file contains detailed information about a simulation run. The following information is recorded in this file.
+
+```
+marsupials:
+  <parent robot name>: <child robot name>
+artifacts_found: <number of artifacts found>
+robot_count: <total robot count>
+unique_robot_count: <total number of unique robots>
+sim_time: <total simulation time>
+real_time: <total real time>
+artifact_report_count: <Number of artifact reports>
+duplicate_report_count: <Number of duplicate reports>
+closest_artifact_report:
+  name: <Name of artifact>
+  type: <Type of artifact>
+  true_pos: <True X Y Z position>
+  reported_pos: <Reported X Y Z position>
+  distance: <Distance between reported and true position>
+first_artifact_report: <First artifact report time in seconds>
+last_artifact_report: <Last artifact report time in seconds>
+mean_time_between_successful_artifact_reports: <Mean time between artifact reports in seconds>
+greatest_distance_traveled: <Greatest distance traveled by a robot in meters>
+greatest_distance_traveled_robot: <Name of the robot that traveled the greatest distance>
+greatest_euclidean_distance_from_start: <Greatest Euclidean distance from the starting area>
+greatest_euclidean_distance_from_start_robot: <Name of the robot that traveled the greatest Euclidean distance from the starting area>
+total_distance_traveled: <Total distance traveled by all of the robots>
+greatest_max_vel: <Greatest maximum velocity in m/s>
+greatest_max_vel_robot: <Name of the robot that achieved the greatest_max_vel>
+greatest_avg_vel: <Greatest average velocity in m/s>
+greatest_avg_vel_robot: <Name of the robot that achieved the greatest_avg_vel>
+greatest_elevation_gain: <Greatest elevation gain in m>
+greatest_elevation_gain_robot: <Name of the robot that achieved the greatest_elevation_gain>
+greatest_elevation_loss:  <Greatest elevation loss in m>
+greatest_elevation_loss_robot: <Name of the robot that achieved the greatest_elevation_loss>
+total_elevation_gain: <Total elevation gain of all of the robots>
+total_elevation_loss: <Total elevation loss of all of the robots>
+max_elevation_reached: <Maximum elevation reached in m>
+max_elevation_reached_robot: <Name of the robot that achieved the maximum elevation>
+min_elevation_reached: <Minimum elevation reached in m>
+min_elevation_reached_robot: <Name of the robot that achieved the minimum elevation>
