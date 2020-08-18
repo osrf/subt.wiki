@@ -61,97 +61,80 @@ ign service -s /world/default/playback/control --reqtype ignition.msgs.LogPlayba
 A time series of events are recorded in the `events.yml` file. Each event has a `type` field that indicates what kind of event occurred and a `time_sec` field that indicates when, in simulation time, the event occurred. The following is a list of events types.
 
 1. **Dead Battery**: Logged when a robot's battery run out.
-
-```
-- event:
-  type: dead_battery
-  time_sec: <sim_time_seconds>
-  robot: <robot_name>
-```
-
+    ```
+    - event:
+      type: dead_battery
+      time_sec: <sim_time_seconds>
+      robot: <robot_name>
+    ```
 1. **Breadcrumb deployment**: Logged when a breadcrumb deployment is attempted.
-
-```
-- event:
-  type: breadcrumb_deploy
-  time_sec: <sim_time_seconds>
-  robot: <robot_name>
-```
-
+    ```
+    - event:
+      type: breadcrumb_deploy
+      time_sec: <sim_time_seconds>
+      robot: <robot_name>
+    ```
 1. **Marsupial detachment**: Logged when a child vehicle detaches from a parent vehicle.
-
-```
-- event:
-  type: detach
-  time_sec: <sim_time_seconds>
-  robot: <parent_robot_name>
-```
-
+    ```
+    - event:
+      type: detach
+      time_sec: <sim_time_seconds>
+      robot: <parent_robot_name>
+    ```
 1. **Region of interest**: Logged when a robot enters or leaves a region of interest.
+    ```
+    - event:
+      type: detect
+      time_sec: <sim_time_seconds>
+      robot: <robot_name>
+      state: [enter, exit] # Indicates if the robot has entered or exited the artifact region.
+      extra:
+        <key>: <value>
+    ```
+    Potential `key:value` pairs include:
 
-```
-- event:
-  type: detect
-  time_sec: <sim_time_seconds>
-  robot: <robot_name>
-  state: [enter, exit] # Indicates if the robot has entered or exited the artifact region.
-  extra:
-    <key>: <value>
-```
-
-Potential `key:value` pairs include:
-    1. `type:artifact_proximity` Indicates a robot has entered/exited a region around an artifact
-    2. `type:vertical` Indicates a robot has entered/exited a vertical shaft.
-    3. `type:decision` Indicates a robot has reached a branch in the tunnel.
-    4. `type:elevation` Indicates a robot is traversing a tile with elevation.
-
+        1. `type:artifact_proximity` Indicates a robot has entered/exited a region around an artifact
+        2. `type:vertical` Indicates a robot has entered/exited a vertical shaft.
+        3. `type:decision` Indicates a robot has reached a branch in the tunnel.
+        4. `type:elevation` Indicates a robot is traversing a tile with elevation.
 1. **Failed artifact report** Logged when an artifact report is attempted, but fails due to a rule violation.
-
-```
-- event:
-  type: [artifact_report_score_finished, artifact_report_not_started, artifact_report_limit_exceeded, artifact_report_unknown_artifact]
-  time_sec: <sim_time_seconds>
-  total_score: <total_score>
-```
-
+    ```
+    - event:
+      type: [artifact_report_score_finished, artifact_report_not_started, artifact_report_limit_exceeded, artifact_report_unknown_artifact]
+      time_sec: <sim_time_seconds>
+      total_score: <total_score>
+    ```
 1. **Attempted artifact report** Logged when an artifact report is attempted.
-
-```
-- event:
-  type: artifact_report_attempt
-  time_sec: <sim_time_seconds>
-  reported_pose: <reported_pose_of_the_artifact>
-  reported_artifact_type: <artifact_type>
-  closest_artifact_name: <model_name_of_the_artifact>
-  distance: <distance_between_reported_and_actual_pose>
-  points_scored: <points_scored_from_this_attempt>
-  total_score: <total_score>
-```
-
+    ```
+    - event:
+      type: artifact_report_attempt
+      time_sec: <sim_time_seconds>
+      reported_pose: <reported_pose_of_the_artifact>
+      reported_artifact_type: <artifact_type>
+      closest_artifact_name: <model_name_of_the_artifact>
+      distance: <distance_between_reported_and_actual_pose>
+      points_scored: <points_scored_from_this_attempt>
+      total_score: <total_score>
+   ```
 1. **Flip** Logged when a robot flips over.
-
-```
-- event:
-  type: flip
-  time_sec: <sim_time_seconds>
-  robot: <robot_name>
-```
-
+    ```
+    - event:
+      type: flip
+      time_sec: <sim_time_seconds>
+      robot: <robot_name>
+    ```
 2. **Start** Logged when a simulation run starts.
-
-```
-- event:
-  type: started
-  time_sec: <sim_time_seconds>
-```
-
+    ```
+    - event:
+      type: started
+      time_sec: <sim_time_seconds>
+    ```
 3. **Finished** Logged when a simulation run finishes.
- 
-```
-- event:
-  type: finished
-  time_sec: <sim_time_seconds>
-  elapsed_real_time: <elapsed_real_time_seconds>
-  elapsed_sim_time: <elapsed_sim_time_seconds>
-  total_score: <total_score>
-```
+    ```
+    - event:
+      type: finished
+      time_sec: <sim_time_seconds>
+      elapsed_real_time: <elapsed_real_time_seconds>
+      elapsed_sim_time: <elapsed_sim_time_seconds>
+      total_score: <total_score>
+    ```
