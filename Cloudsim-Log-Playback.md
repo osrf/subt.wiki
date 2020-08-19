@@ -141,6 +141,22 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
       elapsed_sim_time: <elapsed_sim_time_seconds>
       total_score: <total_score>
     ```
+3. **Duplicate artifact report** Logged when a duplicate artifact report is attempted.
+    ```
+    - event:
+      type: duplicate_artifact_report
+      time_sec: <sim_time_seconds>
+      reported_pose: <reported_pose_of_the_artifact>
+      reported_artifact_type: <artifact_type>
+    ```
+3. **Unknown artifact report** Logged when an unknown artifact report occurs.
+    ```
+    - event:
+      type: unknown_artifact_type
+      time_sec: <sim_time_seconds>
+      reported_pose: <reported_pose_of_the_artifact>
+      reported_artifact_type: <artifact_type>
+    ```
 
 # Run log
 
