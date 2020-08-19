@@ -4,6 +4,8 @@ After you have submitted a solution through the [Portal](https://subtchallenge.w
 
 A state log file, ending in `.tlog`, contains simulation state, such as pose information for all models. It's possible to playback a state log file using Ignition Gazebo to visualize a run using the Ignition Gazebo GUI.
 
+It's possible that there is also a `.tlog-journal` file present. You can ignore this file.
+
 ## Step 1: Download and unpack a log file
 
 On each simulation row listed on the Submissions card on your [dashboard](https://subtchallenge.world/compete) (make sure to login) is a download icon. Click this button to open a drop-down menu that lists the available logs. The first menu option, called "Download Logs" contains the simulation state log and SubT scoring logs. The other menu options contain logs for each robot on your team.
