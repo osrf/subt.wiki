@@ -260,6 +260,8 @@ The competition clock counts down the time remaining in a phase. There are three
 2. `run`: This phase is active from when the scored competition run starts to when the run duration has elapsed, or earlier if the run is ended manually. See [Starting and Finishing a Trial](https://github.com/osrf/subt/wiki/api#starting-and-finishing-a-trial) for instructions on manually starting/ending this phase.
 3. `finished`: This phase is active when the competition run finishes.
 
+The competition clock requires the `durationSec:=<sim_seconds_allowed>`, otherwise the `run` phase will display zero.
+
 ```
 rostopic echo /subt/run_clock
 ```
