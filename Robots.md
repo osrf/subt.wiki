@@ -210,7 +210,7 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 3 x QVGA RGBD cameras   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 115 |
+|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 3 x VGA RGBD cameras   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 115 |
 
 ## X4: Large UAV
 
