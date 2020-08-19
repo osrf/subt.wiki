@@ -201,3 +201,7 @@ You can use these log files to plot the path of a robot. If you have `gnuplot` i
 ```
 > plot 'file-pose.data' using 3:4 with lines;
 ```
+
+# Ignition Gazebo server log
+
+Ignition Gazebo logs information, warnings, and errors to the `server_console.log` file. You can use this log file to help debug simulation errors.
