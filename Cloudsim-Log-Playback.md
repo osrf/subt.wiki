@@ -182,3 +182,20 @@ max_elevation_reached: <Maximum elevation reached in m>
 max_elevation_reached_robot: <Name of the robot that achieved the maximum elevation>
 min_elevation_reached: <Minimum elevation reached in m>
 min_elevation_reached_robot: <Name of the robot that achieved the minimum elevation>
+```
+
+# Robot position data
+
+Each robot will record its location over time in a file in the `pos-data` subdirectory. Each line within one of the log files has the following format
+
+```
+sim_time_seconds sim_time_nanoseconds x y z
+```
+
+The x,y,z components are in the global coordinate frame. An entry is added to these log files whenever a robot moves more than 1 meter from its previous position.
+
+You can use these log files to plot the path of a robot. If you have `gnuplot` installed, then you could plot the x,y path of a robot using something similar to 
+
+```
+> plot 'file-pose.data' using 3:4 with lines;
+```
