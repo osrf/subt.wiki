@@ -205,3 +205,7 @@ You can use these log files to plot the path of a robot. If you have `gnuplot` i
 # Ignition Gazebo server log
 
 Ignition Gazebo logs information, warnings, and errors to the `server_console.log` file. You can use this log file to help debug simulation errors.
+
+# Deprecated log files
+
+1. `subt_<CIRCUIT>_<DATETIME>.log` has been superseded by `events.yml` and `run.yml`.
