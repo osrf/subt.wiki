@@ -86,6 +86,7 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
     - event:
       type: detect
       time_sec: <sim_time_seconds>
+      detector: <tile_or_artifact_name>
       robot: <robot_name>
       state: [enter, exit] # Indicates if the robot has entered or exited the artifact region.
       extra:
