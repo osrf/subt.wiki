@@ -14,6 +14,7 @@ A model submission consists of a single ROS package with a name following the th
 * A `spawner.rb` file that contains a `spawn` function that returns the SDF string for spawning the model into ignition-gazebo. This file will be included by the main SubT launch files to spawn the model. It is assumed that this file will reside in `<package>/launch/`
 * `vehicle_topics.launch` which launches the ROS-IGN bridge needed by the model. This launch file is to be used by `spawner.rb`
 * `description.launch` which sets the robot\_description parameter of the robot from the URDF file. This launch file is also to be used by `spawner.rb`
+* A folder of thumbnails for displaying the model on the SubT Tech Repo. [This helper script](https://github.com/osrf/subt/blob/master/subt_ign/scripts/capture_thumbnails.sh) is useful for producing thumbnails.
 
 Here's an example directory structure:
 
@@ -54,7 +55,7 @@ submitted_models
 6 directories, 25 files
 ```
 
-A team submission will be in the form of a PR to the [SubT Tech Repo](https://github.com/osrf/subt) that adds a new directory to `submitted_models`. To launch a robot submitted by a team, the ROS package name is passed to `robotConfigX` parameter of the SubT launch files.
+A team submission will be in the form of a PR to the [SubT Tech Repo](https://github.com/osrf/subt) that adds a new directory to `submitted_models`. To launch a robot submitted by a team, the ROS package name is passed to `robotConfigX` parameter of the ign launch files.
 
 The [team\_submission\_example](https://github.com/osrf/subt/tree/team_submission_example/submitted_models/husky_migration_sensor_config_1) contains an example package called `husky_migration_sensor_config_1`. To test this robot, locally (before it becomes available on Fuel), teams can clone the repository by running `git clone https://github.com/osrf/subt -b team_submission_example` and running
 
