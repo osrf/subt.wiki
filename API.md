@@ -1,4 +1,4 @@
-The control of a SubT team encompasses the access to each robot's sensors and actuators, the ability to navigate each robot to the right location, and optionally, the communication among team members to distribute the tasks. Additionally, the location of multiple artifacts need to be reported. SubT provides a combination of ROS and C++ interfaces to manage these tasks. This section explains these interfaces grouped by type.
+The control of a SubT Challenge team encompasses the access to each robot's sensors and actuators, the ability to navigate each robot to the right location, and optionally, the communication among team members to distribute the tasks. Additionally, the location of multiple artifacts need to be reported. The SubT Virtual Testbed provides a combination of ROS and C++ interfaces to manage these tasks. This section explains these interfaces grouped by type.
 
 # Navigation
 
@@ -132,7 +132,7 @@ These features have been implemented in a C++ library (*libCommsClient.so*). Thi
 * **CommsClient(localAddress)**: This is the class constructor and accepts a local address. An address is a
 string representing a unique identifier.
 
-    **Important**: In SubT, the address should match the name of the robot in Gazebo.
+    **Important**: The address should match the name of the robot in Gazebo.
 
 * **Bind(callback, address, port)**: This method binds an address and port to a virtual socket, and sends incoming messages to the specified callback.
 
@@ -174,7 +174,7 @@ string representing a unique identifier.
 
 # Breadcrumbs
 
-A breadcrumb is a communications device attached to a ground vehicle than can be dropped into the world.  The goal of breadcrumbs is to extend the communication range among the team. In the SubT context, once a breadcrumb is deployed, it cannot move. It operates as a static network relay.
+A breadcrumb is a communications device attached to a ground vehicle than can be dropped into the world.  The goal of breadcrumbs is to extend the communication range among the team. In the SubT Simulator, once a breadcrumb is deployed, it cannot move. It operates as a static network relay.
 
 A breadcrumb deployment can be requested by publishing a ROS message on topic `/<ROBOT_NAME>/breadcrumb/deploy` (e.g.: `/X1/breadcrumb/deploy`). The type of the message is `std_msgs/Empty`. The ground vehicle configurations that include breadcrumbs, and the finite number available, are listed on the [Robots Wiki](https://github.com/osrf/subt/wiki/robots). 
 
@@ -260,7 +260,7 @@ The competition clock counts down the time remaining in a phase. There are three
 2. `run`: This phase is active from when the scored competition run starts to when the run duration has elapsed, or earlier if the run is ended manually. See [Starting and Finishing a Trial](https://github.com/osrf/subt/wiki/api#starting-and-finishing-a-trial) for instructions on manually starting/ending this phase.
 3. `finished`: This phase is active when the competition run finishes.
 
-The competition clock requires the `durationSec:=<sim_seconds_allowed>`, otherwise the `run` phase will display zero.
+The competition clock requires the launch argument `durationSec:=<sim_seconds_allowed>`, otherwise the `run` phase will display zero.
 
 ```
 rostopic echo /subt/run_clock
