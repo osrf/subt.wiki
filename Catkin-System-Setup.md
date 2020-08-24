@@ -57,7 +57,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 
    [Team Configuration](https://github.com/osrf/subt/wiki/Team%20Configuration) to understand how to choose the robots in your team and [Custom Control](https://github.com/osrf/subt/wiki/Custom%20Control) for a basic example of a controller that can be used as a starting point for your solution.
 
-# Updating the SubT simulator.
+# Updating the SubT Simulator
 
 You can get the most recent simulation models by running the following command:
 
@@ -71,4 +71,10 @@ You can get the most recent code with:
 cd ~/subt_ws/src/subt
 git checkout master
 git pull origin master
+```
+
+And update Ignition Gazebo with:
+
+```
+sudo apt-get update && sudo apt-get upgrade ignition-blueprint
 ```
