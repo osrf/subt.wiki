@@ -1,4 +1,4 @@
-A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument marsupial#:=<parentRobotName>:<childRobotName> where parentRobotName and childRobotName are names of robots specified using robotName#. There are limited combinations of supported parent-child relationships, see the [robot list](https://github.com/osrf/subt/wiki/Robots).
+A marsupial robot is capable of carrying another robot into the environment until they are programmatically detached. To spawn a marsupial configuration, use the ign launch command line argument `marsupial#:=parentRobotName:childRobotName`, where `parentRobotName` and `childRobotName` are names of robots specified using `robotName#`. There are limited combinations of supported parent-child relationships, see the [robot list](https://github.com/osrf/subt/wiki/Robots).
 
 See the [API](https://github.com/osrf/subt/wiki/api#marsupials) for instructions on how to perform a marsupial detachment.
 
