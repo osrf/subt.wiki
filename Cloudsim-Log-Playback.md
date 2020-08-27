@@ -81,7 +81,7 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
     - event:
       type: detach
       time_sec: <sim_time_seconds>
-      robot: <parent_robot_name>
+      robot: <child_robot_name>
     ```
 1. **Region of interest**: Logged when a robot enters or leaves a region of interest.
     ```
