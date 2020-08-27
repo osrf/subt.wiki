@@ -157,7 +157,6 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
       reported_pose: <reported_pose_of_the_artifact>
       reported_artifact_type: <artifact_type>
     ```
-
 3. **Max rock fall** Logged when a rock fall ran out of deployments.
     ```
     - event:
@@ -165,6 +164,14 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
       time_sec: <sim_time_seconds>
       model: <rock_fall_model_name>
     ```
+3. **Max breadcrumb** Logged when a robot runs out of breadcrumb deployments.
+    ```
+    - event:
+      type: max_breadcrumb_deploy
+      time_sec: <sim_time_seconds>
+      robot: <robot_name>
+    ```
+
 # Run log
 
 The `run.yml` file contains detailed information about a simulation run. The following information is recorded in this file.
