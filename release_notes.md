@@ -1,3 +1,21 @@
+### **2020-08-27**
+
+1. [Corrected path for Freyja model.xacro file wheel.dae reference.](https://github.com/osrf/subt/pull/576).
+1. [Log max rock fall events](https://github.com/osrf/subt/pull/574).
+1. [Fix explorer ds1 xacro file and robotka x2 spawner.rb](https://github.com/osrf/subt/pull/570).
+1. [Fix explorer r2 marsupial link](https://github.com/osrf/subt/pull/573).
+1. [Absolem: Synchronize Xacro and SDF files](https://github.com/osrf/subt/pull/542).
+1. [Send back score of a duplicate report](https://github.com/osrf/subt/pull/572).
+1. [Log robot names and configurations in run.yml](https://github.com/osrf/subt/pull/571).
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-946e75151f40a0513d54414bc42c29667d589faf3b4fc87d1925832a781510d3?context=repo)
+    * DIGEST:sha256:946e75151f40a0513d54414bc42c29667d589faf3b4fc87d1925832a781510d3
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-2110602003c61dd1ddb82bf3e98a23b7a322c91ea5876bc2edcb2e6d133ed181?context=repo)
+    * DIGEST:sha256:2110602003c61dd1ddb82bf3e98a23b7a322c91ea5876bc2edcb2e6d133ed181
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-a2a81c683774450c6e0bba9ad116606a7e95fdaff0d6bbe3bc8db96df5bd45d4?context=repo)
+    * DIGEST:sha256:a2a81c683774450c6e0bba9ad116606a7e95fdaff0d6bbe3bc8db96df5bd45d4
+
 ### **2020-08-11**
 
 1. Updates to the `events.yml` log file include:
