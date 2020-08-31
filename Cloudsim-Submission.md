@@ -46,7 +46,7 @@ Docker images are required. Registered teams can utilize a private Docker reposi
 
     1. Each robot must have a unique name. The name must have only alpha-numeric characters.
 
-    1. Specify the URL of your Docker image for the robot. This can the URL provided from the `subt_docker.bash` script, or from another source such as DockerHub.
+    1. Specify the URL of your Docker image for the robot. This can the URL provided from the `subt_docker.bash` script, or from another source such as DockerHub. Here is an example URL: `200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed`
 
     1. Choose the robot type from the dropdown box.
 
