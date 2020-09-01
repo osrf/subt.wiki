@@ -1,3 +1,19 @@
+### **2020-09-01**
+
+1. [Distribute niosh docker layers, and rename NIOSH tiles](https://github.com/osrf/subt/pull/582).
+1. [Publish robot name and type information](https://github.com/osrf/subt/pull/584).
+1. [Log breadcrumb events](https://github.com/osrf/subt/pull/555).
+1. [Fix direction of lights on robot Robotika Freyja](https://github.com/osrf/subt/pull/588).
+1. [Fix typos in readme](https://github.com/osrf/subt/pull/586/files). 
+
+#### Docker Images (In progress)
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-X?context=repo)
+    * DIGEST:sha256:X
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-X?context=repo)
+    * DIGEST:sha256:X
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-X?context=repo)
+    * DIGEST:sha256:X
+
 ### **2020-08-27**
 
 1. [Corrected path for Freyja model.xacro file wheel.dae reference.](https://github.com/osrf/subt/pull/576).
