@@ -7,12 +7,12 @@
 1. [Fix typos in readme](https://github.com/osrf/subt/pull/586/files). 
 
 #### Docker Images (In progress)
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-X?context=repo)
-    * DIGEST:sha256:X
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-X?context=repo)
-    * DIGEST:sha256:X
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-X?context=repo)
-    * DIGEST:sha256:X
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-83d3631063a7905992e9a44959b06871598049566548bffb894bd282b05973ff?context=repo)
+    * DIGEST:sha256:83d3631063a7905992e9a44959b06871598049566548bffb894bd282b05973ff
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-ba48ae2057f346b888bd47b3ae3e1072e93c76274cb96a20425e1f2f330fa477?context=repo)
+    * DIGEST:sha256:ba48ae2057f346b888bd47b3ae3e1072e93c76274cb96a20425e1f2f330fa477
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-490acaf4c26684d3ce77a51bc41bf96ef444378d46d726f5a84a0bb18949de53?context=repo)
+    * DIGEST:sha256:490acaf4c26684d3ce77a51bc41bf96ef444378d46d726f5a84a0bb18949de53
 
 ### **2020-08-27**
 
