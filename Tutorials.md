@@ -27,3 +27,5 @@
 1. [Rock falls](https://github.com/osrf/subt/wiki/RockFalls-tutorial): How to place rock falls for Cave Circuit worlds.
 
 1. [World Creation](https://github.com/osrf/subt/wiki/World-Creation-Tutorial): How to create a world for SubT, including communication model support files and level generation.
+
+1. [Path Tracer](https://github.com/osrf/subt/wiki/Path-Tracer-Tutorial): How to visualize robot paths from a log file in 3D.
