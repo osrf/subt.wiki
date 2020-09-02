@@ -6,7 +6,7 @@
 1. [Fix direction of lights on robot Robotika Freyja](https://github.com/osrf/subt/pull/588).
 1. [Fix typos in readme](https://github.com/osrf/subt/pull/586/files). 
 
-#### Docker Images (In progress)
+#### Docker Images
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-83d3631063a7905992e9a44959b06871598049566548bffb894bd282b05973ff?context=repo)
     * DIGEST:sha256:83d3631063a7905992e9a44959b06871598049566548bffb894bd282b05973ff
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-ba48ae2057f346b888bd47b3ae3e1072e93c76274cb96a20425e1f2f330fa477?context=repo)
