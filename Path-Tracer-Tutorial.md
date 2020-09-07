@@ -7,7 +7,7 @@ You can visualize the paths of each robot, including indicators for artifact loc
 
 2. Get the Container ID of the docker instance using `docker ps`. For example:
 ```
-./docker ps
+docker ps
 
 CONTAINER ID  ...
 fd964078b119  ...      
