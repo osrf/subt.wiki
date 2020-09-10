@@ -2,7 +2,7 @@ This setup replicates the cloud simulation setup for the SubT Virtual Testbed. W
 
 ![SubTCDC.png](https://github.com/osrf/subt/wiki/images/SubTCDC.png)
 
-[Docker Compose](https://docs.docker.com/compose/) is a tool for defining and running multi-container Docker images. With Compose, you use a [YAML](https://github.com/osrf/subt/blob/master/docker/docker-compose.yml) file to configure the SubT Cloudsim on a local system.
+[Docker Compose](https://docs.docker.com/compose/) is a tool for defining and running multi-container Docker images. With Compose, you use a [YAML](https://yaml.org/) file to configure the SubT Cloudsim on a local system.
 
 **Prerequisites**
 
@@ -46,18 +46,34 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
 
 # Run the SubT example solution
 
+1. Create a JSON file that contains information about your SubT setup. The
+   `json2docker.rb` script can generate a sample JSON file using:
 ```
        cd ~/subt_ws/src/subt/docker
 
-       ./run_docker_compose.sh
+       ./json2docker.rb -e > sample.json
 ```
-   The default [docker-compose.yml](https://github.com/osrf/subt/blob/master/docker/docker-compose.yml) file launches a SubT simulation image with two robots, two bridge images, and two 
+
+1. The `json2docker.rb` can be used to run this JSON file using
+   docker-compose.
+
+```
+       ./json2docker.rb -f sample.json -r
+```
+
+   The sample JSON file launches a SubT simulation image with two robots, two bridge images, and two 
 [solution](https://github.com/osrf/subt_seed) images (one for each robot). 
 
 # Customization
-1. Modify the `sim` sevice's `command:` line in the [docker-compose.yml](https://github.com/osrf/subt/blob/master/docker/docker-compose.yml) file to include the number and type of robots you need.
 
-1. Each robot requires both a `bridge` and `solution` container. Modify the `bridge` container's `command:` to include only one of the robots specified in the `sim` `command`. Modify the `solution` container's `image` to be your own solution. Also, create another `relay_net` for the `bridge` and `solution` containers.
+1. Modify the JSON file used by `json2docker` to include your robot platforms with the appropriate docker images.
+
+1. Additional options, including specification of the bridge and simulation
+   docker images, are available using `-h` command line option.
+
+```
+       ./json2docker.rb -h
+```
 
 ## *Resolving the `Couldn't open X display :1` issue:*
 
