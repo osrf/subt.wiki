@@ -103,7 +103,7 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
 1. **Failed artifact report** Logged when an artifact report is attempted, but fails due to a rule violation.
     ```
     - event:
-      type: [artifact_report_score_finished, artifact_report_not_started, artifact_report_limit_exceeded, artifact_report_unknown_artifact]
+      type: [artifact_report_score_finished, artifact_report_not_started, artifact_report_limit_reached, artifact_report_unknown_artifact]
       time_sec: <sim_time_seconds>
       total_score: <total_score>
     ```
