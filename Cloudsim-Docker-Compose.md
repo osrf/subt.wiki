@@ -72,7 +72,7 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
 
       # Try to launch docker-compose again
 
-      # Pass the circuit name when launching docker-compose  (e.g. tunnel or urban)
+      # Pass the circuit name when launching docker-compose  (e.g. tunnel, urban, cave)
       ./run_docker_compose.sh [circuit]
 ```
 
