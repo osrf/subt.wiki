@@ -88,8 +88,7 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
 
       # Try to launch docker-compose again
 
-      # Pass the circuit name when launching docker-compose  (e.g. tunnel, urban, cave)
-      ./run_docker_compose.sh [circuit]
+      ./jseon2docker.rb -f <your_json_files> -r
 ```
 
 **[Next, running cloudsim locally using Catkin](https://github.com/osrf/subt/wiki/Cloudsim%20Catkin)**
