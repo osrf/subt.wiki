@@ -169,7 +169,7 @@ ign launch visibility.ign worldName:=my_new_world
 
 The visibility table may take several minutes to generate, so grab a warm beverage.
 
-Once it is completed, move the output `.dat` file to `~/subt_ws/src/subt/subt_ign/worlds/`.
+Once it is completed, find the output `.dat` file in `~/subt_ws/install/share/subt_ign/worlds/` and move it to `~/subt_ws/src/subt/subt_ign/worlds/`.
 
 The results may also be verified by following the [Breadcrumbs and communication visualization](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial) tutorial.
 
