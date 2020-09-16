@@ -47,7 +47,7 @@ Create a symbolic link named `developer` to your home directory:
 
 Then playback as usual:
 
-    ign gazebo -v 4 -r --playback <path_to_dir_containing_the_logfile>
+    LC_ALL=C ign gazebo -v 4 -r --playback <path_to_dir_containing_the_logfile>
 
 
 ## Step 3: Seek
