@@ -202,3 +202,48 @@ Now, to launch your world, you only have to rebuild your workspace and launch it
 ```
 
 Now you can test your autonomous robots in a custom underground world!
+
+
+# Using the Cave World Generator
+
+The subt repo contains a `world_generator_cave` tool for auto generation of cave worlds by constructing the environment from a collection of prefab world sections and select individual Cave Type A and Type B tiles. 
+
+Here are the command line options:
+
+```
+Usage: world_generator_cave [options]
+Options:
+    -h		 Print this help message
+    -o <file>	 Output sdf filename
+    -s <seed>	 Seed
+    -c <count>	 Min tile count
+    -n <name>	 World name
+    -t <type>	 Cave Type:
+             	    'anastomotic' or 'a',
+             	    'curvilinear' or 'c',
+             	    'rectilinear' or 'r'
+    -g		 Generate sdf with GUI plugin
+```
+
+You can generate a different world by setting a different seed value and minimum tile count. There are 3 cave types: 
+1. `anastomotic`: creates a world using Type A tiles
+1. `rectilinear`: creates a world using Type B tiles
+1. `curvilinear`: creates a world using Type A and Type B tiles
+
+The optional `-g` arg that lets users generate a world sdf with GUI plugin, which is useful for viewing the world in ign-gazebo without launching the whole subt stack. Leave out the `-g` arg when generating the final world.
+
+Example usage:
+
+```
+./install/share/subt_ign/world_generator_cave -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
+```
+
+The above command generates an `anastomotic` cave world called `cave_test` with a minimum of `60` tiles using a seed value of `25` and saves the output to `cave_test.sdf`.
+
+If you do not have the Cave Type A and Type B tiles in your Fuel cache (`~/.ignition/fuel/fuel.ignitionrobotics.org/OpenRobotics/models/`), the tool will go and download them from Fuel as it needs to compute bounding box info for these tiles in order to do intersection checks.
+
+To view the generated world in ign-gazebo, run:
+
+```
+ign gazebo -v 4 cave_test.sdf
+```
