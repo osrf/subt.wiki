@@ -75,7 +75,9 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
        ./json2docker.rb -h
 ```
 
-## *Resolving the `Couldn't open X display :1` issue:*
+# Troubleshooting
+
+## `Couldn't open X display :1`
 
 ```
       # Check if the /tmp/.docker.xauth files/directory exist:
@@ -92,3 +94,11 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
 ```
 
 **[Next, running cloudsim locally using Catkin](https://github.com/osrf/subt/wiki/Cloudsim%20Catkin)**
+
+## `ERROR: Pool overlaps with other one on this address space`
+
+Chances are you need to clean up your docker network. This can be done by running:
+
+```
+docker network prune
+```
