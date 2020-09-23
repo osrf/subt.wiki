@@ -12,7 +12,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 
         sudo apt-get update
 
-        sudo apt-get -y install build-essential cmake libusb-dev lsb-release pkg-config python ignition-blueprint ros-melodic-desktop \
+        sudo apt-get -y install build-essential cmake libusb-dev libccd-dev libfcl-dev lsb-release pkg-config python ignition-blueprint ros-melodic-desktop \
         ros-melodic-tf2-sensor-msgs ros-melodic-robot-localization ros-melodic-ros-control ros-melodic-twist-mux ros-melodic-joy \
         ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign
 
