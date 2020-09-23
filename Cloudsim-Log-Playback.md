@@ -177,6 +177,7 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
 The `run.yml` file contains detailed information about a simulation run. The following information is recorded in this file.
 
 ```
+world_name: <name_of_the_simulation_world>
 robots:
   <robot_name>:
     platform: <platform_name>
