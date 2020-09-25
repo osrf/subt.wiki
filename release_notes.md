@@ -1,3 +1,39 @@
+### **2020-09-25**
+
+1. Update communication model.
+    * [https://github.com/osrf/subt/pull/622](https://github.com/osrf/subt/pull/622)
+    * [https://github.com/osrf/subt/pull/579](https://github.com/osrf/subt/pull/579)
+    * [https://github.com/osrf/subt/pull/609](https://github.com/osrf/subt/pull/609)
+1. Improvements to robot trajectory visualization.
+    * [https://github.com/osrf/subt/pull/599](https://github.com/osrf/subt/pull/599)
+    * [https://github.com/osrf/subt/pull/596](https://github.com/osrf/subt/pull/596)
+    * [https://github.com/osrf/subt/pull/565](https://github.com/osrf/subt/pull/565)
+1. Improvements to data logging.
+    * [https://github.com/osrf/subt/pull/626](https://github.com/osrf/subt/pull/626)
+    * [https://github.com/osrf/subt/pull/602](https://github.com/osrf/subt/pull/602)
+    * [https://github.com/osrf/subt/pull/580](https://github.com/osrf/subt/pull/580)
+    * [https://github.com/osrf/subt/pull/606](https://github.com/osrf/subt/pull/606)
+1. Add wheel slip plugin.
+    * [https://github.com/osrf/subt/pull/585](https://github.com/osrf/subt/pull/585)
+    * [https://github.com/osrf/subt/pull/569](https://github.com/osrf/subt/pull/569)
+1. [Cave procedural world generator](https://github.com/osrf/subt/pull/454)
+1. [Fix connection and artifact validator tools](https://github.com/osrf/subt/pull/605)
+1. [Fix report limit off-by-one error](https://github.com/osrf/subt/pull/598).
+1. [Support spawning of lights during log playback](https://github.com/osrf/subt/pull/603).
+1. [Add xvfb to docker sim image](https://github.com/osrf/subt/pull/553)
+1. Fix catkin build.
+    * [https://github.com/osrf/subt/pull/615](https://github.com/osrf/subt/pull/615)
+    * [https://github.com/osrf/subt/pull/624](https://github.com/osrf/subt/pull/624)
+1. [Fix phone under mesh](https://github.com/osrf/subt/pull/618)
+
+#### Docker Images
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-ee6a74218b4f43c980b28869035613c539196a0392235600b0cad6b8abc30c34?context=repo)
+    * DIGEST:sha256:ee6a74218b4f43c980b28869035613c539196a0392235600b0cad6b8abc30c34
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-b62d92f120806869b1cea3462af517304a89c243f45bc3a9622971d8e049a99b?context=repo)
+    * DIGEST:sha256:b62d92f120806869b1cea3462af517304a89c243f45bc3a9622971d8e049a99b
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-79d0c1ecb4216fc1cf7468dc8a2c5a76e715fd3eca7a9c7dee2ae1fe76e27d62?context=repo)
+    * DIGEST:sha256:79d0c1ecb4216fc1cf7468dc8a2c5a76e715fd3eca7a9c7dee2ae1fe76e27d62
+
 ### **2020-09-01**
 
 1. [Distribute niosh docker layers, and rename NIOSH tiles](https://github.com/osrf/subt/pull/582).
