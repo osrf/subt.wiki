@@ -11,7 +11,6 @@
 1. Improvements to data logging.
     * [https://github.com/osrf/subt/pull/626](https://github.com/osrf/subt/pull/626)
     * [https://github.com/osrf/subt/pull/602](https://github.com/osrf/subt/pull/602)
-    * [https://github.com/osrf/subt/pull/580](https://github.com/osrf/subt/pull/580)
     * [https://github.com/osrf/subt/pull/606](https://github.com/osrf/subt/pull/606)
 1. Add wheel slip plugin.
     * [https://github.com/osrf/subt/pull/585](https://github.com/osrf/subt/pull/585)
