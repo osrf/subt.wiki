@@ -188,7 +188,22 @@ of the robots.  This is accomplished via a separate generation stage, which adds
       ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.sdf
 ```
 
-The arguments to the level generator define the size in x, y, z of the level bounding boxes, as well as the size of the buffer for loading and unloading levels.  These may vary based on the size of the environment and the size of the tiles used.  You can check out the other worlds in `~/subt_ws/src/subt/subt_ign/worlds` for examples.
+The arguments to the level generator define the size in x, y, z of the level bounding boxes, as well as the size of the buffer for loading and unloading levels.  These may vary based on the size of the environment and the size of the tiles used. The size of the level bounding boxes can be determined by running `ign launch visibility.ign circuit:=<circuit> worldName=:=<world name>`. This will print out the maximum tile dimensions in each axis right before generating the visibility look-up table. An example print out is shown below:
+```
+...
+149.382 -199.683 24.4377
+tile_51
+149.762 -225 26.6893
+149.76 -225 26.6893
+rescue_randy_4
+150.081 -237.067 20.9826
+150.081 -237.067 20.3586
+cave_cap_4
+150 -240.767 24.3113
+150 -240.767 24.3113
+Max tile dimensions: X = 34.6114 (tile_4) Y = 55.0512 (tile_4) Z = 44.6752 (tile_3)
+```
+The values labeled `Max tile dimensions` can be rounded up and used as the parameters to the `level_generator`. You can check out the other worlds in `~/subt_ws/src/subt/subt_ign/worlds` for examples.
 
 # Launching the new world
 
