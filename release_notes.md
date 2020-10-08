@@ -1,3 +1,19 @@
+### **2020-10-07**
+
+1. Fix for [Issue #631](https://github.com/osrf/subt/pull/642)
+2. Fix for [Issue #634](https://github.com/osrf/subt/pull/636)
+3. Fix for [Issue #635](https://github.com/ignitionrobotics/ign-rendering/pull/155)
+
+#### Docker Images (Uploading)
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-ee6a74218b4f43c980b28869035613c539196a0392235600b0cad6b8abc30c34?context=repo)
+    * DIGEST:sha256:ee6a74218b4f43c980b28869035613c539196a0392235600b0cad6b8abc30c34
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-b62d92f120806869b1cea3462af517304a89c243f45bc3a9622971d8e049a99b?context=repo)
+    * DIGEST:sha256:b62d92f120806869b1cea3462af517304a89c243f45bc3a9622971d8e049a99b
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-79d0c1ecb4216fc1cf7468dc8a2c5a76e715fd3eca7a9c7dee2ae1fe76e27d62?context=repo)
+    * DIGEST:sha256:79d0c1ecb4216fc1cf7468dc8a2c5a76e715fd3eca7a9c7dee2ae1fe76e27d62
+
+
 ### **2020-09-25**
 
 1. Update communication model.
