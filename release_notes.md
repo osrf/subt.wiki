@@ -6,12 +6,12 @@
 
 #### Docker Images (Uploading)
 
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-ee6a74218b4f43c980b28869035613c539196a0392235600b0cad6b8abc30c34?context=repo)
-    * DIGEST:sha256:ee6a74218b4f43c980b28869035613c539196a0392235600b0cad6b8abc30c34
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-b62d92f120806869b1cea3462af517304a89c243f45bc3a9622971d8e049a99b?context=repo)
-    * DIGEST:sha256:b62d92f120806869b1cea3462af517304a89c243f45bc3a9622971d8e049a99b
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-79d0c1ecb4216fc1cf7468dc8a2c5a76e715fd3eca7a9c7dee2ae1fe76e27d62?context=repo)
-    * DIGEST:sha256:79d0c1ecb4216fc1cf7468dc8a2c5a76e715fd3eca7a9c7dee2ae1fe76e27d62
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-?context=repo)
+    * DIGEST:sha256:
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-694129783ba68cf6d69542b6b609d471c8dd08f990bb66db42479058575721cd?context=repo)
+    * DIGEST:sha256:694129783ba68cf6d69542b6b609d471c8dd08f990bb66db42479058575721cd
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-83aa8e990c19615a09cc61dd8a7459ea3696a42b386c2efd939f4c5f04785f7e?context=repo)
+    * DIGEST:sha256:83aa8e990c19615a09cc61dd8a7459ea3696a42b386c2efd939f4c5f04785f7e
 
 
 ### **2020-09-25**
