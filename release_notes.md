@@ -4,10 +4,10 @@
 2. Fix for [Issue #634](https://github.com/osrf/subt/pull/636)
 3. Fix for [Issue #635](https://github.com/ignitionrobotics/ign-rendering/pull/155)
 
-#### Docker Images (Uploading)
+#### Docker Images
 
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-?context=repo)
-    * DIGEST:sha256:
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7a43349a61330384c96f837f7b562a61de5d6de118f703e3a93ed3cce094363e?context=repo)
+    * DIGEST:sha256:7a43349a61330384c96f837f7b562a61de5d6de118f703e3a93ed3cce094363e
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-694129783ba68cf6d69542b6b609d471c8dd08f990bb66db42479058575721cd?context=repo)
     * DIGEST:sha256:694129783ba68cf6d69542b6b609d471c8dd08f990bb66db42479058575721cd
 * [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-83aa8e990c19615a09cc61dd8a7459ea3696a42b386c2efd939f4c5f04785f7e?context=repo)
