@@ -12,6 +12,6 @@ Ignition Transport is be used between the Bridge Container and Simulation Contai
 
 ## Logging
 
-Gazebo state information and server console messages are logged on the Ignition Gazebo instance. ROS console messages are captured in the Bridge Container on each Robot instance. Additionally, a rosbag of the `/rosout_agg` topic is captured in the Bridge Container in a file called `rosout_agg.bag`. All of these log files are available for download following a successful simulation run.
+Gazebo state information and server console messages are logged on the Ignition Gazebo instance. ROS console messages are captured in the Bridge Container on each Robot instance.
 
 **[Next, running Cloudsim locally](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose)**
