@@ -3,7 +3,7 @@
 ## Configuration Overview
 [AWS g3.4xlarge](https://aws.amazon.com/ec2/instance-types/g3/) instances are used for running simulation and for each robot solution. A `g3.4xlarge` instance has 1 GPU with 8 GiB of GPU memory, and 16 vCPUs with 122 GIB of CPU memory. The Amazon Machine Image (AMI) deployed on these instances supports CUDA 10 with nvidia-docker2. Communication between EC2 instances relies on [Ignition Transport](https://ignitionrobotics.org/features) and the ROS communication is isolated to each robot EC2 instance, as shown above.
 
-There are two docker containers running on each robot EC2 instance. The Bridge Container; which cannot be modified by a competitor, is responsible of starting the VPN client, the ROS master, and the ROS1 Ignition Transport bridge. The Solution Container, consists of a competitor’s control code for the robot and the competitor can submit one docker image per robot; where each image can be different or identical.
+There are two docker containers running on each robot EC2 instance. The Bridge Container; which cannot be modified by a competitor, is responsible of starting the VPN client, the ROS master, and the ROS1 Ignition Transport bridge. The Solution Container, consists of a competitor’s control code for the robot and the competitor can submit one docker image per robot; where each image can be different or identical. The results of inspecting `/proc/sys/kernel` and running `ulimit` can be found in [this gist](https://gist.github.com/nkoenig/257fac0f071cd0faebc3d32494131447).
 
 ## Network Isolation
 Each Robot EC2 instance runs a firewall on the host; which blocks all network traffic except for a VPN tunnel to the Bridge Container. This will prevent the Solution Container from communicating directly with other robots and the outside world.  The firewall, VPN client, and docker networking will be established according to this [guidance]( https://nbsoftsolutions.com/blog/routing-select-docker-containers-through-wireguard-vpn).
@@ -13,5 +13,6 @@ Ignition Transport is be used between the Bridge Container and Simulation Contai
 ## Logging
 
 Gazebo state information and server console messages are logged on the Ignition Gazebo instance. ROS console messages are captured in the Bridge Container on each Robot instance.
+
 
 **[Next, running Cloudsim locally](https://github.com/osrf/subt/wiki/Cloudsim%20Docker%20Compose)**
