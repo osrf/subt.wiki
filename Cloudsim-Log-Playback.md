@@ -112,7 +112,7 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
     - event:
       type: artifact_report_attempt
       time_sec: <sim_time_seconds>
-      reported_pose: <reported_pose_of_the_artifact>
+      reported_pose: <reported_pose_of_the_artifact_converted_to_world_coords>
       reported_artifact_type: <artifact_type>
       closest_artifact_name: <model_name_of_the_artifact>
       distance: <distance_between_reported_and_actual_pose>
@@ -194,8 +194,8 @@ duplicate_report_count: <Number of duplicate reports>
 closest_artifact_report:
   name: <Name of artifact>
   type: <Type of artifact>
-  true_pos: <True X Y Z position>
-  reported_pos: <Reported X Y Z position>
+  true_pos: <True X Y Z position in world coords>
+  reported_pos: <Reported X Y Z position converted to world coords>
   distance: <Distance between reported and true position>
 first_artifact_report: <First artifact report time in seconds>
 last_artifact_report: <Last artifact report time in seconds>
