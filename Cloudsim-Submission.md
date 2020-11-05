@@ -3,6 +3,7 @@ This tutorial describes how to submit a Docker image to the Portal for practice,
 Docker images are required. Registered teams can utilize a private Docker repository, or other Docker repositories, such as Dockerhub. Please contact subt-help@googlegroups.com for access to a private Docker repository.
 
 **Important note about Dockerhub**
+
 It is possible to use docker images hosted on Dockerhub, however we do not recommend this. Dockerhub has introduced [rate limits](https://docs.docker.com/docker-hub/download-rate-limit/) starting on November 2nd, 2020. These rate limits could prevent Cloudsim from pulling your solution. We recommend using a private Docker repository, available to teams upon request, which is hosted on AWS thereby avoiding the Dockerhub rate limits. Contact subt-help@googlegroups.com for access to a private Docker repository.
 
 # Instructions
