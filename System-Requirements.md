@@ -14,16 +14,16 @@ dpkg -l | grep ignition*
 
 **Note:** ROS Melodic is used for all SubT Circuits and the final.
 
-### Tunnel Circuit
+### Tunnel, Urban, and Cave Circuits
 
-* ign-gazebo2-2.14.0
-* ign-launch-1.4.1
-* ign-physics-1.4.0
-* ign-math-6.4.0
-* ign-rendering2-2.2.0
-* ign-sensors2-2.7.0
-* sdformat8-8.7.1
-* ros-melodic-ros1-ign-0.7.0
+* ign-gazebo2
+* ign-launch1
+* ign-physics1
+* ign-math6
+* ign-rendering2
+* ign-sensors2
+* sdformat8
+* ros-melodic-ros1-ign0
 
 ## Recommended system setup
 In order to run SubT we recommend your computer has:
