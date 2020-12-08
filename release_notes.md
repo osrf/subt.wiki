@@ -1,3 +1,25 @@
+### **2020-12-08**
+
+1. Fix for [Issue #689](https://github.com/osrf/subt/issues/689), which will download all models and worlds using lowercase.
+2. Models now support dependencies, see [Fuel Tools pull #123](https://github.com/ignitionrobotics/ign-fuel-tools/pull/123). Additionally, models with duplicate materials now utilize this feature. This change reduces the disk space consumed by models and reduces model download time.
+3. Fix for [Issue #690](https://github.com/osrf/subt/pull/717).
+4. Fix for [Issue #592](https://github.com/osrf/subt/pull/708).
+5. Fix mean time calculation in [Pull #705](https://github.com/osrf/subt/pull/705).
+5. Added Cave Circuit competition worlds in [Pull #706](https://github.com/osrf/subt/pull/706).
+6. Update position of lights on side of Explorer X1 robot models in [Pull #694](https://github.com/osrf/subt/pull/694).
+7. Remove duplicate topics from Marble Qav500 in [Pull #693](https://github.com/osrf/subt/pull/693).
+8. Fix segfault in Breadcrumb system in [Ignition Gazebo Pull #454](https://github.com/ignitionrobotics/ign-gazebo/pull/454).
+9. Fix robot falling through tiles in [Ignition Physics Pull #137](https://github.com/ignitionrobotics/ign-physics/pull/137).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-6f9915611af1c830a2f679991ce713189cc6adb987f463985da4533a19b09a7c?context=repo)
+    * DIGEST:sha256:6f9915611af1c830a2f679991ce713189cc6adb987f463985da4533a19b09a7c
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-7cc26bb141d3972edd91c6f89dea5bf3ac2c71f43c215904ee1f3e0350ba4df0?context=repo)
+    * DIGEST:sha256:7cc26bb141d3972edd91c6f89dea5bf3ac2c71f43c215904ee1f3e0350ba4df0
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-d325dce6146f90c8b24bbf038719d1a5b8bc9e540a4f7727d7ae44cfe710c1af?context=repo)
+    * DIGEST:sha256:d325dce6146f90c8b24bbf038719d1a5b8bc9e540a4f7727d7ae44cfe710c1af
+
 ### **2020-10-07**
 
 1. Fix for [Issue #631](https://github.com/osrf/subt/pull/642)
