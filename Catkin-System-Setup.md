@@ -12,13 +12,17 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 
         sudo apt-get update
 
-        sudo apt-get -y install build-essential cmake libusb-dev libccd-dev libfcl-dev lsb-release pkg-config python ignition-blueprint ros-melodic-desktop \
+        sudo apt-get -y install build-essential cmake libusb-dev libccd-dev libfcl-dev lsb-release pkg-config python ignition-dome ros-melodic-desktop \
         ros-melodic-tf2-sensor-msgs ros-melodic-robot-localization ros-melodic-ros-control ros-melodic-twist-mux ros-melodic-joy \
-        ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign
+        ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign g++-8
 
 1. Update all ROS and Ignition packages, in case you have some of them already pre-installed:
 
         sudo apt-get upgrade
+
+1. Set the default gcc version to 8:
+
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-8 800 --slave /usr/bin/g++ g++ /usr/bin/g++-8 --slave /usr/bin/gcov gcov /usr/bin/gcov-8
 
 1. Create a catkin workspace, and clone the SubT repository:
 
@@ -76,5 +80,5 @@ git pull origin master
 And update Ignition Gazebo with:
 
 ```
-sudo apt-get update && sudo apt-get upgrade ignition-blueprint
+sudo apt-get update && sudo apt-get upgrade ignition-dome
 ```

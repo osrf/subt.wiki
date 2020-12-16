@@ -32,7 +32,7 @@ In order to run SubT we recommend your computer has:
 - 8 GB of RAM
 - Discrete GPU Graphics Card with **4GB** of memory, e.g. NVIDIA GTX 650
 - Ubuntu Desktop 18.04 Bionic (64-bit)
-- [Ignition Blueprint](https://ignitionrobotics.org/docs/blueprint)
+- [Ignition Dome](https://ignitionrobotics.org/docs/dome)
 - [ROS Melodic](http://wiki.ros.org/melodic)
 - [nvidia-docker2](https://github.com/NVIDIA/nvidia-docker/wiki/Installation-(version-2.0))
 

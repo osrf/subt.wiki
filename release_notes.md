@@ -1,3 +1,24 @@
+### **2020-12-16**
+
+1. Migrate from Ignition Blueprint to Ignition Dome. A version of
+   `osrf/subt` that is compatible with Ignition Blueprint is available on
+   the [blueprint branch](https://github.com/osrf/subt/tree/blueprint).
+1. SubT models have been broken out into a separate docker image. See pull
+   request #718.
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-83ff08ec43174de3e047c3c802304854ae43f6e0888944f7c11144cef26e8256?context=repo)
+    * DIGEST:sha256:83ff08ec43174de3e047c3c802304854ae43f6e0888944f7c11144cef26e8256
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-c82e287eb5fc2c45c5fbbdebfb6e9c5758180749de9c0689c8b5d5d6985a9889?context=repo)
+    * DIGEST:sha256:c82e287eb5fc2c45c5fbbdebfb6e9c5758180749de9c0689c8b5d5d6985a9889
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-51652160ed4aa74cb9ec97f16aa00aaa301333cfc74097d084a648c321b4c1d3?context=repo)
+    * DIGEST:sha256:51652160ed4aa74cb9ec97f16aa00aaa301333cfc74097d084a648c321b4c1d3
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-2f6c0bfa02ce7026650dbe6c94570ed4730f5882dccb6e1f4370d1b4a208be6e
+?context=repo)
+    * DIGEST:sha256:2f6c0bfa02ce7026650dbe6c94570ed4730f5882dccb6e1f4370d1b4a208be6e
+
+
 ### **2020-12-08**
 
 1. Fix for [Issue #689](https://github.com/osrf/subt/issues/689), which will download all models and worlds using lowercase.

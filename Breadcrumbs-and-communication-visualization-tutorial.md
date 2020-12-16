@@ -2,39 +2,13 @@ As described in the [API documentation](https://github.com/osrf/subt/wiki/API#br
 
 ## Requirements
 
-We assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup). We'll follow the previous tutorial except that we'll use the [citadel](https://github.com/osrf/subt/tree/citadel) branch to visualize the communications in Gazebo.
+We assume that you installed SubT following the [Catkin workspace installation](https://github.com/osrf/subt/wiki/Catkin%20System%20Setup).
 
-We'll need to teleoperate a robot; make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial.
-
-In order to enable the communication visualization tool we need to install Ignition Citadel, as this feature is only available in Ignition Gazebo 3.X . We will also install the ROS teleop-twist-keyboard package to move a robot.
+We'll need to teleoperate a robot; make sure that you can do it following the [example setup](https://github.com/osrf/subt/wiki/Example%20Setup) tutorial. We will use the ROS teleop-twist-keyboard package to move a robot.
 
 ```
-sudo apt remove ignition-blueprint
-sudo apt install ignition-citadel
 sudo apt-get install ros-melodic-teleop-twist-keyboard 
 ```
-
-We'll also need to make sure that the `ign_ros` bridge is linked against the Ignition Transport installed in Citadel, so we'll compile the bridge from source:
-
-```
-cd ~/subt_ws/src/subt
-git pull
-git checkout citadel
-cd ..
-git clone https://github.com/osrf/ros_ign.git
-cd ros_ign
-git checkout melodic
-```
-
-Now, let's recompile SubT and `ign_ros` with Ignition Citadel:
-
-```
-. /opt/ros/melodic/setup.bash
-cd ~/subt_ws/
-rm -rf build devel
-catkin_make install
-```
-
 ## Deploy a breadcrumb and visualize communications
 
 It's time to launch SubT spawning `X1` and `X2`. Note that we'll use `X1_SENSOR_CONFIG_7`, a configuration that adds breadcrumbs to `X1`. Open a new terminal and run:
@@ -90,19 +64,3 @@ You should see something similar to the next picture:
 ![after_breadcrumb.png](images/after_breadcrumb.png)
 
 Notice that what we're visualizing is the communication range from `X2`, that is still at the starting area. You'll see that there are new colored sections, showing that the communication range has been extended.
-
-## Return to Blueprint
-
-Follow these steps in a new terminal to return back to Ignition Blueprint.
-
-```
-sudo apt remove ignition-citadel
-sudo apt autoremove
-sudo apt install ignition-blueprint
-cd ~/subt_ws/src/subt
-git checkout master
-cd ~/subt_ws/
-. /opt/ros/melodic/setup.bash
-rm -rf build devel install
-catkin_make install
-```
