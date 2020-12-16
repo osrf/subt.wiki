@@ -203,7 +203,7 @@ use:
 
 **8\.** Replace RealSense cameras with a single `rgbd_camera` sensor.  
 
-* The IR component of the camera is currently not supported in ignition-gazebo (Dome)  
+* The IR component of the camera is supported in ignition-gazebo (Dome)  
 
 **For sensors and plugins not addressed in this section, check the [Ignition Dome Migration Documentation](https://ignitionrobotics.org/docs/dome/comparison) to find the corresponding plugin.**
 
