@@ -3,8 +3,8 @@
 1. Migrate from Ignition Blueprint to Ignition Dome. A version of
    `osrf/subt` that is compatible with Ignition Blueprint is available on
    the [blueprint branch](https://github.com/osrf/subt/tree/blueprint).
-1. SubT models have been broken out into a separate docker image. See pull
-   request #718.
+1. SubT models have been broken out into a separate docker image. See [pull
+   request #718](https://github.com/osrf/subt/pull/718).
 
 #### Docker Images
 
