@@ -23,7 +23,7 @@ dpkg -l | grep ignition*
 * ign-rendering4
 * ign-sensors4
 * sdformat10
-* ros-melodic-ros1-ign0
+* ros-melodic-ros-ign
 
 ## Recommended system setup
 In order to run SubT we recommend your computer has:
