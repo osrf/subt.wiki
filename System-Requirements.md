@@ -14,15 +14,15 @@ dpkg -l | grep ignition*
 
 **Note:** ROS Melodic is used for all SubT Circuits and the final.
 
-### Tunnel, Urban, and Cave Circuits
+###  Ignition library versions
 
-* ign-gazebo2
-* ign-launch1
-* ign-physics1
+* ign-gazebo4
+* ign-launch3
+* ign-physics3
 * ign-math6
-* ign-rendering2
-* ign-sensors2
-* sdformat8
+* ign-rendering4
+* ign-sensors4
+* sdformat10
 * ros-melodic-ros1-ign0
 
 ## Recommended system setup
