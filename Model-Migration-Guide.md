@@ -393,3 +393,7 @@ Note that the launch files created earlier for `description` and `vehicle_topics
 
 **4\.** Finally, the vehicle can be launched with the following where the robotConfig# variable is passed into the custom vehicle spawn function from step 3.  
 `ign launch <your_ign_launch_file_here>.ign robotName1:=husky_migration robotConfig1:=HUSKY_MIGRATION_SENSOR_CONFIG_1`  
+
+## Model Submission
+
+Follow the [Model Submission Process](https://github.com/osrf/subt/wiki/Model-Submission-Process) once your model is ready. In particular, make sure to go through the [Robot Model Checklist](https://github.com/osrf/subt/wiki/Model-Submission-Process#robot-model-checklist). You may need to add optical frame publishers, static transform publishers, and a wheel slip plugin if the robot is a wheeled vehicle.
