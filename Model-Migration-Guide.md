@@ -396,4 +396,4 @@ Note that the launch files created earlier for `description` and `vehicle_topics
 
 ## Model Submission
 
-Follow the [Model Submission Process](https://github.com/osrf/subt/wiki/Model-Submission-Process) once your model is ready. In particular, make sure to go through the [Robot Model Checklist](https://github.com/osrf/subt/wiki/Model-Submission-Process#robot-model-checklist). You may need to add optical frame publishers, static transform publishers, and a wheel slip plugin if the robot is a wheeled vehicle.
+Follow the [Model Submission Process](https://github.com/osrf/subt/wiki/Model-Submission-Process) once your model is ready. In particular, make sure to go through the [Robot Model Checklist](https://github.com/osrf/subt/wiki/Model-Submission-Process#robot-model-checklist). You may need to add optical frame publishers, static transform publishers, limit velocity and acceleration, and add wheel slip plugin if the robot is a wheeled vehicle.
