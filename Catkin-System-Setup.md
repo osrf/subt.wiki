@@ -29,8 +29,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
         # Setup the workspace
         mkdir -p ~/subt_ws/src && cd ~/subt_ws/src
 
-        # Clone one of the circuit branches (e.g. tunnel_circuit or urban_circuit)
-        git clone https://github.com/osrf/subt -b [branch_name]
+        git clone https://github.com/osrf/subt
 
 1. Build the workspace:
 
