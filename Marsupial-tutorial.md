@@ -7,7 +7,7 @@ See the [API](https://github.com/osrf/subt/wiki/api#marsupials) for instructions
 A marsupial vehicle can be defined by adding a `marsupialN=parent:child` parameter to your launch command. For example:
 
 ```
-ign launch -v 4 cave_circuit.ign worldName:=simple_cave_01 robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=X3 robotConfig2:=X3_SENSOR_CONFIG_1 marsupial1:=X1:X3 
+ign launch -v 4 competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=X3 robotConfig2:=X3_SENSOR_CONFIG_1 marsupial1:=X1:X3 
 ```
 
 # Cloudsim deployment via REST call

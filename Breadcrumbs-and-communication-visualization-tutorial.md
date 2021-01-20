@@ -16,7 +16,7 @@ It's time to launch SubT spawning `X1` and `X2`. Note that we'll use `X1_SENSOR_
 ```
 cd ~/subt_ws/
 . install/setup.bash
-ign launch -v 4 cave_circuit.ign worldName:=simple_cave_01 robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_7 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1
+ign launch -v 4 competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_7 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1
 ```
 
 Next, we're going to use the tool to visualize the communications. Open a new terminal and run:

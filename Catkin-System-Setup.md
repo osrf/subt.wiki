@@ -47,7 +47,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
         source ~/subt_ws/install/setup.bash
 
         # Test installation
-        ign launch -v 4 tunnel_circuit_practice.ign worldName:=tunnel_circuit_practice_01 robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
+        ign launch -v 4 competition.ign worldName:=tunnel_circuit_practice_01 circuit:=tunnel robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
 
         **NOTE**: When the Ignition Virtual Tunnel Circuit is installed and launched for the first time, the GUI will show blank panels for a few minutes until the models are downloaded.
                   They are stored under the `~/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models` directory.

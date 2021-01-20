@@ -16,7 +16,7 @@ Instructions to install the latest version of the SubT Virtual Simulator hosted 
 
         chmod +x run.bash
 
-        ./run.bash osrf/subt-virtual-testbed tunnel_circuit_practice.ign worldName:=tunnel_circuit_practice_01 robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
+        ./run.bash osrf/subt-virtual-testbed competition.ign worldName:=tunnel_circuit_practice_01 circuit:=tunnel robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
 
 1. Terminal 2: Launch the teleop file
 

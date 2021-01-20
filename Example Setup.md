@@ -25,7 +25,7 @@ We have created an example team composed of four different generic robots: a lar
         source /opt/ros/melodic/setup.bash
         source ~/subt_ws/install/setup.bash
 
-        ign launch -v 4 tunnel_circuit_practice.ign robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
+        ign launch -v 4 competition.ign worldName:=tunnel_circuit_practice_01 circuit:=tunnel robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
 
     **NOTE**: When you test with the joystick using the teleop.launch, you can ONLY use X1 / X2 / X3 / X4 as the robot name (e.g. `robotName1:=X1`). This does NOT apply to custom controllers, where you can use a custom name as long as it unique.
 

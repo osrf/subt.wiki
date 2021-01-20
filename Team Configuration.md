@@ -10,7 +10,7 @@ To compose a team of robots, arguments need to be passed to the ign launch file.
 The command below shows how to spawn four robot types with their respective payload configurations:
 
 ```
-ign launch -v 4 tunnel_circuit_practice.ign robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1 robotName3:=X3 robotConfig3:=X3_SENSOR_CONFIG_1 robotName4:=X4 robotConfig4:=X4_SENSOR_CONFIG_1
+ign launch -v 4 competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1 robotName3:=X3 robotConfig3:=X3_SENSOR_CONFIG_1 robotName4:=X4 robotConfig4:=X4_SENSOR_CONFIG_1
 ```
 
 ![MultiConfig.png](https://github.com/osrf/subt/wiki/images/multiconfig.png)
@@ -18,7 +18,7 @@ ign launch -v 4 tunnel_circuit_practice.ign robotName1:=X1 robotConfig1:=X1_SENS
 The next example shows how to spawn two of the same robot configurations:
 
 ```
-ign launch -v 4 tunnel_circuit_practice.ign robotName1:=X1 robotConfig1:=X2_SENSOR_CONFIG_1 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1
+ign launch -v 4 competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X2_SENSOR_CONFIG_1 robotName2:=X2 robotConfig2:=X2_SENSOR_CONFIG_1
 ```
 
 ![TwoSameConfig.png](https://github.com/osrf/subt/wiki/images/twosameconfig.png)

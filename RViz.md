@@ -2,9 +2,9 @@ This tutorial will walk you through launching RViz and configuring it to visuali
 
 The tutorial assumes you have installed SubT according to the instructions in [Installation tutorials](https://github.com/osrf/subt/wiki/Get%20Started).
 
-1. Open a terminal and launch the Virtual STIX environment
+1. Open a terminal and launch a Cave environment
 
-        ign launch -v 4 tunnel_circuit_practice.ign robotName1:=X1_C1 robotConfig1:=X1_SENSOR_CONFIG_1
+        ign launch -v 4 competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1_C1 robotConfig1:=X1_SENSOR_CONFIG_1
 
 2. Open another terminal and run `rviz`
 

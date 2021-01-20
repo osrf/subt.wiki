@@ -9,7 +9,7 @@ This tutorial describes how to use `/subt/pose_from_artifact_origin` so the robo
 
     b. For SubT Docker image, launch it using the command below (RECOMMENDED):
 
-        ./run.bash osrf/subt-virtual-testbed tunnel_circuit_practice.ign robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
+        ./run.bash osrf/subt-virtual-testbed competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
 
     After launching it, you should see the simulation start with a single robot in the staging area.
 

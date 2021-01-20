@@ -5,7 +5,7 @@ A single zero cost and immobile Team Base Station can be deployed along with you
 A Team Base Station is specified on the command line using `robotNameN:=TEAMBASE robotConfigN:=TEAMBASE`. For example, if you want your first robot to be a Team Base Station then you could launch the `simple_cave_01` world using:
 
 ```
-ign launch cave_circuit.ign worldName:=simple_cave_01 robotName1:=TEAMBASE robotConfig1:=TEAMBASE
+ign launch competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=TEAMBASE robotConfig1:=TEAMBASE
 ```
 
 # Cloudsim deployment via REST call

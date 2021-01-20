@@ -51,7 +51,7 @@ Familiarize yourself with the graphical interface by [reading up on the various 
 
 You can start creating a world from scratch by running `ign gazebo -v 4`, and then inserting models from the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Click on a model you'd like to insert and use the `drag to simulator` button on the model's detail page. More information about model insertion can be found [here](https://ignitionrobotics.org/docs/dome/fuel_insert).
 
-Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch cave_circuit.ign worldName:=simple_cave_01`. Use the [model manipulation tools](https://ignitionrobotics.org/docs/dome/manipulating_models) to alter the configuration of the cave.
+Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch competition.ign worldName:=simple_cave_01 circuit:=cave`. Use the [model manipulation tools](https://ignitionrobotics.org/docs/dome/manipulating_models) to alter the configuration of the cave.
 
 When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
 
@@ -213,7 +213,7 @@ Now, to launch your world, you only have to rebuild your workspace and launch it
   cd ~/subt_ws/
   catkin_make install
   source ~/subt_ws/install/setup.bash
-  ign launch -v 4 cave_circuit.ign worldName:=my_new_world
+  ign launch -v 4 competition.ign worldName:=my_new_world circuit:=circuit_name
 ```
 
 Now you can test your autonomous robots in a custom underground world!

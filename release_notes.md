@@ -309,8 +309,8 @@
 ### **2020-04-21**
 
 * Released [Cave Circuit Qualification world](https://github.com/osrf/subt/pull/405).
-    * To run using docker: `./run.bash subt_sim_entry cave_circuit.ign worldName:=cave_qual robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1` using [run.bash](https://github.com/osrf/subt/blob/master/docker/run.bash).
-    * To run using catkin: `ign launch cave_circuit.ign worldName:=cave_qual robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1`
+    * To run using docker: `./run.bash subt_sim_entry competition.ign worldName:=cave_qual circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1` using [run.bash](https://github.com/osrf/subt/blob/master/docker/run.bash).
+    * To run using catkin: `ign launch competition.ign worldName:=cave_qual circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1`
 * Released two new artifacts
   * [Climbing rope](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Rope)
   * [Climbing Helmet with Light](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Helmet%20With%20Light)
