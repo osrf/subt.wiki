@@ -24,14 +24,6 @@ Each of the above three launch files have been replaced with a symbolic link to 
     1. [CERBERUS ANYmal C Sensor Configs 1 & 2](https://github.com/osrf/subt/pull/727)
     1. [New marsupial pairs](https://github.com/osrf/subt/pull/763)
 
-### **2020-12-16**
-
-1. Migrate from Ignition Blueprint to Ignition Dome. A version of
-   `osrf/subt` that is compatible with Ignition Blueprint is available on
-   the [blueprint branch](https://github.com/osrf/subt/tree/blueprint).
-1. SubT models have been broken out into a separate docker image. See [pull
-   request #718](https://github.com/osrf/subt/pull/718).
-
 #### Docker Images
 
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-83ff08ec43174de3e047c3c802304854ae43f6e0888944f7c11144cef26e8256?context=repo)
@@ -42,6 +34,25 @@ Each of the above three launch files have been replaced with a symbolic link to 
     * DIGEST:sha256:51652160ed4aa74cb9ec97f16aa00aaa301333cfc74097d084a648c321b4c1d3
 * [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/129085310/osrf/subt-virtual-testbed/models_latest/images/sha256-2f6c0bfa02ce7026650dbe6c94570ed4730f5882dccb6e1f4370d1b4a208be6e?context=repo)
     * DIGEST:sha256:2f6c0bfa02ce7026650dbe6c94570ed4730f5882dccb6e1f4370d1b4a208be6e
+
+### **2020-12-16**
+
+1. Migrate from Ignition Blueprint to Ignition Dome. A version of
+   `osrf/subt` that is compatible with Ignition Blueprint is available on
+   the [blueprint branch](https://github.com/osrf/subt/tree/blueprint).
+1. SubT models have been broken out into a separate docker image. See [pull
+   request #718](https://github.com/osrf/subt/pull/718).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-69ac6d15e8a1ea914491f47205e7307267c03902eec4f2454a536879c7966f61?context=repo)
+    * DIGEST:sha256:69ac6d15e8a1ea914491f47205e7307267c03902eec4f2454a536879c7966f61
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-5dc590b4c4b5ed604ebbd14b8a4312b55474e8cac1c6291e98a1325c76c43575?context=repo)
+    * DIGEST:sha256:5dc590b4c4b5ed604ebbd14b8a4312b55474e8cac1c6291e98a1325c76c43575
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-cf04799e9b888daf065c4b7b5ac64091369a504b7dca107c3fea370dd7fbc41b?context=repo)
+    * DIGEST:sha256:cf04799e9b888daf065c4b7b5ac64091369a504b7dca107c3fea370dd7fbc41b
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/129085310/osrf/subt-virtual-testbed/models_latest/images/sha256-46908887b73886e73ef6ea4e6f487f829b459cd8332862ff1c6fa437518867f6?context=repo)
+    * DIGEST:sha256:46908887b73886e73ef6ea4e6f487f829b459cd8332862ff1c6fa437518867f6
 
 
 ### **2020-12-08**
