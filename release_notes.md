@@ -1,10 +1,12 @@
 ### **2021-12-16**
 
-The following Ignition launch files have been combined into one launch files, `competition.ign`:
-    1. `cave_circuit.ign`
-    1. `urban_circuit.ign`
-    1. `tunnel_circuit_practice.ign`
-Each of the above three launch files have been replaced with a symbolic link to `competition.ign`. You will need to specify a `circuit:=[tunnel,urban,cave]` command line parameter from now one. For example: `ign launch competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1`.
+The following Ignition launch files have been combined into the `competition.ign` launch file:
+
+1. `cave_circuit.ign`
+1. `urban_circuit.ign`
+1. `tunnel_circuit_practice.ign`
+
+Each of the above three launch files have been replaced with a symbolic link to `competition.ign`. You will need to specify a `circuit:=[tunnel,urban,cave]` command line parameter from now on. For example: `ign launch competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1`.
 
 1. [More space efficient `subt_models` Docker image](https://github.com/osrf/subt/pull/751).
 1. [Send robot pose information if the robot has traveled more then 1m or 1second of simulation time has elapsed](https://github.com/osrf/subt/pull/744).
