@@ -1,3 +1,27 @@
+### **2021-12-16**
+
+The following Ignition launch files have been combined into one launch files, `competition.ign`:
+    1. `cave_circuit.ign`
+    1. `urban_circuit.ign`
+    1. `tunnel_circuit_practice.ign`
+Each of the above three launch files have been replaced with a symbolic link to `competition.ign`. You will need to specify a `circuit:=[tunnel,urban,cave]` command line parameter from now one. For example: `ign launch competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1`.
+
+1. [More space efficient `subt_models` Docker image](https://github.com/osrf/subt/pull/751).
+1. [Send robot pose information if the robot has traveled more then 1m or 1second of simulation time has elapsed](https://github.com/osrf/subt/pull/744).
+1. [Use Release build](https://github.com/osrf/subt/pull/762).
+1. [Report log and message artifact reports in the artifact origin frame](https://github.com/osrf/subt/pull/743).
+1. [Update VLP-16 resolution and rate](https://github.com/osrf/subt/pull/753) and [PR 764](https://github.com/osrf/subt/pull/764).
+1. [Remove model database from cloudsim bridge](https://github.com/osrf/subt/pull/754).
+1. [Call rosdep install from cloudsim dockerfiles](https://github.com/osrf/subt/pull/748).
+1. [Constrain the list of topics bridge_logger subscribes to to only those actually published by some vehicle_topics.launch file](https://github.com/osrf/subt/pull/757).
+1. [Better support running from a local catkin workspace](https://github.com/osrf/subt/pull/755).
+1. [Combine circuit launch files](https://github.com/osrf/subt/pull/745)
+1. New robot models
+    1. [CERBERUS RMF Sensor Config 1](https://github.com/osrf/subt/pull/722)
+    1. [COSTAR Shafter Sensor Config 1](https://github.com/osrf/subt/pull/632)
+    1. [CERBERUS ANYmal C Sensor Configs 1 & 2](https://github.com/osrf/subt/pull/727)
+    1. [New marsupial pairs](https://github.com/osrf/subt/pull/763)
+
 ### **2020-12-16**
 
 1. Migrate from Ignition Blueprint to Ignition Dome. A version of
