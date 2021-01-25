@@ -1,8 +1,8 @@
 Thirteen robot platforms are available, and more will be added over time. Currently available:
 * 6 wheeled UGVs
-* 1 legged UGV
+* 2 legged UGVs
 * 3 tracked UGVs
-* 6 UAVs
+* 8 UAVs
 
 Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
@@ -18,7 +18,7 @@ curl -k -X GET --url "https://fuel.ignitionrobotics.org/1.0/models?per_page=100&
 
 ## X1: Large skid-steer UGV
 
-The X1 UGV is available with the following payload configurations. Any X1 configuration including `EXPLORER_X1` may also carry a small UAV (X3, MARBLE QAV500, or CERBERUS Gagarin) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted to a platform above the X1's sensors facing forward.
+The X1 UGV is available with the following payload configurations. Any X1 configuration including `EXPLORER_X1` may also carry a small UAV (X3, MARBLE QAV500, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted to a platform above the X1's sensors facing forward.
 
 ![x1-small.jpg](https://github.com/osrf/subt/wiki/images/x1-small.jpg)
                                                                                                     
@@ -44,7 +44,7 @@ The X1 UGV is available with the following payload configurations. Any X1 config
 
 ## EXPLORER_R2: Large roll-hinged skid-steer UGV
 
-The Explorer R2 UGV is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, or CERBERUS Gagarin) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
+The Explorer R2 UGV is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
 
 ![EXPLORER_R2_small.png](https://github.com/osrf/subt/wiki/images/explorer-r2.png)
 
@@ -62,9 +62,18 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 | [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 0 | 215  |
 | [#2](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera | HD wide camera | IMU     | Gas detector |  | 12 | 240  |
 
+## CERBERUS_ANYMAL_C: Large legged UGV
+
+![CERBERUS_ANYmal_C_small.png](https://github.com/osrf/subt/wiki/images/cerberus-anymal-c.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_C_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  2 x 3D short range (30m) lidar | 7 x VGA cameras |  2 x IMUs     | Gas detector |  | 0 | 280  |
+| [#2](https://subtchallenge.world/openrobotics/models/CERBERUS_ANYMAL_C_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  |  2 x 3D short range (30m) lidar | 7 x VGA cameras |  2 x IMUs     | Gas detector |  | 12 | 305  |
+
 ## CSIRO_DATA61_OZBOT_ATR: Large tracked UGV
 
-The CSIRO Data61 OzBot ATR is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, or CERBERUS Gagarin) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
+The CSIRO Data61 OzBot ATR is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
 
 ![CSIRO_Data61_OzBot_ATR_small.png](https://github.com/osrf/subt/wiki/images/csiro-data61-ozbot-atr.png)
 
@@ -196,6 +205,14 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_GAGARIN_SENSOR_CONFIG_1) |  3D medium range (120m) lidar  |  HD camera | ToF depth camera | IMU  | Gas detector | Air pressure sensor, Magnetometer | 0 | 115  |
 
+## CERBERUS_RMF: Small Collision-Tolerant UAV
+
+![CERBERUS_RMF_small.png](https://github.com/osrf/subt/wiki/images/cerberus-rmf.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_RMF_SENSOR_CONFIG_1) |  4 x ToF lidars | 2 x VGA cameras | IMU | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 55  |
+
 ## CERBERUS_M100: Medium UAV
 
 ![CERBERUS_M100_small.png](https://github.com/osrf/subt/wiki/images/cerberus-m100.png)
@@ -203,6 +220,14 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_M100_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  HD wide camera | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 95  |
+
+## CoSTAR_Shafter: Medium UAV
+
+![CoSTAR_Shafter_small.png](https://github.com/osrf/subt/wiki/images/costar-shafter.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/COSTAR_SHAFTER_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | VGA RGBD camera | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 110  |
 
 ## EXPLORER_DS1: Medium UAV
 
