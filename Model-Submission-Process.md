@@ -86,7 +86,7 @@ Custom payload configurations can be submitted as pull requests and should be co
 
 1. Modify `launch/spawner.rb` by copying the corresponding function from `competition.ign`. For example, if modifying the X1 vehicle, copy the contents of `spawnX1` from `competition.ign` and put the ignition relevant part in `spawner` and the ROS relevant parts in `rosExecutables`
 
-1. Modify `launch/vehicle_topics.launch` to include the necessary ROS-IGN bridges for the customized payload configuration. Use the [SubT API](https://github.com/osrf/subt/wiki/API) for topic naming conventions.
+1. Modify `launch/vehicle_topics.launch` to include the necessary ROS-IGN bridges for the customized payload configuration. Use the [SubT API](https://github.com/osrf/subt/wiki/API) for topic naming conventions. Make sure to include the following line `<env name="IGN_TRANSPORT_TOPIC_STATISTICS" value="1"/>`
 
 1. Test launch your model with the new sensor configuration to ensure it is working properly.
 
