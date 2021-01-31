@@ -50,7 +50,7 @@ It is possible to use docker images hosted on Dockerhub, however we do not recom
 
     1. Each robot must have a unique name. The name must have only alpha-numeric characters.
 
-    1. Specify the URL of your Docker image for the robot. This can the URL provided from the `subt_docker.bash` script, or from another source such as DockerHub. Here is an example URL: `200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed`
+    1. Specify the URL of your Docker image for the robot. This can the URL provided from the `subt_docker.bash` script, or from another source such as DockerHub. Here is an example URL: `138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed`
 
     1. Choose the robot type from the dropdown box.
 
@@ -80,7 +80,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
 1. Submit a solution using `curl` and your personal access token.
 
     ```
-    curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
+    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
     ```
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
@@ -127,7 +127,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
     **Example Submission**
 
     ```
-    curl -k -X POST --url https://cloudsim.ignitionrobotics.org/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
+    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
     ```
 
 ## Troubleshooting
