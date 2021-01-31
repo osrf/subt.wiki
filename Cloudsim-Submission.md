@@ -127,7 +127,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
     **Example Submission**
 
     ```
-    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="200670743174.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
+    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
     ```
 
 ## Troubleshooting
