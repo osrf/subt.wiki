@@ -1,3 +1,18 @@
+### CloudSim Update Notice
+
+The scheduled CloudSim maintenance is complete as of 8:20 AM ET on 31 JAN 2021. 
+
+**Summary**
+
+* Change ECR docker repository requests from `200670743174.dkr.ecr.us-east-1.amazonaws.com/` to `138467776890.dkr.ecr.us-east-1.amazonaws.com/`.
+* Change Cloudsim submissions from `https://cloudsim.ignitionrobotics.org` to `https://cloudsim.subtchallenge.world`.
+
+**Details**
+
+If you are a registered SubT participant you will receive an email with new AWS credentials. ECR docker images should use the `138467776890` account instead of the `200670743174` account. For example, if your ECR repository is `subt/team_a` then you would push images to `138467776890.dkr.ecr.us-east-1.amazonaws.com/subt/team_a` instead of `200670743174.dkr.ecr.us-east-1.amazonaws.com/subt/team_a`.
+
+Additionally, all CloudSim simulation requests should now go to the `https://cloudsim.subtchallenge.world` URL. The previous URL was `https://cloudsim.ignitionrobotics.org`.
+
 ### **2021-01-21**
 
 The following Ignition launch files have been combined into the `competition.ign` launch file:
