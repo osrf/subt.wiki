@@ -46,7 +46,7 @@ These are the sensor specifications:
 | QVGA RGBD camera              | 320x240 60-deg RGBD camera, 10m range**  |
 | VGA RGBD camera               | 640x480 60-deg RGBD camera, 10m range**  |
 | ToF camera                    | 224x171 62-deg depth camera, 4m range    |
-| Thermal camera		| 384x288 8-bit camera, -20 to 400degC range** |
+| Thermal camera		| 384x288 8-bit camera, -20 to 400degC temp range** |
 | IMU                           | 3-axis accelerometer and gyroscope       |
 | Magnetometer                  | returns the magnetic field vector        |
 | Air pressure sensor           | returns absolute fluid pressure          |
@@ -115,7 +115,7 @@ The angles of relevant robot joints can be accessed through the `<ROBOT_NAME>/jo
 |-------------------------|----------------------|--------------|---------------------|
 | `/<ROBOT_NAME>/joint_state` | Joint angles [rad] and rates [rad/s] | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) | All with active joints |
 | `/<ROBOT_NAME>/pan_tilt/<AXIS>_rate_cmd_double` | Angular rate command for a single axis of a pan/tilt gimbal | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) | MARBLE Husky, MARBLE HD2 | 
-| `/<ROBOT_NAME>/lidar_gimbal/<AXIS>_rate_cmd_double` | Angular rate command for a a single axis of a lidar gimbal (roll or pan axes) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CSIRO Data61 OzBot ATR, CTU-CRAS-NORLAB Absolem |
+| `/<ROBOT_NAME>/lidar_gimbal/<AXIS>_rate_cmd_double` | Angular rate command for a a single axis of a lidar gimbal (roll or pan axes) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CSIRO Data61 OzBot ATR, CSIRO Data61 DTR, CTU-CRAS-NORLAB Absolem |
 | `/<ROBOT_NAME>/flippers_cmd_pos/<FLIPPER>` | Flipper angular position command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem |
 | `/<ROBOT_NAME>/flippers_cmd_vel/<FLIPPER>` | Flipper angular velocity command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem | 
 | `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | CERBERUS ANYmal B and ANYmal C | 

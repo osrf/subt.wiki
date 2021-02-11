@@ -1,8 +1,8 @@
-Thirteen robot platforms are available, and more will be added over time. Currently available:
-* 6 wheeled UGVs
+Twenty-one robot platforms are available, and more will be added over time. Currently available:
+* 7 wheeled UGVs
 * 2 legged UGVs
-* 3 tracked UGVs
-* 8 UAVs
+* 4 tracked UGVs
+* 8 multirotor UAVs
 
 Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
@@ -52,6 +52,15 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
 |[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 235 |
 | [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 260 |
+
+## EXPLORER_R3: Large roll-hinged skid-steer UGV
+
+![EXPLORER_R3_small.png](https://github.com/osrf/subt/wiki/images/explorer-r3.png)
+
+|Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
+|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R3_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 0 | 235 |
+| [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R3_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 260 |
 
 ## CERBERUS_ANYMAL_B: Large legged UGV
 
@@ -112,6 +121,15 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 180  |
 | [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 165  |
 | [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 190  |
+
+## CSIRO_DATA61_DTR: Medium tracked UGV
+
+![CSIRO_Data61_DTR_small.png](https://github.com/osrf/subt/wiki/images/csiro-data61-dtr.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CSIRO_DATA61_DTR_SENSOR_CONFIG_1) |  Gimballed 3D medium range (100m) lidar  | 4 x HD cameras | IMU     | Gas detector |  |  | 0 | 135  |
+| [#2](https://subtchallenge.world/openrobotics/models/CSIRO_DATA61_DTR_SENSOR_CONFIG_2) |  Gimballed 3D medium range (100m) lidar  | 4 x HD cameras | IMU     | Gas detector |  |  | 12 | 160  |
 
 ## CTU_CRAS_NORLAB_ABSOLEM: Medium tracked UGV with flippers
 
