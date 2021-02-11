@@ -12,7 +12,7 @@ The UGVs implement velocity controllers. They accept `Twist` messages and contin
 | `/<ROBOT_NAME>/odom`    | Odometry | [nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html) |
 
 The following robots have unique control interfaces while still utilizing a `cmd_vel` (geometry_msgs/Twist) message for commands: 
-* The *CERBERUS ANYmal B* legged robot has a [`cerberus_anymal_locomotion`](https://github.com/leggedrobotics/cerberus_anymal_locomotion) package to interface between commanded velocities and leg control. This can be integrated into your robot's solution docker container. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/cerberus_anymal_b_sensor_config_1/specifications.md) for details.
+* The *CERBERUS ANYmal B* and *CERBERUS ANYmal C* legged robots have a [`cerberus_anymal_locomotion`](https://github.com/leggedrobotics/cerberus_anymal_locomotion) package to interface between commanded velocities and leg control. This can be integrated into your robot's solution docker container. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/cerberus_anymal_b_sensor_config_1/specifications.md) for details.
 * The *Robotika Kloubak* two-section wheeled robot uses separate velocity controllers on topics `cmd_vel/front` and `cmd_vel/rear` for the two sections, which are connected by a passive joint. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/robotika_kloubak_sensor_config_1/specifications.md) for details.
 
 ## Unmanned Aerial Vehicles (UAVs)
@@ -46,6 +46,7 @@ These are the sensor specifications:
 | QVGA RGBD camera              | 320x240 60-deg RGBD camera, 10m range**  |
 | VGA RGBD camera               | 640x480 60-deg RGBD camera, 10m range**  |
 | ToF camera                    | 224x171 62-deg depth camera, 4m range    |
+| Thermal camera		| 384x288 8-bit camera, -20 to 400degC range** |
 | IMU                           | 3-axis accelerometer and gyroscope       |
 | Magnetometer                  | returns the magnetic field vector        |
 | Air pressure sensor           | returns absolute fluid pressure          |
@@ -86,11 +87,15 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 |                 | `/<ROBOT_NAME>/front/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)         |
 |                 | `/<ROBOT_NAME>/front/optical/image_raw`       | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 |                 | `/<ROBOT_NAME>/front/optical/depth`           | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
-| TOF camera     | `/<ROBOT_NAME>/tof_front/depth/points`         | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
+| ToF camera     | `/<ROBOT_NAME>/tof_front/depth/points`         | [sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)   |
 |                 | `/<ROBOT_NAME>/tof_front/camera_info`             | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)    |
 |                 | `/<ROBOT_NAME>/tof_front/depth`                   | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 |                 | `/<ROBOT_NAME>/tof_front/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)    |
 |                 | `/<ROBOT_NAME>/tof_front/optical/depth`           | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+| Thermal camera     | `/<ROBOT_NAME>/thermal_camera/camera_info`             | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)    |
+|                 | `/<ROBOT_NAME>/thermal_camera/image_raw`                   | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
+|                 | `/<ROBOT_NAME>/thermal_camera/optical/camera_info`     | [sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)    |
+|                 | `/<ROBOT_NAME>/thermal_camera/optical/image_raw`           | [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)         |
 | IMU             | `/<ROBOT_NAME>/imu/data`                      | [sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)           |
 | Magnetometer    | `/<ROBOT_NAME>/magnetic_field`                | [sensor_msgs/MagneticField](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/MagneticField.html) |
 | Pressure sensor | `/<ROBOT_NAME>/air_pressure`                  | [sensor_msgs/FluidPressure](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/FluidPressure.html) |
@@ -98,7 +103,7 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 | Gas detector    | `/<ROBOT_NAME>/gas_detected`                  | [std_msgs/Bool Message](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) |
 | Point lidar     | `/<ROBOT_NAME>/front_cliff_scan`              | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
 
-For 2D camera, Stereo camera, and RGBD camera sensors, the image and depth data are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
+For all camera sensors, the image and depth data (when applicable) are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
 
 # Joints & Gimbals
 
@@ -113,7 +118,7 @@ The angles of relevant robot joints can be accessed through the `<ROBOT_NAME>/jo
 | `/<ROBOT_NAME>/lidar_gimbal/<AXIS>_rate_cmd_double` | Angular rate command for a a single axis of a lidar gimbal (roll or pan axes) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CSIRO Data61 OzBot ATR, CTU-CRAS-NORLAB Absolem |
 | `/<ROBOT_NAME>/flippers_cmd_pos/<FLIPPER>` | Flipper angular position command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem |
 | `/<ROBOT_NAME>/flippers_cmd_vel/<FLIPPER>` | Flipper angular velocity command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem | 
-| `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | CERBERUS ANYmal B | 
+| `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | CERBERUS ANYmal B and ANYmal C | 
 
 # Communications
 

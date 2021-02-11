@@ -99,6 +99,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 220  |
 | [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 245  |
+| [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 230  |
+| [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 255  |
 
 ## MARBLE_HD2: Medium tracked UGV
 
@@ -108,6 +110,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 155  |
 | [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 180  |
+| [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 165  |
+| [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 190  |
 
 ## CTU_CRAS_NORLAB_ABSOLEM: Medium tracked UGV with flippers
 
@@ -220,6 +224,7 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_M100_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  HD wide camera | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 95  |
+| [#2](https://subtchallenge.world/openrobotics/models/CERBERUS_M100_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  |  HD wide camera | IMU        | Gas detector | Air pressure sensor, Magnetometer | Thermal camera  | 0 | 105  |
 
 ## CoSTAR_Shafter: Medium UAV
 
