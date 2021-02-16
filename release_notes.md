@@ -1,3 +1,39 @@
+### **2021-02-12**
+
+1. Credit values for the X1-X4 robot models have reverted back to the values prior to Cave Circuit. This doubles the cost for these robot types.
+
+1. [Ignition topic statistics](https://github.com/osrf/subt/pull/742) have been enabled.
+
+1. [LIDAR point cloud noise](https://github.com/ignitionrobotics/ign-sensors/pull/86) has been fixed.
+
+1. It's now possible to [set sensor update rate](https://github.com/ignitionrobotics/ign-sensors/pull/95) using Ignition services.
+
+1. [Virtual STIX world](https://github.com/osrf/subt/pull/781) has been updated to work with the latest SubT Simulator.
+
+1. [Support for thermal cameras](https://github.com/ignitionrobotics/ign-gazebo/pull/614) with [world updates](https://github.com/osrf/subt/pull/787).
+
+1. New robot models with thermal cameras.
+    1. [EXPLORER_R3_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/explorer_r3_sensor_config_1)
+    1. [EXPLORER_R3_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/explorer_r3_sensor_config_2)
+    1. [CSIRO_DATA61_DTR_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/csiro_data61_dtr_sensor_config_1)
+    1. [CSIRO_DATA61_DTR_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/csiro_data61_dtr_sensor_config_2)
+    1. [MARBLE_HD2_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_3)
+    1. [MARBLE_HD2_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_4)
+    1. [MARBLE_HUSKY_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_3)
+    1. [MARBLE_HUSKY_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_4)
+    1. [CERBERUS_M100_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_M100_SENSOR_CONFIG_2)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-23eb5a2ff06abb7268502a13110cb83da3c18529a669d0fe172365628b0501aa?context=repo)
+    * DIGEST:sha256:23eb5a2ff06abb7268502a13110cb83da3c18529a669d0fe172365628b0501aa
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-d8abab3885fce4c67597150f46d61adb4e646625bf9a97769ce561a945261724?context=repo)
+    * DIGEST:sha256:d8abab3885fce4c67597150f46d61adb4e646625bf9a97769ce561a945261724
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-9014a462fb4451d92608ef9f54e4b8adbd510c944adbf869a691bc80c8769a23?context=repo)
+    * DIGEST:sha256:9014a462fb4451d92608ef9f54e4b8adbd510c944adbf869a691bc80c8769a23
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/129085310/osrf/subt-virtual-testbed/models_latest/images/sha256-cdcf4a2fbf231368a3e1bdfdab3bb34602e397fa2af5395e95dc6639e0daf764?context=repo)
+    * DIGEST:sha256:cdcf4a2fbf231368a3e1bdfdab3bb34602e397fa2af5395e95dc6639e0daf764
+
 ### CloudSim Update Notice
 
 The scheduled CloudSim maintenance is complete as of 8:20 AM ET on 31 JAN 2021. 
