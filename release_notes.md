@@ -1,3 +1,18 @@
+### **2021-02-16**
+
+1. [Fix Virtual STIX tiles](https://github.com/osrf/subt/issues/783)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-e027b2260c476b907fd403f6682436313394a41bd6001a6f86691c5102698eea?context=repo)
+    * DIGEST:sha256:e027b2260c476b907fd403f6682436313394a41bd6001a6f86691c5102698eea
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-ec13d57178174a70836eed5a09b72f97aef8e4113d1b33816f3b01aa6d512ffb?context=repo)
+    * DIGEST:sha256:ec13d57178174a70836eed5a09b72f97aef8e4113d1b33816f3b01aa6d512ffb
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-0de4d995d81af9efa8184fc2c6279deb8addac7507245c999e0bb8e2bb34fc20?context=repo)
+    * DIGEST:sha256:0de4d995d81af9efa8184fc2c6279deb8addac7507245c999e0bb8e2bb34fc20
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/129085310/osrf/subt-virtual-testbed/models_latest/images/sha256-5717bfefbcbb8abb0de47bb99e50d8fc3bcadcffc3c86283412a9fef95558bc6?context=repo)
+    * DIGEST:sha256:5717bfefbcbb8abb0de47bb99e50d8fc3bcadcffc3c86283412a9fef95558bc6
+
 ### **2021-02-12**
 
 1. Credit values for the X1-X4 robot models have reverted back to the values prior to Cave Circuit. This doubles the cost for these robot types.
