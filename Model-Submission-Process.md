@@ -70,7 +70,7 @@ Organizations can refer to the **Submitting a Pull Request** section of this gui
 
 # Adding a Custom Configuration to Existing Vehicles
 
-Custom payload configurations can be submitted as pull requests and should be composed using the vehicles (X1-X4, currently) and sensors (including sensor range, resolution, and noise parameters) already available on Fuel and tabulated at the [SubT API](https://github.com/osrf/subt/wiki/API). Organizations should follow these steps to produce a new sensor configuration: 
+Custom payload configurations can be submitted as pull requests using the vehicles already available on the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Contributors are encouraged to compose new configurations of sensors (including sensor range, resolution, and noise parameters) tabulated at the [SubT API](https://github.com/osrf/subt/wiki/API). Submissions including new sensor parameters may be subject to additional requests for information such as representative sensor datasheets. Organizations should follow these steps to produce a new sensor configuration: 
 
 1. Download the zipped vehicle model from Fuel and extract it. Rename the directory with the pattern `<organization_name>_<robot_name>_sensor_config_1`. The corresponding command line variable name for the vehicle will be `<ORGANIZATION_NAME>_<ROBOT_NAME>_SENSOR_CONFIG_1`.
 
@@ -90,7 +90,7 @@ Custom payload configurations can be submitted as pull requests and should be co
 
 1. Test launch your model with the new sensor configuration to ensure it is working properly.
 
-1. Submit a pull request **to the `default` branch** by following the steps in the next section of this wiki. Include a list of all sensors in your configuration, their parameters (range, resolution, FoV), and sensor topic names in the pull request description.
+1. Submit a pull request by following the steps in the next section of this wiki. Include a list of all sensors in your configuration, their parameters (range, resolution, FoV), and sensor topic names in the pull request description.
 
 1. Watch your pull request for comments and changes by the SubT Challenge Team. If your PR is accepted, SubT credit value and metadata will be assigned by DARPA and your configuration will be added to the SubT Tech Repo.
 
