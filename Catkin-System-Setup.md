@@ -19,8 +19,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 1. Update all ROS and Ignition packages, in case you have some of them already pre-installed:
 
         sudo apt-get upgrade
-
-1. sudo rosdep init && rosdep update
+        sudo rosdep init && rosdep update
 
 1. Set the default gcc version to 8:
 
