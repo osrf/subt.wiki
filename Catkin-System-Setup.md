@@ -14,11 +14,13 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 
         sudo apt-get -y install build-essential cmake libusb-dev libccd-dev libfcl-dev lsb-release pkg-config python ignition-dome ros-melodic-desktop \
         ros-melodic-tf2-sensor-msgs ros-melodic-robot-localization ros-melodic-ros-control ros-melodic-twist-mux ros-melodic-joy \
-        ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign g++-8
+        ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign g++-8 git python-rosdep
 
 1. Update all ROS and Ignition packages, in case you have some of them already pre-installed:
 
         sudo apt-get upgrade
+
+1. sudo rosdep init && rosdep update
 
 1. Set the default gcc version to 8:
 
@@ -38,7 +40,8 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 
         # Build and install into workspace
         cd ~/subt_ws/
-        catkin_make install
+        rosdep install --from-paths src --ignore-src -r
+        catkin_make -DCMAKE_BUILD_TYPE=Release install
  
 1. Launch the SubT Simulator:
  
@@ -65,7 +68,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
 You can get the most recent simulation models by running the following command:
 
 ```
-ign fuel download -v 4 -j 16 -u "https://fuel.ignitionrobotics.org/OpenRobotics/collections/SubT Tech Repo"
+ign fuel download -v 4 -j 8 -u "https://fuel.ignitionrobotics.org/OpenRobotics/collections/SubT Tech Repo"
 ```
 
 You can get the most recent code with:
