@@ -1,3 +1,21 @@
+### **2021-03-03**
+
+1. [Finals Qualification world with fog emitter](https://github.com/osrf/subt/pull/802)
+1. [Support setting camera and lidar update rate](https://github.com/osrf/subt/pull/791)
+1. [New IMU noise values](https://github.com/osrf/subt/pull/798)
+1. [Adjusted world temperature values](https://github.com/osrf/subt/pull/797)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-0060e791f12b69e6adc50ac75226e6d7e9e084f2a5dad0584d1e9f02c3b4f88e?context=repo)
+    * DIGEST:sha256:0060e791f12b69e6adc50ac75226e6d7e9e084f2a5dad0584d1e9f02c3b4f88e
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-1df725d161c55e72e655897d7d80f446c7420fdad816d2f5e917410dbfb1a6a7?context=repo)
+    * DIGEST:sha256:1df725d161c55e72e655897d7d80f446c7420fdad816d2f5e917410dbfb1a6a7
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-e2db28efa1fb3887b2d3b08693f0963b1fabbdecca4328a1ebd8e0619eb373a6?context=repo)
+    * DIGEST:sha256:e2db28efa1fb3887b2d3b08693f0963b1fabbdecca4328a1ebd8e0619eb373a6
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/129085310/osrf/subt-virtual-testbed/models_latest/images/sha256-9819689d68eb3a2f157ca0cbaaa16bd72a597c58c2eaa3573b592f8ebc19afbc?context=repo)
+    * DIGEST:sha256:9819689d68eb3a2f157ca0cbaaa16bd72a597c58c2eaa3573b592f8ebc19afbc
+
 ### **2021-02-16**
 
 1. [Fix Virtual STIX tiles](https://github.com/osrf/subt/issues/783)
