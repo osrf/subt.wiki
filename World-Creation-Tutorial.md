@@ -63,15 +63,17 @@ Up to 20 artifacts can be placed in a world, and these artifacts can be inserted
     1. [Survivor](https://subtchallenge.world/OpenRobotics/fuel/models/Rescue%20Randy%20Sitting)
     1. [Cell phone](https://subtchallenge.world/OpenRobotics/fuel/models/Samsung%20J8%20Black)
     1. [Backpack](https://subtchallenge.world/OpenRobotics/fuel/models/JanSport%20Backpack%20Red)
-1. Tunnel artifacts
+1. Tunnel Circuit artifacts
     1. [Drill](https://subtchallenge.world/OpenRobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
     1. [Fire Extinguisher](https://subtchallenge.world/OpenRobotics/fuel/models/Fire%20Extinguisher)
-1. Urban artifacts
+1. Urban Circuit artifacts
     1. [Gas](https://subtchallenge.world/OpenRobotics/fuel/models/Gas)
     1. [Vent](https://subtchallenge.world/OpenRobotics/fuel/models/Vent)
-1. Cave artifacts
+1. Cave Circuit artifacts
     1. [Helmet](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
     1. [Rope](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+1. Finals artifact
+    1. To Be Announced
 
 Refer to the [artifact specification guide](https://subtchallenge.com/resources/SubT_Cave_Artifacts_Specification.pdf) for more information about artifacts and their usage.
 
@@ -262,3 +264,18 @@ To view the generated world in ign-gazebo, run:
 ```
 ign gazebo -v 4 cave_test.sdf
 ```
+
+# World Creation Checklist
+Your custom world should be complete as long as you have completed these steps.
+
+- [ ] Place tiles or use the procedural generator
+- [ ] Place artifact origin and base station models
+- [ ] Place artifact models
+- [ ] Verify artifact locations using the [Artifact Validator Tool](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool)
+- [ ] Place obstacles and obstacle triggers
+- [ ] Verify obstacle triggers by moving robots in/out of the activation region
+- [ ] Generate connectivity `.dot` file
+- [ ] Verify connectivity using the [Connections Validator Tool](https://github.com/osrf/subt/wiki/Connections%20Validator%20Tool)
+- [ ] Generate communications `.dat` file
+- [ ] Verify communications by [visualizing communication range](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial)
+- [ ] Generate levels to improve performance
