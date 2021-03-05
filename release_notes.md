@@ -1,3 +1,18 @@
+### **2021-03-04**
+
+1. [Update comms model to cover base station position](https://github.com/osrf/subt/pull/809)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-e1ee8817317164b2ff9823195a9d2734db358c313c3469afe771a86634152f91?context=repo)
+    * DIGEST:sha256:e1ee8817317164b2ff9823195a9d2734db358c313c3469afe771a86634152f91
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-14e78bdec53e535c59e76436e09fdf431f3181b397033f886060232c8a5a92e1?context=repo)
+    * DIGEST:sha256:14e78bdec53e535c59e76436e09fdf431f3181b397033f886060232c8a5a92e1
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-cae6e153286bac1a7dbb738cb4bc8a109a9c15e4ee1d8cb7fef18b7fdb79d0c2?context=repo)
+    * DIGEST:sha256:cae6e153286bac1a7dbb738cb4bc8a109a9c15e4ee1d8cb7fef18b7fdb79d0c2
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-c005f9dc9be47c877349a3f49d666be5e152b95364d8bce66c0711e9b647517c?context=repo)
+    * DIGEST:sha256:c005f9dc9be47c877349a3f49d666be5e152b95364d8bce66c0711e9b647517c
+
 ### **2021-03-03**
 
 1. [Adjust artifact origin and add base station model in Finals Qualification world](https://github.com/osrf/subt/pull/806)
