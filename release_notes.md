@@ -1,6 +1,6 @@
 ### **2021-03-04**
 
-1. [Update comms model to cover base station position](https://github.com/osrf/subt/pull/809)
+1. [Update comms model to cover base station position in Finals Qualification world](https://github.com/osrf/subt/pull/809)
 
 #### Docker Images
 
