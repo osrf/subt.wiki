@@ -5,12 +5,13 @@
 #### Docker Images
 
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7e820d3e253a990082d45dc094756bb553d4a49aa2a90359cdd50e986548bb20?context=repo)
-
+    * DIGEST:sha256:7e820d3e253a990082d45dc094756bb553d4a49aa2a90359cdd50e986548bb20
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-024a9d35214d37cd19ffa3d975a1dd1a8c6d7ad1fdd67fa6f93086d10349221f?context=repo)
-
+    * DIGEST:sha256:024a9d35214d37cd19ffa3d975a1dd1a8c6d7ad1fdd67fa6f93086d10349221f
 * [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-0beec99193b15e80e715a5774ef59353554d1584df31845c10d1987e936e78c8?context=repo)
-
+    * DIGEST:sha256:0beec99193b15e80e715a5774ef59353554d1584df31845c10d1987e936e78c8
 * [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-3a95798f9d1147b5f0993adee1e09b11695e4c9c668b9aac45ee549075c99a84?context=repo)
+    * DIGEST:sha256:3a95798f9d1147b5f0993adee1e09b11695e4c9c668b9aac45ee549075c99a84
 
 ### **2021-03-03**
 
