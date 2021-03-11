@@ -55,6 +55,26 @@ Alternatively, you can launch an existing world and make modifications. Try laun
 
 When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
 
+## Creating New Tiles
+
+The SubT Tech Repo has a number of readily available tile models for you to create a world. However, if you would like to use your own tile mesh, you can follow this [tutorial](https://github.com/ignitionrobotics/ign-gazebo/blob/ign-gazebo4/tutorials/mesh_to_fuel.md) for converting the mesh that you created to a model in Ignition and and uploading that model to Ignition Fuel.
+
+Here are some guidelines to follow:
+* The origin of the tile should be at the bottom center of the mesh.
+* The tiles do not all need to have the same dimensions but it is recommended to set a base tile size, e.g. 10m, and have the x, y, and z lengths of the tile be multiples of this value.
+* To connect a tile to another, the tile should have at least one opening, which we refer to as a connection point. The connection points should be located at the center of the four sides of the tile boundary, see below for illustration of a tile bounding box from a top-down view (x-y plane). They should not be at the corners of the tile. 
+  ```
+  ----- c -----
+  |           |
+  c     o     c
+  |           |
+  ----- c -----
+  `c` - connection point, and `o` - tile origin
+  ```
+
+Once you have the connection point, note down their position offset from the center of the model. You will then need to add your new model and connection points to the [ConnectionHelper](https://github.com/osrf/subt/blob/master/subt_ign/src/ConnectionHelper.cc#L23) class. This will be used by our connection validator, dot generator, and world generator tools.
+
+
 ## Artifacts
 
 Up to 20 artifacts can be placed in a world, and these artifacts can be inserted directly from the SubT Tech Repo. Artifacts include:
