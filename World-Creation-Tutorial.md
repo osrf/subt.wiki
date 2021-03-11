@@ -49,7 +49,8 @@ In order to maximize compatibility, it is necessary for the SDF world to follow 
 
 Familiarize yourself with the graphical interface by [reading up on the various options and plugins](https://ignitionrobotics.org/docs/dome/gui). Experimentation is also highly encouraged.
 
-You can start creating a world from scratch by running `ign gazebo -v 4`, and then inserting models from the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Click on a model you'd like to insert and use the `drag to simulator` button on the model's detail page. More information about model insertion can be found [here](https://ignitionrobotics.org/docs/dome/fuel_insert).
+You can start creating a world from scratch by running `ign gazebo -v 4`, and then inserting models from the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Click on a model you'd like to insert and use the `drag to simulator` button on the model's detail page. More information about model insertion can be found [here](https://ignitionrobotics.org/docs/dome/fuel_insert). You can reference the [Virtual Tile Compatibility Matrix](files/SubT_Virtual_Tile_Compatibility_Matrix.xlsx.zip
+) to help choose tiles that fit together.
 
 Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch competition.ign worldName:=simple_cave_01 circuit:=cave`. Use the [model manipulation tools](https://ignitionrobotics.org/docs/dome/manipulating_models) to alter the configuration of the cave.
 
