@@ -1,3 +1,51 @@
+### **2021-03-04**
+
+1. [Update comms model to cover base station position in Finals Qualification world](https://github.com/osrf/subt/pull/809)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-e1ee8817317164b2ff9823195a9d2734db358c313c3469afe771a86634152f91?context=repo)
+    * DIGEST:sha256:e1ee8817317164b2ff9823195a9d2734db358c313c3469afe771a86634152f91
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-14e78bdec53e535c59e76436e09fdf431f3181b397033f886060232c8a5a92e1?context=repo)
+    * DIGEST:sha256:14e78bdec53e535c59e76436e09fdf431f3181b397033f886060232c8a5a92e1
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-cae6e153286bac1a7dbb738cb4bc8a109a9c15e4ee1d8cb7fef18b7fdb79d0c2?context=repo)
+    * DIGEST:sha256:cae6e153286bac1a7dbb738cb4bc8a109a9c15e4ee1d8cb7fef18b7fdb79d0c2
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-c005f9dc9be47c877349a3f49d666be5e152b95364d8bce66c0711e9b647517c?context=repo)
+    * DIGEST:sha256:c005f9dc9be47c877349a3f49d666be5e152b95364d8bce66c0711e9b647517c
+
+### **2021-03-03**
+
+1. [Adjust artifact origin and add base station model in Finals Qualification world](https://github.com/osrf/subt/pull/806)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-7e820d3e253a990082d45dc094756bb553d4a49aa2a90359cdd50e986548bb20?context=repo)
+    * DIGEST:sha256:7e820d3e253a990082d45dc094756bb553d4a49aa2a90359cdd50e986548bb20
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-024a9d35214d37cd19ffa3d975a1dd1a8c6d7ad1fdd67fa6f93086d10349221f?context=repo)
+    * DIGEST:sha256:024a9d35214d37cd19ffa3d975a1dd1a8c6d7ad1fdd67fa6f93086d10349221f
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-0beec99193b15e80e715a5774ef59353554d1584df31845c10d1987e936e78c8?context=repo)
+    * DIGEST:sha256:0beec99193b15e80e715a5774ef59353554d1584df31845c10d1987e936e78c8
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-3a95798f9d1147b5f0993adee1e09b11695e4c9c668b9aac45ee549075c99a84?context=repo)
+    * DIGEST:sha256:3a95798f9d1147b5f0993adee1e09b11695e4c9c668b9aac45ee549075c99a84
+
+### **2021-03-03**
+
+1. [Finals Qualification world with fog emitter](https://github.com/osrf/subt/pull/802)
+1. [Support setting camera and lidar update rate](https://github.com/osrf/subt/pull/791)
+1. [New IMU noise values](https://github.com/osrf/subt/pull/798)
+1. [Adjusted world temperature values](https://github.com/osrf/subt/pull/797)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-0060e791f12b69e6adc50ac75226e6d7e9e084f2a5dad0584d1e9f02c3b4f88e?context=repo)
+    * DIGEST:sha256:0060e791f12b69e6adc50ac75226e6d7e9e084f2a5dad0584d1e9f02c3b4f88e
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-1df725d161c55e72e655897d7d80f446c7420fdad816d2f5e917410dbfb1a6a7?context=repo)
+    * DIGEST:sha256:1df725d161c55e72e655897d7d80f446c7420fdad816d2f5e917410dbfb1a6a7
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-e2db28efa1fb3887b2d3b08693f0963b1fabbdecca4328a1ebd8e0619eb373a6?context=repo)
+    * DIGEST:sha256:e2db28efa1fb3887b2d3b08693f0963b1fabbdecca4328a1ebd8e0619eb373a6
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/129085310/osrf/subt-virtual-testbed/models_latest/images/sha256-9819689d68eb3a2f157ca0cbaaa16bd72a597c58c2eaa3573b592f8ebc19afbc?context=repo)
+    * DIGEST:sha256:9819689d68eb3a2f157ca0cbaaa16bd72a597c58c2eaa3573b592f8ebc19afbc
+
 ### **2021-02-16**
 
 1. [Fix Virtual STIX tiles](https://github.com/osrf/subt/issues/783)

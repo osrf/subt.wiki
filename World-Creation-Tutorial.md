@@ -56,6 +56,25 @@ Alternatively, you can launch an existing world and make modifications. Try laun
 
 When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
 
+## Creating New Tiles
+
+The SubT Tech Repo has a number of readily available tile models for you to create a world. However, if you would like to use your own tile mesh, you can follow this [tutorial](https://github.com/ignitionrobotics/ign-gazebo/blob/ign-gazebo4/tutorials/mesh_to_fuel.md) for converting the mesh that you created to a model in Ignition and and uploading that model to Ignition Fuel.
+
+Here are some guidelines to follow:
+* The origin of the tile should be at the bottom center of the mesh.
+* The tiles do not all need to have the same dimensions but it is recommended to set a base tile size, e.g. 10m, and have the x, y, and z lengths of the tile be multiples of this value.
+* To connect a tile to another, the tile should have at least one opening, which we refer to as a connection point. The connection points should be located at the center of the four sides of the tile boundary, see below for illustration of a tile bounding box from a top-down view (x-y plane). They should not be at the corners of the tile. 
+  ```
+  ----- c -----
+  |           |
+  c     o     c
+  |           |
+  ----- c -----
+  c - connection point, and o - tile origin
+  ```
+
+Once you have the connection point, note down their position offset from the center of the model. You will then need to add your new tile and connection points to the ConnectionHelper's list of [connectionPoints](https://github.com/osrf/subt/blob/master/subt_ign/src/ConnectionHelper.cc#L23) and [connectionTypes](https://github.com/osrf/subt/blob/master/subt_ign/src/ConnectionHelper.cc#L212). This will be used by our connection validator, dot generator, and world generator tools.
+
 ## Artifacts
 
 Up to 20 artifacts can be placed in a world, and these artifacts can be inserted directly from the SubT Tech Repo. Artifacts include:
@@ -64,15 +83,17 @@ Up to 20 artifacts can be placed in a world, and these artifacts can be inserted
     1. [Survivor](https://subtchallenge.world/OpenRobotics/fuel/models/Rescue%20Randy%20Sitting)
     1. [Cell phone](https://subtchallenge.world/OpenRobotics/fuel/models/Samsung%20J8%20Black)
     1. [Backpack](https://subtchallenge.world/OpenRobotics/fuel/models/JanSport%20Backpack%20Red)
-1. Tunnel artifacts
+1. Tunnel Circuit artifacts
     1. [Drill](https://subtchallenge.world/OpenRobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
     1. [Fire Extinguisher](https://subtchallenge.world/OpenRobotics/fuel/models/Fire%20Extinguisher)
-1. Urban artifacts
+1. Urban Circuit artifacts
     1. [Gas](https://subtchallenge.world/OpenRobotics/fuel/models/Gas)
     1. [Vent](https://subtchallenge.world/OpenRobotics/fuel/models/Vent)
-1. Cave artifacts
+1. Cave Circuit artifacts
     1. [Helmet](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
     1. [Rope](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+1. Finals artifact
+    1. To Be Announced
 
 Refer to the [artifact specification guide](https://subtchallenge.com/resources/SubT_Cave_Artifacts_Specification.pdf) for more information about artifacts and their usage.
 
@@ -219,6 +240,12 @@ Now, to launch your world, you only have to rebuild your workspace and launch it
 
 Now you can test your autonomous robots in a custom underground world!
 
+## Launch file configurations
+
+There are a few configurations that you can tune in the launch file. You can take a look at the [competition.ign](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign) launch file and modify as needed.
+
+* **Robot spawn pose offset**: By default the the staging area is at the origin of the world facing +x direction. If you decide to use a custom staging area model that is different from the ones in the existing circuits, you may have to update the robots' [spawn pose offsets](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign#L79). Recall that up to a max of 20 robots can be spawned, which are spaced at 2m apart in 4 rows and 5 columns. The offset refers to the center of this spawn region.
+* **Communication model parameters**: Each launch file should have a [CommsBrokerPlugin](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign#L442) that controls the behavior of radio propagation that the robots use for exchanging messages with eath other and scoring. See the [Communication Model tutorial](https://github.com/osrf/subt/wiki/Communication%20Model%20Tutorial) for more information on how it works. One of the key parameters that you may need to change if you are using your own custom tiles is the `<comms_cost_max>` parameter. There is a cost associated with propagating radio signal from one tile to another. The more complex the tile is (i.e. bends and intersections), the cost of traversing to and from this tile type is higher.So if your world is composed of large number of small tiles, you will likely need to increase the `comms_cost_max` value.
 
 # Using the Cave World Generator
 
@@ -263,3 +290,18 @@ To view the generated world in ign-gazebo, run:
 ```
 ign gazebo -v 4 cave_test.sdf
 ```
+
+# World Creation Checklist
+Your custom world should be complete as long as you have completed these steps.
+
+- [ ] Place tiles or use the procedural generator
+- [ ] Place artifact origin and base station models
+- [ ] Place artifact models
+- [ ] Verify artifact locations using the [Artifact Validator Tool](https://github.com/osrf/subt/wiki/Artifacts%20Validator%20Tool)
+- [ ] Place obstacles and obstacle triggers
+- [ ] Verify obstacle triggers by moving robots in/out of the activation region
+- [ ] Generate connectivity `.dot` file
+- [ ] Verify connectivity using the [Connections Validator Tool](https://github.com/osrf/subt/wiki/Connections%20Validator%20Tool)
+- [ ] Generate communications `.dat` file
+- [ ] Verify communications by [visualizing communication range](https://github.com/osrf/subt/wiki/Breadcrumbs-and-communication-visualization-tutorial)
+- [ ] Generate levels to improve performance
