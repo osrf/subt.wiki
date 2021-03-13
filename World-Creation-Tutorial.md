@@ -245,7 +245,13 @@ Now you can test your autonomous robots in a custom underground world!
 There are a few configurations that you can tune in the launch file. You can take a look at the [competition.ign](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign) launch file and modify as needed.
 
 * **Robot spawn pose offset**: By default the the staging area is at the origin of the world facing +x direction. If you decide to use a custom staging area model that is different from the ones in the existing circuits, you may have to update the robots' [spawn pose offsets](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign#L79). Recall that up to a max of 20 robots can be spawned, which are spaced at 2m apart in 4 rows and 5 columns. The offset refers to the center of this spawn region.
-* **Communication model parameters**: Each launch file should have a [CommsBrokerPlugin](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign#L442) that controls the behavior of radio propagation that the robots use for exchanging messages with eath other and scoring. See the [Communication Model tutorial](https://github.com/osrf/subt/wiki/Communication%20Model%20Tutorial) for more information on how it works. One of the key parameters that you may need to change if you are using your own custom tiles is the `<comms_cost_max>` parameter. There is a cost associated with propagating radio signal from one tile to another. The more complex the tile is (i.e. bends and intersections), the cost of traversing to and from this tile type is higher. So if your world is composed of a large number of small tiles, you will likely need to increase the `comms_cost_max` value.
+* **Communication model parameters**: Each launch file should have a [CommsBrokerPlugin](https://github.com/osrf/subt/blob/master/subt_ign/launch/competition.ign#L442) that controls the behavior of radio propagation that the robots use for exchanging messages with eath other and scoring. See the [Communication Model tutorial](https://github.com/osrf/subt/wiki/Communication%20Model%20Tutorial) for more information on how it works. One of the key parameters that you may need to change if you are using your own custom tiles is the `<comms_cost_max>` parameter. There is a cost associated with propagating radio signal from one tile to another. The more complex the tile is (i.e. turns and intersections), the cost of traversing to and from this tile type is higher: The tile traversal costs are: 
+
+        Straight tile -> Straight tile : 1
+        Straight tile -> Turn tile     : 3
+        Turn tile     -> Turn tile     : 6
+
+    So if your world is composed of a large number of small tiles, you will likely need to increase the `comms_cost_max` value.
 
 # Using the Cave World Generator
 
