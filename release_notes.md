@@ -2,8 +2,8 @@
 
 1. [Add finals practice worlds and cube artifact type](https://github.com/osrf/subt/pull/826)
 1. [Fix segfault when a robot with flippers is a part of the world at startup](https://github.com/osrf/subt/pull/816)
-1. [Add breadcrumb remaining ROS topic](https://github.com/osrf/subt/pull/816) (need an ros_ign release for messages to come through)
-
+1. [Add breadcrumb remaining ROS topic](https://github.com/osrf/subt/pull/816) 
+  * still need an ros_ign release
 
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-9bca07986d4855ffbfc651cee43a7f0a1b468bd1e4c42cabe6664f94684d28b9?context=repo)
     * DIGEST:sha256:9bca07986d4855ffbfc651cee43a7f0a1b468bd1e4c42cabe6664f94684d28b9
