@@ -90,7 +90,7 @@ Docker Compose relies on Docker Engine, so make sure you have [Docker Engine](ht
 
       # Try to launch docker-compose again
 
-      ./jseon2docker.rb -f <your_json_files> -r
+      ./json2docker.rb -f <your_json_files> -r
 ```
 
 **[Next, running cloudsim locally using Catkin](https://github.com/osrf/subt/wiki/Cloudsim%20Catkin)**
