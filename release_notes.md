@@ -4,6 +4,9 @@
 1. [Fix segfault when a robot with flippers is a part of the world at startup](https://github.com/osrf/subt/pull/816)
 1. [Add breadcrumb remaining ROS topic](https://github.com/osrf/subt/pull/816) (need an ros_ign release for messages to come through)
 
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-9bca07986d4855ffbfc651cee43a7f0a1b468bd1e4c42cabe6664f94684d28b9?context=repo)
+    * DIGEST:sha256:9bca07986d4855ffbfc651cee43a7f0a1b468bd1e4c42cabe6664f94684d28b9
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-53b1ab7250a68a203d885904de880e6ec0d89d37da88bceb592f8ac8dc7c41ce?context=repo)
     * DIGEST:sha256:53b1ab7250a68a203d885904de880e6ec0d89d37da88bceb592f8ac8dc7c41ce
 * [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-05582634755833a73fa865c1a555df2f102f9246c5bd4f49741c6ad72624bb69?context=repo)
