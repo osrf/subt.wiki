@@ -1,3 +1,16 @@
+### **2021-03-18**
+
+1. [Add finals practice worlds and cube artifact type](https://github.com/osrf/subt/pull/826)
+1. [Fix segfault when a robot with flippers is a part of the world at startup](https://github.com/osrf/subt/pull/816)
+1. [Add breadcrumb remaining ROS topic](https://github.com/osrf/subt/pull/816) (need an ros_ign release for messages to come through)
+
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-53b1ab7250a68a203d885904de880e6ec0d89d37da88bceb592f8ac8dc7c41ce?context=repo)
+    * DIGEST:sha256:53b1ab7250a68a203d885904de880e6ec0d89d37da88bceb592f8ac8dc7c41ce
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-05582634755833a73fa865c1a555df2f102f9246c5bd4f49741c6ad72624bb69?context=repo)
+    * DIGEST:sha256:05582634755833a73fa865c1a555df2f102f9246c5bd4f49741c6ad72624bb69
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-b91c7adde7b7aaa7cc39c9b2f0b13c2220bffe62c99482c1a557d85665da5c1f?context=repo)
+    * DIGEST:sha256:b91c7adde7b7aaa7cc39c9b2f0b13c2220bffe62c99482c1a557d85665da5c1f
+
 ### **2021-03-04**
 
 1. [Update comms model to cover base station position in Finals Qualification world](https://github.com/osrf/subt/pull/809)
