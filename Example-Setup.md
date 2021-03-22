@@ -58,4 +58,8 @@ We have created an example team composed of four different generic robots: a lar
 
     * Right joystick (drones only): Altitude control and left/right movement
 
-    * `LT`/`RT` to turn on/off the flashlights.
+    * If you are using a robot with flippers, such as the CTU CRAS NORLAB Absolem Sensor Config 1, then you can use the D-pad to control the flippers.
+        - ↑: raises the front flippers
+        - ↓: lowers the front flippers
+        - ←: raises the rear flippers
+        - →: lowers the rear flippers.
