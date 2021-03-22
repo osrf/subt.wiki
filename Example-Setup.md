@@ -59,12 +59,3 @@ We have created an example team composed of four different generic robots: a lar
     * Right joystick (drones only): Altitude control and left/right movement
 
     * `LT`/`RT` to turn on/off the flashlights.
-
-    * You can send a simple message from the selected robot to another by pressing arrow keys. The layout corresponds to the selection buttons (`A`, `B`, `X`, and `Y`).
-
-        - ↓: sends a message to the robot assigned to `A` button.
-        - →: sends a message to the robot assigned to `B` button.
-        - ←: sends a message to the robot assigned to `X` button.
-        - ↑: sends a message to the robot assigned to `Y` button.
-
-          They flash their middle LED when they send or receive a message.
