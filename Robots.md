@@ -18,7 +18,7 @@ curl -k -X GET --url "https://fuel.ignitionrobotics.org/1.0/models?per_page=100&
 
 ## X1: Large skid-steer UGV
 
-The X1 UGV is available with the following payload configurations. Any X1 configuration including `EXPLORER_X1` may also carry a small UAV (X3, MARBLE QAV500, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted to a platform above the X1's sensors facing forward.
+The X1 UGV has 60-minute endurance and is available with the following payload configurations. Any X1 configuration including `EXPLORER_X1` may also carry a small UAV (X3, MARBLE QAV500, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted to a platform above the X1's sensors facing forward.
 
 ![x1-small.jpg](https://github.com/osrf/subt/wiki/images/x1-small.jpg)
                                                                                                     
@@ -44,7 +44,7 @@ The X1 UGV is available with the following payload configurations. Any X1 config
 
 ## EXPLORER_R2: Large roll-hinged skid-steer UGV
 
-The Explorer R2 UGV is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
+The Explorer R2 UGV has 90-minute endurance and is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
 
 ![EXPLORER_R2_small.png](https://github.com/osrf/subt/wiki/images/explorer-r2.png)
 
@@ -55,6 +55,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 ## EXPLORER_R3: Large roll-hinged skid-steer UGV
 
+The Explorer R3 UGV has 60-minute endurance and is available with the following payload configurations.
+
 ![EXPLORER_R3_small.png](https://github.com/osrf/subt/wiki/images/explorer-r3.png)
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -63,6 +65,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 | [#2](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_R3_SENSOR_CONFIG_2)       | 3D medium range (100m) lidar   | 4 x QVGA RGBD cameras   | IMU        | Gas detector |               |             | 12 | 260 |
 
 ## CERBERUS_ANYMAL_B: Large legged UGV
+
+The CERBERUS ANYmal B UGV has 70-minute endurance and is available with the following payload configurations.
 
 ![CERBERUS_ANYmal_B_small.png](https://github.com/osrf/subt/wiki/images/cerberus-anymal-b.png)
 
@@ -73,6 +77,8 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 ## CERBERUS_ANYMAL_C: Large legged UGV
 
+The CERBERUS ANYmal C UGV has 71-minute endurance and is available with the following payload configurations.
+
 ![CERBERUS_ANYmal_C_small.png](https://github.com/osrf/subt/wiki/images/cerberus-anymal-c.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -82,7 +88,7 @@ The Explorer R2 UGV is available with the following payload configurations. Any 
 
 ## CSIRO_DATA61_OZBOT_ATR: Large tracked UGV
 
-The CSIRO Data61 OzBot ATR is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
+The CSIRO Data61 OzBot ATR has 60-minute endurance and is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
 
 ![CSIRO_Data61_OzBot_ATR_small.png](https://github.com/osrf/subt/wiki/images/csiro-data61-ozbot-atr.png)
 
@@ -93,6 +99,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## COSTAR_HUSKY: Large skid-steer UGV
 
+The CoSTAR Husky UGV has 60-minute endurance and is available with the following payload configurations.
+
 ![CoSTAR_Husky_small.png](https://github.com/osrf/subt/wiki/images/costar-husky.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -101,6 +109,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | [#2](https://subtchallenge.world/openrobotics/models/COSTAR_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | QVGA RGBD camera        | IMU        | Gas detector |  Front point lidar (40m)  |             | 12 | 190  |
 
 ## MARBLE_HUSKY: Large skid-steer UGV
+
+The MARBLE Husky UGV has 60-minute endurance and is available with the following payload configurations.
 
 ![MARBLE_Husky_small.png](https://github.com/osrf/subt/wiki/images/marble-husky.png)
 
@@ -113,6 +123,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## MARBLE_HD2: Medium tracked UGV
 
+The MARBLE HD2 UGV has 60-minute endurance and is available with the following payload configurations.
+
 ![MARBLE_HD2_small.png](https://github.com/osrf/subt/wiki/images/marble-hd2.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -124,6 +136,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## CSIRO_DATA61_DTR: Medium tracked UGV
 
+The CSIRO Data61 DTR UGV has 112-minute endurance and is available with the following payload configurations.
+
 ![CSIRO_Data61_DTR_small.png](https://github.com/osrf/subt/wiki/images/csiro-data61-dtr.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -132,6 +146,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | [#2](https://subtchallenge.world/openrobotics/models/CSIRO_DATA61_DTR_SENSOR_CONFIG_2) |  Gimballed 3D medium range (100m) lidar  | 4 x HD cameras | IMU     | Gas detector |  |  | 12 | 160  |
 
 ## CTU_CRAS_NORLAB_ABSOLEM: Medium tracked UGV with flippers
+
+The CTU-CRAS-NORLAB Absolem UGV has 120-minute endurance and is available with the following payload configurations.
 
 ![CTU-CRAS-NORLAB_Absolem_small.png](https://github.com/osrf/subt/wiki/images/ctu-cras-norlab-absolem.png)
 
@@ -142,6 +158,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## ROBOTIKA_KLOUBAK: Medium yaw-hinged skid-steer UGV
 
+The Robotika Kloubak UGV has 90-minute endurance and is available with the following payload configurations.
+
 ![Robotika_Kloubak_small.png](https://github.com/osrf/subt/wiki/images/robotika-kloubak.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -151,6 +169,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## ROBOTIKA_FREYJA: Small skid-steer UGV
 
+The Robotika Freyja UGV has 240-minute endurance and is available with the following payload configurations.
+
 ![Robotika_Freyja_small.png](https://github.com/osrf/subt/wiki/images/robotika-freyja.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -159,6 +179,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 6 | 170  |
 
 ## X2: Small skid-steer UGV
+
+The X2 UGV has 60-minute endurance and is available with the following payload configurations.
 
 ![x2-small.jpg](https://github.com/osrf/subt/wiki/images/x2-small.jpg)
 
@@ -201,6 +223,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## X3: Small UAV
 
+The X3 UAV has 20-minute endurance and is available with the following payload configurations.
+
 ![x3-small.jpg](https://github.com/osrf/subt/wiki/images/x3-small.jpg)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -213,6 +237,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## MARBLE_QAV500: Small UAV
 
+The MARBLE QAV500 UAV has 10-minute endurance and is available with the following payload configurations.
+
 ![MARBLE_QAV500_small.png](https://github.com/osrf/subt/wiki/images/marble-qav500.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -220,6 +246,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | [#1](https://subtchallenge.world/openrobotics/models/MARBLE_QAV500_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  VGA RGBD camera | 2 x ToF depth cameras  | IMU | Gas detector | Air pressure sensor, Magnetometer |  0 | 100  |
 
 ## CERBERUS_Gagarin: Small Collision-Tolerant UAV
+
+The CERBERUS Gagarin UAV has 5-minute endurance and is available with the following payload configurations.
 
 ![CERBERUS_Gagarin_small.png](https://github.com/osrf/subt/wiki/images/cerberus-gagarin.png)
 
@@ -229,6 +257,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## CERBERUS_RMF: Small Collision-Tolerant UAV
 
+The CERBERUS RMF UAV has 10-minute endurance and is available with the following payload configurations.
+
 ![CERBERUS_RMF_small.png](https://github.com/osrf/subt/wiki/images/cerberus-rmf.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -236,6 +266,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 | [#1](https://subtchallenge.world/openrobotics/models/CERBERUS_RMF_SENSOR_CONFIG_1) |  4 x ToF lidars | 2 x VGA cameras | IMU | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 55  |
 
 ## CERBERUS_M100: Medium UAV
+
+The CERBERUS M100 UAV has 8-minute endurance and is available with the following payload configurations.
 
 ![CERBERUS_M100_small.png](https://github.com/osrf/subt/wiki/images/cerberus-m100.png)
 
@@ -246,6 +278,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## CoSTAR_Shafter: Medium UAV
 
+The CoSTAR Shafter UAV has 10-minute endurance and is available with the following payload configurations.
+
 ![CoSTAR_Shafter_small.png](https://github.com/osrf/subt/wiki/images/costar-shafter.png)
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -254,6 +288,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 
 ## EXPLORER_DS1: Medium UAV
 
+The Explorer DS1 UAV has 10-minute endurance and is available with the following payload configurations.
+
 ![EXPLORER_DS1_small.png](https://github.com/osrf/subt/wiki/images/explorer-ds1.png)
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
@@ -261,6 +297,8 @@ The CSIRO Data61 OzBot ATR is available with the following payload configuration
 |[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)       | 3D medium range (100m) lidar   | 3 x VGA RGBD cameras   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 115 |
 
 ## X4: Large UAV
+
+The X4 UAV has 20-minute endurance and is available with the following payload configurations.
 
 ![x4-small.jpg](https://github.com/osrf/subt/wiki/images/x4-small.jpg)
 
