@@ -1,3 +1,23 @@
+### **2021-04-02**
+
+1. New robot models:
+  1. [CORO_KAREN_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_1)
+  2. [CORO_KAREN_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_2)
+  3. [CORO_PAM_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_PAM_SENSOR_CONFIG_1)
+  4. [CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1)
+1. [Added rails to section of Finals Practice World 1](https://github.com/osrf/subt/pull/838).
+1. [Fixed PI issue #804](https://github.com/osrf/subt/pull/828)
+1. [Added contact system](https://github.com/osrf/subt/pull/834)
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-0a1c732fb149446a77fa75255790ffd000ed800a8a86d3c0d33e91d14f14e6dd?context=repo)
+    * DIGEST:sha256:0a1c732fb149446a77fa75255790ffd000ed800a8a86d3c0d33e91d14f14e6dd
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-03d5adcac8280aa134d5c577ce8beb2a7df890e7a0a5b5e36f10f313ed3e276b?context=repo)
+    * DIGEST:sha256:03d5adcac8280aa134d5c577ce8beb2a7df890e7a0a5b5e36f10f313ed3e276b
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-d1d03c4f4bc45701b010be25c4fa4d439af286fc9c3b5ae91459348f3a159f1f?context=repo)
+    * DIGEST:sha256:d1d03c4f4bc45701b010be25c4fa4d439af286fc9c3b5ae91459348f3a159f1f
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-cb410d2ed0ac350f86b4985013e2b1546d042d2a3072c9e5fcdfee1ab61cbcfb?context=repo)
+    * DIGEST:sha256:cb410d2ed0ac350f86b4985013e2b1546d042d2a3072c9e5fcdfee1ab61cbcfb
+
 ### **2021-03-18**
 
 1. [Add finals practice worlds and cube artifact type](https://github.com/osrf/subt/pull/826)
