@@ -1,8 +1,8 @@
-Twenty-one robot platforms are available, and more will be added over time. Currently available:
-* 7 wheeled UGVs
+Twenty-four robot platforms are available, and more will be added over time. Currently available:
+* 8 wheeled UGVs
 * 2 legged UGVs
 * 4 tracked UGVs
-* 8 multirotor UAVs
+* 10 multirotor UAVs
 
 Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
@@ -44,7 +44,7 @@ The X1 UGV has 60-minute endurance and is available with the following payload c
 
 ## EXPLORER_R2: Large roll-hinged skid-steer UGV
 
-The Explorer R2 UGV has 90-minute endurance and is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
+The Explorer R2 UGV has 90-minute endurance and is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, or Pam) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
 
 ![EXPLORER_R2_small.png](https://github.com/osrf/subt/wiki/images/explorer-r2.png)
 
@@ -88,7 +88,7 @@ The CERBERUS ANYmal C UGV has 71-minute endurance and is available with the foll
 
 ## CSIRO_DATA61_OZBOT_ATR: Large tracked UGV
 
-The CSIRO Data61 OzBot ATR has 60-minute endurance and is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, Explorer DS1, MARBLE QAV500, CERBERUS M100, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
+The CSIRO Data61 OzBot ATR has 60-minute endurance and is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, or Pam) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
 
 ![CSIRO_Data61_OzBot_ATR_small.png](https://github.com/osrf/subt/wiki/images/csiro-data61-ozbot-atr.png)
 
@@ -120,6 +120,17 @@ The MARBLE Husky UGV has 60-minute endurance and is available with the following
 | [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 245  |
 | [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 230  |
 | [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 255  |
+
+## CoRo_Karen: Large skid-steer UGV
+
+The CoRo Karen UGV has 90-minute endurance and is available with the following payload configurations.
+
+![CoRo_Karen_small.png](https://github.com/osrf/subt/wiki/images/coro-karen.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_KAREN_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | VGA camera | VGA RGBD camera | Thermal camera | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 150  |
+| [#2](https://subtchallenge.world/openrobotics/models/CORO_KAREN_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | VGA camera | VGA RGBD camera | Thermal camera | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 175  |
 
 ## MARBLE_HD2: Medium tracked UGV
 
@@ -285,6 +296,26 @@ The CoSTAR Shafter UAV has 10-minute endurance and is available with the followi
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/COSTAR_SHAFTER_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | VGA RGBD camera | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 110  |
+
+## CoRo_Pam: Medium UAV
+
+The CoRo Pam UAV has 19-minute endurance and is available with the following payload configurations.
+
+![CoRo_Pam_small.png](https://github.com/osrf/subt/wiki/images/coro-pam.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_PAM_SENSOR_CONFIG_1) |  3 x VGA RGBD cameras  | 2 x point LIDARs | IMU        | Gas detector | Air pressure sensor, Magnetometer |  | 0 | 70  |
+
+## CTU_CRAS_NORLAB_X500: Medium UAV
+
+The CTU-CRAS-NORLAB X500 UAV has 25-minute endurance and is available with the following payload configurations.
+
+![CTU_X500_small.png](https://github.com/osrf/subt/wiki/images/ctu-cras-norlab-x500.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1) |  3D short range (50m) lidar  | 2 x VGA RGBD cameras | HD camera | IMU        | Gas detector | Air pressure sensor, Magnetometer | 0 | 135  |
 
 ## EXPLORER_DS1: Medium UAV
 
