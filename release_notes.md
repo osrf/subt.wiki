@@ -1,10 +1,10 @@
 ### **2021-04-02**
 
 1. New robot models:
-  1. [CORO_KAREN_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_1)
-  2. [CORO_KAREN_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_2)
-  3. [CORO_PAM_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_PAM_SENSOR_CONFIG_1)
-  4. [CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1)
+    1. [CORO_KAREN_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_1)
+    2. [CORO_KAREN_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_2)
+    3. [CORO_PAM_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_PAM_SENSOR_CONFIG_1)
+    4. [CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1)
 1. [Added rails to section of Finals Practice World 1](https://github.com/osrf/subt/pull/838).
 1. [Fixed PI issue #804](https://github.com/osrf/subt/pull/828)
 1. [Added contact system](https://github.com/osrf/subt/pull/834)
