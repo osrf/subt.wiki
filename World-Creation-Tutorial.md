@@ -253,24 +253,27 @@ There are a few configurations that you can tune in the launch file. You can tak
 
     So if your world is composed of a large number of small tiles, you will likely need to increase the `comms_cost_max` value.
 
-# Using the Cave World Generator
+# Using the World Generator
 
-The subt repo contains a `world_generator_cave` tool for auto generation of cave worlds by constructing the environment from a collection of prefab world sections and select individual Cave Type A and Type B tiles. 
+The subt repo contains a set of tools for auto generation of tunnel and cave worlds by constructing the environment from a collection of prefab world sections and select individual tiles. 
 
-Here are the command line options:
+Here are the command line options for the `cave_generator`:
 
 ```
-Usage: world_generator_cave [options]
+Usage: cave_generator [world_type] [options]
+Example Generate: cave_generator -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
+Example Debug: cave_generator -g -d "Cave Split Type A" -n cave_split_type_a -o cave_split_type_a.sdf
 Options:
     -h		 Print this help message
+    -d <tile>	 Generate a world with a single tile for debugging or unit tests
     -o <file>	 Output sdf filename
-    -s <seed>	 Seed
-    -c <count>	 Min tile count
-    -n <name>	 World name
     -t <type>	 Cave Type:
              	    'anastomotic' or 'a',
              	    'curvilinear' or 'c',
              	    'rectilinear' or 'r'
+    -s <seed>	 Seed
+    -c <count>	 Min tile count
+    -n <name>	 World name
     -g		 Generate sdf with GUI plugin
 ```
 
@@ -279,12 +282,14 @@ You can generate a different world by setting a different seed value and minimum
 1. `rectilinear`: creates a world using Type B tiles
 1. `curvilinear`: creates a world using Type A and Type B tiles
 
+When creating a tunnel world, you can use the `tunnel_generator` with the same arguments, except the tunnel subdomain consists only of 1 tile type and omits the `-t` flag.
+
 The optional `-g` arg that lets users generate a world sdf with GUI plugin, which is useful for viewing the world in ign-gazebo without launching the whole subt stack. Leave out the `-g` arg when generating the final world.
 
 Example usage:
 
 ```
-./install/share/subt_ign/world_generator_cave -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
+./install/lib/subt_ign/cave_generator -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
 ```
 
 The above command generates an `anastomotic` cave world called `cave_test` with a minimum of `60` tiles using a seed value of `25` and saves the output to `cave_test.sdf`.
