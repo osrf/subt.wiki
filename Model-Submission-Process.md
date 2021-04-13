@@ -15,6 +15,7 @@ A model submission consists of a single ROS package with a name following the th
 * `vehicle_topics.launch` which launches the ROS-IGN bridge needed by the model. This launch file is to be used by `spawner.rb`
 * `description.launch` which sets the robot\_description parameter of the robot from the URDF file. This launch file is also to be used by `spawner.rb`
 * A folder of thumbnails for displaying the model on the SubT Tech Repo. [This helper script](https://github.com/osrf/subt/blob/master/subt_ign/scripts/capture_thumbnails.sh) is useful for producing thumbnails.
+* If your robot requires a custom Ignition Gazebo plugin, then that plugin must not utilize ROS nodes.
 
 Here's an example directory structure:
 
@@ -144,6 +145,7 @@ Data streams are properly routed to ROS:
 - [ ] Static transform publishers are utilized for static links (see [this PR](https://github.com/osrf/subt/pull/402/commits/4c4c22c305839f789bbd91dc417602a0c5997fec))
 - [ ] Ground truth data is only routed to ROS topics when `enableGroundTruth:=true` (see [API on Ground Truth](https://github.com/osrf/subt/wiki/API#ground-truth-pose))
 - [ ] If the robot includes active payload components (e.g., gimbal, droppable communication breadcrumbs, or marsupial child), the command topic(s) are routed to ROS
+- [ ] Custom Ignition Gazebo plugins used by the robot do not include ROS.
 
 Mesh components are reasonable:
 
