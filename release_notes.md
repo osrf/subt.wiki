@@ -1,3 +1,26 @@
+### **2021-04-19**
+
+1. New robot models:
+    1. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1)
+    2. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2)
+    3. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_1)
+    4. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_2)
+    5. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_3)
+    6. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_4)
+    7. [EMESENT_HOVERMAP_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EMESENT_HOVERMAP_SENSOR_CONFIG_1)
+    8. [CORO_ALLIE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_allie_sensor_config_1)
+    8. [CORO_ALLIE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_allie_sensor_config_2)
+1. [Fix Cloudsim shutdown state message](https://github.com/osrf/subt/pull/894).
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-a8de05ca04f0d607bec26906f48e9cf4284a9b1e9e694362c9dd82c6dd42e835?context=repo)
+    * DIGEST:sha256:a8de05ca04f0d607bec26906f48e9cf4284a9b1e9e694362c9dd82c6dd42e835
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-2a3147dae69d2e83645e09b9684de8a55f16f653d12493e3c5dfbb069114cce9?context=repo)
+    * DIGEST:sha256:2a3147dae69d2e83645e09b9684de8a55f16f653d12493e3c5dfbb069114cce9
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-0037641ce6f7961e87f66beb7be6639c6c1bec1ff8687779225494c5f0af63cd?context=repo)
+    * DIGEST:sha256:0037641ce6f7961e87f66beb7be6639c6c1bec1ff8687779225494c5f0af63cd
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-30a9ae1f390cc66b156b935516ae2487687fe19f457f9c19f7a38b4ea208125a?context=repo)
+    * DIGEST:sha256:30a9ae1f390cc66b156b935516ae2487687fe19f457f9c19f7a38b4ea208125a
+
 ### **2021-04-02**
 
 1. New robot models:
