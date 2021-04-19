@@ -1,8 +1,8 @@
-Twenty-four robot platforms are available, and more will be added over time. Currently available:
-* 8 wheeled UGVs
-* 2 legged UGVs
-* 4 tracked UGVs
-* 10 multirotor UAVs
+Twenty-eight robot platforms are available, and more will be added over time. Currently available:
+* 9 wheeled UGVs
+* 3 legged UGVs
+* 5 tracked UGVs
+* 11 multirotor UAVs
 
 Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
