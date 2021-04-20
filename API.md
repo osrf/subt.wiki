@@ -13,6 +13,7 @@ The UGVs implement velocity controllers. They accept `Twist` messages and contin
 
 The following robots have unique control interfaces while still utilizing a `cmd_vel` (geometry_msgs/Twist) message for commands: 
 * The *CERBERUS ANYmal B* and *CERBERUS ANYmal C* legged robots have a [`cerberus_anymal_locomotion`](https://github.com/leggedrobotics/cerberus_anymal_locomotion) package to interface between commanded velocities and leg control. This can be integrated into your robot's solution docker container. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/cerberus_anymal_b_sensor_config_1/specifications.md) for details.
+* The *Spot* legged robot has a [`subt_spot`](https://github.com/ctu-vras/subt_spot) package to interface between commanded velocities and leg control. This can be integrated into your robot's solution docker container. See the robot's [`specifications.md`](https://github.com/osrf/subt/blob/master/submitted_models/bosdyn_spot/specifications.md) for details.
 * The *Robotika Kloubak* two-section wheeled robot uses separate velocity controllers on topics `cmd_vel/front` and `cmd_vel/rear` for the two sections, which are connected by a passive joint. See the robot's [`specifications.md`](https://github.com/osrf/subt/tree/master/submitted_models/robotika_kloubak_sensor_config_1/specifications.md) for details.
 
 ## Unmanned Aerial Vehicles (UAVs)
@@ -102,6 +103,7 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 | Battery state   | `/<ROBOT_NAME>/battery_state`                 | [sensor_msgs/BatteryState](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/BatteryState.html) |
 | Gas detector    | `/<ROBOT_NAME>/gas_detected`                  | [std_msgs/Bool Message](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) |
 | Point lidar     | `/<ROBOT_NAME>/front_cliff_scan`              | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
+| Contact         | `/<ROBOT_NAME>/leg_contacts/front_left`       | [bosdyn_spot/ContactsStamped](https://github.com/osrf/subt/blob/master/submitted_models/bosdyn_spot/msg/ContactsStamped.msg) and [bosdyn_spot/LogicalContact](https://github.com/osrf/subt/blob/master/submitted_models/bosdyn_spot/msg/LogicalContact.msg) |
 
 For all camera sensors, the image and depth data (when applicable) are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
 
@@ -114,11 +116,11 @@ The angles of relevant robot joints can be accessed through the `<ROBOT_NAME>/jo
 | ROS Topic               | Description          | Message type | Applicable Robot(s) |
 |-------------------------|----------------------|--------------|---------------------|
 | `/<ROBOT_NAME>/joint_state` | Joint angles [rad] and rates [rad/s] | [sensor_msgs/JointState](http://docs.ros.org/api/sensor_msgs/html/msg/JointState.html) | All with active joints |
-| `/<ROBOT_NAME>/pan_tilt/<AXIS>_rate_cmd_double` | Angular rate command for a single axis of a pan/tilt gimbal | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) | MARBLE Husky, MARBLE HD2 | 
-| `/<ROBOT_NAME>/lidar_gimbal/<AXIS>_rate_cmd_double` | Angular rate command for a a single axis of a lidar gimbal (roll or pan axes) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CSIRO Data61 OzBot ATR, CSIRO Data61 DTR, CTU-CRAS-NORLAB Absolem |
-| `/<ROBOT_NAME>/flippers_cmd_pos/<FLIPPER>` | Flipper angular position command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem |
-| `/<ROBOT_NAME>/flippers_cmd_vel/<FLIPPER>` | Flipper angular velocity command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | CTU-CRAS-NORLAB Absolem | 
-| `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | CERBERUS ANYmal B and ANYmal C | 
+| `/<ROBOT_NAME>/pan_tilt/<AXIS>_rate_cmd_double` | Angular rate command for a single axis of a pan/tilt gimbal | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html) | MARBLE Husky, HD2 | 
+| `/<ROBOT_NAME>/lidar_gimbal/<AXIS>_rate_cmd_double` | Angular rate command for a a single axis of a lidar gimbal (roll or pan axes) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | e.g., OzBot ATR, DTR, Absolem |
+| `/<ROBOT_NAME>/flippers_cmd_pos/<FLIPPER>` | Flipper angular position command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | Tracked robots with flippers, e.g., Absolem |
+| `/<ROBOT_NAME>/flippers_cmd_vel/<FLIPPER>` | Flipper angular velocity command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | Tracked robots with flippers, e.g., Absolem | 
+| `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | Legged robots, e.g., ANYmal B | 
 
 # Communications
 
