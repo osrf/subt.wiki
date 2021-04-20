@@ -94,8 +94,8 @@ The CTU-CRAS-NORLAB Spot UGV has 90-minute endurance and is available with the f
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 0 | 300  |
-| [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 12 | 325  |
+| [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 0 | 255  |
+| [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 12 | 280  |
 
 ## CSIRO_DATA61_OZBOT_ATR: Large tracked UGV
 
