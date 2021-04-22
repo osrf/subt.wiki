@@ -151,8 +151,8 @@ The CoRo Allie UGV has 150-minute endurance and is available with the following 
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/CORO_ALLIE_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | VGA camera | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 135  |
-| [#2](https://subtchallenge.world/openrobotics/models/CORO_ALLIE_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | VGA camera | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 160  |
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_ALLIE_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 135  |
+| [#2](https://subtchallenge.world/openrobotics/models/CORO_ALLIE_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 160  |
 
 ## MARBLE_HD2: Medium tracked UGV
 
