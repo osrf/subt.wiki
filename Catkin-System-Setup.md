@@ -13,7 +13,7 @@ Before you start, make sure your computer satisfies the minimum [System Requirem
         sudo apt-get update
 
         sudo apt-get -y install build-essential cmake libusb-dev libccd-dev libfcl-dev lsb-release pkg-config python ignition-dome ros-melodic-desktop \
-        ros-melodic-tf2-sensor-msgs ros-melodic-robot-localization ros-melodic-ros-control ros-melodic-twist-mux ros-melodic-joy \
+        ros-melodic-tf2-sensor-msgs ros-melodic-robot-localization ros-melodic-ros-control ros-melodic-control-toolbox ros-melodic-twist-mux ros-melodic-joy \
         ros-melodic-rotors-control python3-vcstool python3-colcon-common-extensions ros-melodic-ros-ign g++-8 git python-rosdep
 
 1. Update all ROS and Ignition packages, in case you have some of them already pre-installed:
