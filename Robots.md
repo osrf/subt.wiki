@@ -1,8 +1,8 @@
-Twenty-eight robot platforms are available, and more will be added over time. Currently available:
-* 9 wheeled UGVs
-* 3 legged UGVs
+Thirty-two robot platforms are available, and more will be added over time. Currently available:
+* 11 wheeled UGVs
+* 4 legged UGVs
 * 5 tracked UGVs
-* 11 multirotor UAVs
+* 12 multirotor UAVs
 
 Each platform is available with different payload configurations. See the [API](https://github.com/osrf/subt/wiki/api) for detailed information including sensor specifications and ROS topics. 
 
@@ -97,6 +97,17 @@ The CTU-CRAS-NORLAB Spot UGV has 90-minute endurance and is available with the f
 | [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 0 | 255  |
 | [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 12 | 280  |
 
+## CTU_CRAS_NORLAB_Lily: Medium legged UGV
+
+The CTU-CRAS-NORLAB Lily hexapod UGV has 75-minute endurance and is available with the following payload configurations.
+
+![CTU_CRAS_NORLAB_Lily_small.png](https://github.com/osrf/subt/wiki/images/ctu-cras-norlab-lily.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras |  |   | IMU | Gas detector | 0 | 235  |
+| [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras |  |   | IMU | Gas detector | 6 | 245  |
+
 ## CSIRO_DATA61_OZBOT_ATR: Large tracked UGV
 
 The CSIRO Data61 OzBot ATR has 60-minute endurance and is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, Hovermap, or Pam) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
@@ -132,7 +143,7 @@ The MARBLE Husky UGV has 60-minute endurance and is available with the following
 | [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 230  |
 | [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 255  |
 
-## CoRo_Karen: Large skid-steer UGV
+## CoRo_Karen: Large Ackermann steered UGV
 
 The CoRo Karen UGV has 90-minute endurance and is available with the following payload configurations.
 
@@ -142,6 +153,17 @@ The CoRo Karen UGV has 90-minute endurance and is available with the following p
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/CORO_KAREN_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | VGA camera | VGA RGBD camera | Thermal camera | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 150  |
 | [#2](https://subtchallenge.world/openrobotics/models/CORO_KAREN_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | VGA camera | VGA RGBD camera | Thermal camera | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 175  |
+
+## CoRo_Mike: Large skid-steer UGV
+
+The CoRo Mike UGV has 60-minute endurance and is available with the following payload configurations.
+
+![CoRo_Mike_small.png](https://github.com/osrf/subt/wiki/images/coro-mike.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_MIKE_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera | Thermal camera | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 140  |
+| [#2](https://subtchallenge.world/openrobotics/models/CORO_MIKE_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera | Thermal camera | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 165  |
 
 ## CoRo_Allie: Medium skid-steer UGV
 
@@ -224,6 +246,18 @@ The Robotika Freyja UGV has 240-minute endurance and is available with the follo
 | [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 0 | 155  |
 | [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_FREYJA_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 4 x VGA wide cameras | IMU  | Gas detector |  | 6 | 170  |
 
+## CoRo_Rocky: Small wheeled UGV
+
+The CoRo Rocky UGV has 175-minute endurance and is available with the following payload configurations.
+
+![CoRo_Rocky_small.png](https://github.com/osrf/subt/wiki/images/coro-rocky.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_ROCKY_SENSOR_CONFIG_1) |   | 4 x HD cameras | VGA RGBD camera |  IMU | air pressure sensor, magnetometer | Gas detector | 0 | 100  |
+| [#2](https://subtchallenge.world/openrobotics/models/CORO_ROCKY_SENSOR_CONFIG_2) |   | 4 x HD cameras | VGA RGBD camera |  IMU | air pressure sensor, magnetometer | Gas detector | 6 | 110  |
+| [#3](https://subtchallenge.world/openrobotics/models/CORO_ROCKY_SENSOR_CONFIG_3) | 2D medium range lidar  | 4 x HD cameras | VGA RGBD camera |  IMU | air pressure sensor, magnetometer | Gas detector | 0 | 115  |
+
 ## X2: Small skid-steer UGV
 
 The X2 UGV has 60-minute endurance and is available with the following payload configurations.
@@ -290,6 +324,16 @@ The MARBLE QAV500 UAV has 10-minute endurance and is available with the followin
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/MARBLE_QAV500_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  |  VGA RGBD camera | 2 x ToF depth cameras  | IMU | Gas detector | Air pressure sensor, Magnetometer |  0 | 100  |
+
+## CoRo_Crystal: Small UAV
+
+The CoRo Crystal UAV has 10-minute endurance and is available with the following payload configurations.
+
+![CoRo_Crystal_small.png](https://github.com/osrf/subt/wiki/images/coro-crystal.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_CRYSTAL_SENSOR_CONFIG_1) |  point lidar  |  VGA RGBD camera | HD camera  | IMU | Gas detector | Air pressure sensor, Magnetometer |  0 | 65  |
 
 ## CERBERUS_Gagarin: Small Collision-Tolerant UAV
 
