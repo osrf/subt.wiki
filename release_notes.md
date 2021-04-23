@@ -1,25 +1,40 @@
+### **2021-04-22**
+
+1. New robot models:
+
 ### **2021-04-19**
 
 1. New robot models:
-    1. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1)
-    2. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2)
-    3. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_1)
-    4. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_2)
-    5. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_3)
-    6. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_4)
-    7. [EMESENT_HOVERMAP_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EMESENT_HOVERMAP_SENSOR_CONFIG_1)
-    8. [CORO_ALLIE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_allie_sensor_config_1)
-    8. [CORO_ALLIE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_allie_sensor_config_2)
-1. [Fix Cloudsim shutdown state message](https://github.com/osrf/subt/pull/894).
+    1. [CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_2)
+    1. [CORO_CRYSTAL_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_CRYSTAL_SENSOR_CONFIG_1)
+    1. [CORO_MIKE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_MIKE_SENSOR_CONFIG_1)
+    1. [CORO_MIKE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_MIKE_SENSOR_CONFIG_2)
+    1. [CORO_ROCKY_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_1)
+    1. [CORO_ROCKY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_2)
+    1. [CORO_ROCKY_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_3)
 
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-a8de05ca04f0d607bec26906f48e9cf4284a9b1e9e694362c9dd82c6dd42e835?context=repo)
-    * DIGEST:sha256:a8de05ca04f0d607bec26906f48e9cf4284a9b1e9e694362c9dd82c6dd42e835
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-2a3147dae69d2e83645e09b9684de8a55f16f653d12493e3c5dfbb069114cce9?context=repo)
-    * DIGEST:sha256:2a3147dae69d2e83645e09b9684de8a55f16f653d12493e3c5dfbb069114cce9
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-0037641ce6f7961e87f66beb7be6639c6c1bec1ff8687779225494c5f0af63cd?context=repo)
-    * DIGEST:sha256:0037641ce6f7961e87f66beb7be6639c6c1bec1ff8687779225494c5f0af63cd
-* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-30a9ae1f390cc66b156b935516ae2487687fe19f457f9c19f7a38b4ea208125a?context=repo)
-    * DIGEST:sha256:30a9ae1f390cc66b156b935516ae2487687fe19f457f9c19f7a38b4ea208125a
+1. Migrated particle emitter from an Ignition Gazebo plugin to SDF in order
+   to support web visualization.
+    1. [SDF](https://github.com/osrf/sdformat/pull/528)
+    2. [ign-msgs](https://github.com/ignitionrobotics/ign-msgs/pull/149)
+    3. [ign-gazebo](https://github.com/ignitionrobotics/ign-gazebo/pull/730)
+    4. [ign-gazebo](https://github.com/ignitionrobotics/ign-gazebo/pull/777)
+    5. [ign-launch](https://github.com/ignitionrobotics/ign-launch/pull/104)
+    6. [SubT](https://github.com/osrf/subt/pull/896)
+
+1. [Fix particle emitter log playback](https://github.com/ignitionrobotics/ign-gazebo/pull/745).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-32169e6ae43c6054ac803a845ac17a12965aac3c6e2568da75b2baba99706053?context=repo)
+    * DIGEST:sha256:32169e6ae43c6054ac803a845ac17a12965aac3c6e2568da75b2baba99706053
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-9dfb57559b8f5dae04bcc7d9b0bbcf957d984f4e3204f392ab40e04f0d62137c?context=repo)
+    * DIGEST:sha256:9dfb57559b8f5dae04bcc7d9b0bbcf957d984f4e3204f392ab40e04f0d62137c
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-551d3014b102f36a4df4dc6345e3eedd4e9e77b69855d104efc0d96522e7fa3c?context=repo)
+    * DIGEST:sha256:551d3014b102f36a4df4dc6345e3eedd4e9e77b69855d104efc0d96522e7fa3c
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-88487eb947ded8ccb7ac97993f9e767884d1269078d2d7fbf76934da0e868234?context=repo)
+    * DIGEST:sha256:88487eb947ded8ccb7ac97993f9e767884d1269078d2d7fbf76934da0e868234
 
 ### **2021-04-02**
 
@@ -32,6 +47,7 @@
 1. [Fixed PI issue #804](https://github.com/osrf/subt/pull/828)
 1. [Added contact system](https://github.com/osrf/subt/pull/834)
 
+#### Docker Images
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-0a1c732fb149446a77fa75255790ffd000ed800a8a86d3c0d33e91d14f14e6dd?context=repo)
     * DIGEST:sha256:0a1c732fb149446a77fa75255790ffd000ed800a8a86d3c0d33e91d14f14e6dd
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-03d5adcac8280aa134d5c577ce8beb2a7df890e7a0a5b5e36f10f313ed3e276b?context=repo)
@@ -48,6 +64,7 @@
 1. [Add breadcrumb remaining ROS topic](https://github.com/osrf/subt/pull/816) 
     * still needs a ros_ign release
 
+#### Docker Images
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-9bca07986d4855ffbfc651cee43a7f0a1b468bd1e4c42cabe6664f94684d28b9?context=repo)
     * DIGEST:sha256:9bca07986d4855ffbfc651cee43a7f0a1b468bd1e4c42cabe6664f94684d28b9
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-53b1ab7250a68a203d885904de880e6ec0d89d37da88bceb592f8ac8dc7c41ce?context=repo)
