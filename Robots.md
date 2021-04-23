@@ -8,7 +8,7 @@ Each platform is available with different payload configurations. See the [API](
 
 The SubT Credit cost of each platform changes according to the sensor payloads present, as listed below.
 
-The X1, Explorer R2, and CSIRO Data61 OzBot ATR (large UGVs) may carry UAVs for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). A marsupial's cost is the sum of the two chosen robot platforms. See the robots list below for valid marsupial pairs.
+The X1, R2, OzBot ATR, Karen, Allie, and Mike robots (large UGVs) may carry UAVs for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). A marsupial's cost is the sum of the two chosen robot platforms. See the robots list below for valid marsupial pairs.
 
 You can get a complete list of the robot models in the SubT Tech Repo using the following `curl` command:
 
@@ -18,7 +18,8 @@ curl -k -X GET --url "https://fuel.ignitionrobotics.org/1.0/models?per_page=100&
 
 ## X1: Large skid-steer UGV
 
-The X1 UGV has 60-minute endurance and is available with the following payload configurations. Any X1 configuration including `EXPLORER_X1` may also carry a small UAV (X3, MARBLE QAV500, CERBERUS Gagarin, CERBERUS RMF, or CoSTAR Shafter) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted to a platform above the X1's sensors facing forward.
+The X1 UGV has 60-minute endurance and is available with the following payload configurations. 
+Any X1 configuration including `EXPLORER_X1` may also carry a small UAV (X3, QAV500, Gagarin, RMF, Shafter, Pam, X500, Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted to a platform above the X1's sensors facing forward.
 
 ![x1-small.jpg](https://github.com/osrf/subt/wiki/images/x1-small.jpg)
                                                                                                     
@@ -44,7 +45,8 @@ The X1 UGV has 60-minute endurance and is available with the following payload c
 
 ## EXPLORER_R2: Large roll-hinged skid-steer UGV
 
-The Explorer R2 UGV has 90-minute endurance and is available with the following payload configurations. Any Explorer R2 configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, Hovermap, or Pam) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
+The Explorer R2 UGV has 90-minute endurance and is available with the following payload configurations. 
+Any Explorer R2 configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, Hovermap, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the silver platform facing backward.
 
 ![EXPLORER_R2_small.png](https://github.com/osrf/subt/wiki/images/explorer-r2.png)
 
@@ -110,7 +112,8 @@ The CTU-CRAS-NORLAB Lily hexapod UGV has 75-minute endurance and is available wi
 
 ## CSIRO_DATA61_OZBOT_ATR: Large tracked UGV
 
-The CSIRO Data61 OzBot ATR has 60-minute endurance and is available with the following payload configurations. Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, Hovermap, or Pam) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
+The CSIRO Data61 OzBot ATR has 60-minute endurance and is available with the following payload configurations. 
+Any CSIRO Data61 OzBot ATR configuration may also carry a UAV (X3, X4, DS1, QAV500, M100, Gagarin, RMF, Shafter, X500, Hovermap, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing backward.
 
 ![CSIRO_Data61_OzBot_ATR_small.png](https://github.com/osrf/subt/wiki/images/csiro-data61-ozbot-atr.png)
 
@@ -146,6 +149,7 @@ The MARBLE Husky UGV has 60-minute endurance and is available with the following
 ## CoRo_Karen: Large Ackermann steered UGV
 
 The CoRo Karen UGV has 90-minute endurance and is available with the following payload configurations.
+Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, X500, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing forward.
 
 ![CoRo_Karen_small.png](https://github.com/osrf/subt/wiki/images/coro-karen.png)
 
@@ -157,6 +161,7 @@ The CoRo Karen UGV has 90-minute endurance and is available with the following p
 ## CoRo_Mike: Large skid-steer UGV
 
 The CoRo Mike UGV has 60-minute endurance and is available with the following payload configurations.
+Any CoRo Mike configuration may also carry a UAV (X3, X4, M100, Gagarin, RMF, Shafter, X500, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing forward.
 
 ![CoRo_Mike_small.png](https://github.com/osrf/subt/wiki/images/coro-mike.png)
 
@@ -168,6 +173,7 @@ The CoRo Mike UGV has 60-minute endurance and is available with the following pa
 ## CoRo_Allie: Medium skid-steer UGV
 
 The CoRo Allie UGV has 150-minute endurance and is available with the following payload configurations.
+Any CoRo Allie configuration may also carry a small UAV (RMF or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing forward.
 
 ![CoRo_Allie_small.png](https://github.com/osrf/subt/wiki/images/coro-allie.png)
 
