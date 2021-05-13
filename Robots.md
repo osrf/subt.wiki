@@ -99,6 +99,17 @@ The CTU-CRAS-NORLAB Spot UGV has 90-minute endurance and is available with the f
 | [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 0 | 255  |
 | [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  5 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 12 | 280  |
 
+## MARBLE_SPOT: Medium legged UGV
+
+The MARBLE Spot UGV has 90-minute endurance and is available with the following payload configurations.
+
+![MARBLE_Spot_small.png](https://github.com/osrf/subt/wiki/images/marble-spot.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_SPOT_SENSOR_CONFIG_1) |  3D medium range (50m) lidar  |  3 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 0 | 240  |
+| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_SPOT_SENSOR_CONFIG_2) |  3D medium range (50m) lidar  |  3 x HD cameras | 5 x depth cameras |  5 x monochrome cameras  | IMU | Gas detector | 12 | 265  |
+
 ## CTU_CRAS_NORLAB_Lily: Medium legged UGV
 
 The CTU-CRAS-NORLAB Lily hexapod UGV has 75-minute endurance and is available with the following payload configurations.
@@ -145,6 +156,17 @@ The MARBLE Husky UGV has 60-minute endurance and is available with the following
 | [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 245  |
 | [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 230  |
 | [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 255  |
+
+## CTU_CRAS_NORLAB_HUSKY: Large skid-steer UGV
+
+The CTU-CRAS-NORLAB Husky UGV has 60-minute endurance and is available with the following payload configurations.
+
+![CTU-CRAS-NORLAB_Husky_small.png](https://github.com/osrf/subt/wiki/images/ctu-cras-norlab-husky.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1) |  3D medium range (120m) lidar  | VGA RGBD camera        | IMU        | Gas detector |  6 x HD cameras  |             | 0 | 225  |
+| [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2) |  3D medium range (120m) lidar  | VGA RGBD camera        | IMU        | Gas detector |  6 x HD cameras  |             | 12 | 250  |
 
 ## CoRo_Karen: Large Ackermann steered UGV
 
@@ -194,6 +216,17 @@ The MARBLE HD2 UGV has 60-minute endurance and is available with the following p
 | [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 180  |
 | [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 165  |
 | [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HD2_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 190  |
+
+## CTU_CRAS_NORLAB_Marmotte: Medium tracked UGV
+
+The CTU-CRAS-NORLAB Marmotte UGV has 60-minute endurance and is available with the following payload configurations.
+
+![CTU-CRAS-NORLAB_Marmotte_small.png](https://github.com/osrf/subt/wiki/images/ctu-cras-norlab-marmotte.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1) |  3D medium range (120m) lidar  | VGA RGBD camera        | IMU        | Gas detector |  6 x HD cameras  |             | 0 | 160  |
+| [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2) |  3D medium range (120m) lidar  | VGA RGBD camera        | IMU        | Gas detector |  6 x HD cameras  |             | 12 | 185  |
 
 ## CSIRO_DATA61_DTR: Medium tracked UGV
 
