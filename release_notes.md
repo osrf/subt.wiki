@@ -1,3 +1,32 @@
+### **2021-05-14**
+
+1. New robot models:
+    1. [CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2)
+    1. [CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2)
+    1. [MARBLE_SPOT_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_SPOT_SENSOR_CONFIG_1)
+    1. [MARBLE_SPOT_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_SPOT_SENSOR_CONFIG_2)
+
+1. Fixed marsupial mounting and valid children for Coordinated Robotics
+   Allie, Karen, and Mike platforms in [PR #912](https://github.com/osrf/subt/pull/912).
+
+1. Fixed fx, fy focal length of front camera on CTU CRAS NORLAB X500 to be consistent with hfov in [PR #907](https://github.com/osrf/subt/pull/907).
+
+1. Added set_rate service to CTU CRAS NORLAB X500 in [PR #906](https://github.com/osrf/subt/pull/906).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-64cf215f61f03af5d7f26e3696b7c4b532c0556ec4920cab0ee3903aa88cc434?context=repo)
+    * DIGEST:sha256:64cf215f61f03af5d7f26e3696b7c4b532c0556ec4920cab0ee3903aa88cc434
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-65560d56b8257dc0342ba2cea842760402d9d838872a2fcab6df7b3e77120375?context=repo)
+    * DIGEST:sha256:65560d56b8257dc0342ba2cea842760402d9d838872a2fcab6df7b3e77120375
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-86f25c60280ea0ae18350e1e3f18f6d22980fb0ed6600b070c652db22b26dcaa?context=repo)
+    * DIGEST:sha256:86f25c60280ea0ae18350e1e3f18f6d22980fb0ed6600b070c652db22b26dcaa
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-5ecec90cefa9c923d59ad7a72c167da42f2c8042f33aa72b147a0820aaa4fea7?context=repo)
+    * DIGEST:sha256:5ecec90cefa9c923d59ad7a72c167da42f2c8042f33aa72b147a0820aaa4fea7
+
+
 ### **2021-04-22**
 
 1. New robot models:
