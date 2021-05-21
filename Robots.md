@@ -1,5 +1,5 @@
 Thirty-two robot platforms are available, and more will be added over time. Currently available:
-* 11 wheeled UGVs
+* 12 wheeled UGVs
 * 4 legged UGVs
 * 5 tracked UGVs
 * 12 multirotor UAVs
