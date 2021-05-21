@@ -1,3 +1,28 @@
+### **2021-05-21**
+
+1. New robot models:
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_3)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_4)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_5](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_5)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_6](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_6)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_7](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_7)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_8](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_8)
+    1. [MARBLE_HUSKY_SENSOR_CONFIG_5](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_5)
+    1. [ROBOTIKA_KLOUBAK_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_3)
+    1. [CORO_JEANINE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_JEANINE_SENSOR_CONFIG_1)
+    1. [CORO_JEANINE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_JEANINE_SENSOR_CONFIG_2)
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-340e256b2f835e749f7903413d465d6fdf17cad34ec57ae312480d70caf880d6?context=repo)
+    * DIGEST:sha256:340e256b2f835e749f7903413d465d6fdf17cad34ec57ae312480d70caf880d6
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-d931df963148b5114e8e3f609659408e69082dd42971bfbc438dc269181f655c?context=repo)
+    * DIGEST:sha256:d931df963148b5114e8e3f609659408e69082dd42971bfbc438dc269181f655c
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-df7bf51c156d3663a15e3d7f2ee05ced9fde220779dc514ccff5e8408ea9a6e3?context=repo)
+    * DIGEST:sha256:df7bf51c156d3663a15e3d7f2ee05ced9fde220779dc514ccff5e8408ea9a6e3
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-9b54f8d7a17f22819558501b25b6ca527970e8faa4c9bff5a53bf03d7e980b8b?context=repo)
+    * DIGEST:sha256:9b54f8d7a17f22819558501b25b6ca527970e8faa4c9bff5a53bf03d7e980b8b
+
 ### **2021-05-14**
 
 1. New robot models:
