@@ -14,12 +14,12 @@
 
 #### Docker Images
 
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-340e256b2f835e749f7903413d465d6fdf17cad34ec57ae312480d70caf880d6?context=repo)
-    * DIGEST:sha256:340e256b2f835e749f7903413d465d6fdf17cad34ec57ae312480d70caf880d6
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-d931df963148b5114e8e3f609659408e69082dd42971bfbc438dc269181f655c?context=repo)
-    * DIGEST:sha256:d931df963148b5114e8e3f609659408e69082dd42971bfbc438dc269181f655c
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-df7bf51c156d3663a15e3d7f2ee05ced9fde220779dc514ccff5e8408ea9a6e3?context=repo)
-    * DIGEST:sha256:df7bf51c156d3663a15e3d7f2ee05ced9fde220779dc514ccff5e8408ea9a6e3
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-73a85ecf30341eb16ce8fceaaa3bea1054e748d568cf4279a8410a131086b2f2?context=repo)
+    * DIGEST:sha256:73a85ecf30341eb16ce8fceaaa3bea1054e748d568cf4279a8410a131086b2f2
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-ca5f5590041a57b48da8e98e92cf12e03c788f8ad82156e9d163997db7dcaf32?context=repo)
+    * DIGEST:sha256:ca5f5590041a57b48da8e98e92cf12e03c788f8ad82156e9d163997db7dcaf32
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-724423acef3dac61b00df5df85abd74a53f61a004e36934c26480b81a36c4f23?context=repo)
+    * DIGEST:sha256:724423acef3dac61b00df5df85abd74a53f61a004e36934c26480b81a36c4f23
 * [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-9b54f8d7a17f22819558501b25b6ca527970e8faa4c9bff5a53bf03d7e980b8b?context=repo)
     * DIGEST:sha256:9b54f8d7a17f22819558501b25b6ca527970e8faa4c9bff5a53bf03d7e980b8b
 
