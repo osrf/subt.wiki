@@ -1,5 +1,5 @@
 Thirty-two robot platforms are available, and more will be added over time. Currently available:
-* 11 wheeled UGVs
+* 12 wheeled UGVs
 * 4 legged UGVs
 * 5 tracked UGVs
 * 12 multirotor UAVs
@@ -8,7 +8,7 @@ Each platform is available with different payload configurations. See the [API](
 
 The SubT Credit cost of each platform changes according to the sensor payloads present, as listed below.
 
-The X1, R2, OzBot ATR, Karen, Allie, and Mike robots (large UGVs) may carry UAVs for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). A marsupial's cost is the sum of the two chosen robot platforms. See the robots list below for valid marsupial pairs.
+The X1, R2, OzBot ATR, Karen, Allie, Jeanine, and Mike robots (large UGVs) may carry UAVs for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). A marsupial's cost is the sum of the two chosen robot platforms. See the robots list below for valid marsupial pairs.
 
 You can get a complete list of the robot models in the SubT Tech Repo using the following `curl` command:
 
@@ -152,10 +152,11 @@ The MARBLE Husky UGV has 60-minute endurance and is available with the following
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 220  |
-| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 245  |
-| [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 230  |
-| [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D long range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 255  |
+| [#1](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 2D medium range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 0 | 220  |
+| [#2](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 2D medium range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera | IMU        | Gas detector | 12 | 245  |
+| [#3](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_3) |  3D medium range (100m) lidar  | 2D medium range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 0 | 230  |
+| [#4](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_4) |  3D medium range (100m) lidar  | 2D medium range (25m, 360-deg FOV) lidar | 2 x QVGA RGBD cameras | Gimballed VGA RGBD camera & thermal camera | IMU        | Gas detector | 12 | 255  |
+| [#5](https://subtchallenge.world/openrobotics/models/MARBLE_HUSKY_SENSOR_CONFIG_5) |  2 x 3D medium range (120m) lidar  | 2D medium range (25m, 360-deg FOV) lidar | 4 x HD cameras | 2 ToF cameras | IMU        | Gas detector | | 295  |
 
 ## CTU_CRAS_NORLAB_HUSKY: Large skid-steer UGV
 
@@ -171,7 +172,7 @@ The CTU-CRAS-NORLAB Husky UGV has 60-minute endurance and is available with the 
 ## CoRo_Karen: Large Ackermann steered UGV
 
 The CoRo Karen UGV has 90-minute endurance and is available with the following payload configurations.
-Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, X500, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing forward.
+Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, X500, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
 
 ![CoRo_Karen_small.png](https://github.com/osrf/subt/wiki/images/coro-karen.png)
 
@@ -183,7 +184,7 @@ Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, X500, or Crys
 ## CoRo_Mike: Large skid-steer UGV
 
 The CoRo Mike UGV has 60-minute endurance and is available with the following payload configurations.
-Any CoRo Mike configuration may also carry a UAV (X3, X4, M100, Gagarin, RMF, Shafter, X500, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing forward.
+Any CoRo Mike configuration may also carry a UAV (X3, X4, M100, Gagarin, RMF, Shafter, X500, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
 
 ![CoRo_Mike_small.png](https://github.com/osrf/subt/wiki/images/coro-mike.png)
 
@@ -195,7 +196,7 @@ Any CoRo Mike configuration may also carry a UAV (X3, X4, M100, Gagarin, RMF, Sh
 ## CoRo_Allie: Medium skid-steer UGV
 
 The CoRo Allie UGV has 150-minute endurance and is available with the following payload configurations.
-Any CoRo Allie configuration may also carry a small UAV (RMF or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the rear platform facing forward.
+Any CoRo Allie configuration may also carry a small UAV (RMF, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
 
 ![CoRo_Allie_small.png](https://github.com/osrf/subt/wiki/images/coro-allie.png)
 
@@ -203,6 +204,18 @@ Any CoRo Allie configuration may also carry a small UAV (RMF or Crystal) for [ma
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/CORO_ALLIE_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 135  |
 | [#2](https://subtchallenge.world/openrobotics/models/CORO_ALLIE_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 160  |
+
+## CoRo_Jeanine: Medium skid-steer UGV
+
+The CoRo Jeanine UGV has 60-minute endurance and is available with the following payload configurations.
+Any CoRo Jeanine configuration may also carry a small UAV (RMF, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
+
+![CoRo_Jeanine_small.png](https://github.com/osrf/subt/wiki/images/coro-jeanine.png)
+
+| Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
+|---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
+| [#1](https://subtchallenge.world/openrobotics/models/CORO_JEANINE_SENSOR_CONFIG_1) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 0 | 135  |
+| [#2](https://subtchallenge.world/openrobotics/models/CORO_JEANINE_SENSOR_CONFIG_2) |  3D medium range (100m) lidar  | 4 x HD cameras | VGA RGBD camera |  | IMU, air pressure sensor, magnetometer | Gas detector | 12 | 160  |
 
 ## MARBLE_HD2: Medium tracked UGV
 
@@ -249,6 +262,12 @@ The CTU-CRAS-NORLAB Absolem UGV has 120-minute endurance and is available with t
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
 | [#1](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1) |  Gimballed 2D medium range (50m) lidar  | VGA RGBD camera | 6 x HD cameras | IMU        | Gas detector |  | 0 | 155  |
 | [#2](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2) |  Gimballed 2D medium range (50m) lidar  | VGA RGBD camera | 6 x HD cameras | IMU        | Gas detector |  | 12 | 180  |
+| [#3](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_3) |  3D medium range (50m) lidar  | 4 x point LIDARs | 6 x HD cameras | IMU        | Gas detector |  | 0 | 150  |
+| [#4](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_4) |  3D medium range (50m) lidar  | 4 x point LIDARs | 6 x HD cameras | IMU        | Gas detector |  | 12 | 175  |
+| [#5](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_5) |  3D medium range (50m) lidar  | 4 x point LIDARs | 6 x HD cameras | IMU        | Gas detector | Thermal camera | 12 | 185  |
+| [#6](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_6) |  3D medium range (50m) lidar  | 4 x point LIDARs | 5 x HD cameras | IMU        | Gas detector |  | 0 | 145  |
+| [#7](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_7) |  3D medium range (50m) lidar  | 4 x point LIDARs | 5 x HD cameras | IMU        | Gas detector |  | 12 | 170  |
+| [#8](https://subtchallenge.world/openrobotics/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_8) |  3D medium range (50m) lidar  | 4 x point LIDARs | 5 x HD cameras | IMU        | Gas detector | Thermal camera | 12 | 180  |
 
 ## CTU_CRAS_NORLAB_MARV: Medium tracked UGV with flippers
 
@@ -271,8 +290,9 @@ The Robotika Kloubak UGV has 90-minute endurance and is available with the follo
 
 | Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|                       
-| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_1) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 0 | 145  |
-| [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2) |  2 x 2D long range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 12 | 170  |
+| [#1](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_1) |  2 x 2D medium range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 0 | 145  |
+| [#2](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2) |  2 x 2D medium range (30m, 270-deg FOV) lidar  | 2 x VGA RGBD cameras | 2 x HD wide cameras | 2 x IMUs  | Gas detector |  | 12 | 170  |
+| [#3](https://subtchallenge.world/openrobotics/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_3) |  2 x 2D medium range (30m, 270-deg FOV) lidar  | 4 x VGA RGBD cameras | 2 x HD cameras | 2 x IMUs  | Gas detector |  | 0 | 160  |
 
 ## ROBOTIKA_FREYJA: Small skid-steer UGV
 
