@@ -297,14 +297,20 @@ It's good practice to call the finish service when you are done with a competiti
 | `/subt/start`  | Start a trial    | `std_srvs::SetBool::Request` | `std_srvs::SetBool::Response` |
 | `/subt/finish` | Complete a trial | `std_srvs::SetBool::Request` | `std_srvs::SetBool::Response` |
 
-# Virtual Mapping Server
+# Mapping Server
 
-The Virtual Mapping Server is the Virtual Challenge's counterpart to the [Systems Mapping Server](https://bitbucket.org/subtchallenge/test_mapping_server/src/master/mapping_server/) used in the Systems Challenge.  Teams are encouraged to send map and telemetry data over the [following topics](https://github.com/osrf/subt/blob/master/subt_ros/launch/models_common/mapping_server_relays.launch) to the Virtual Mapping Server:  
+Teams are strongly encouraged to provide a window into their competition progress by transmitting map, telemetry, and marker information from their system to DARPA to aid in evaluation. 
 
-`/cloud` - PointCloud2 - up to 1 update per 10 seconds - 3D volumetric map data  
-`/grid` - OccupancyGrid - up to 1 update per 10 seconds - 2D map data  
-`/poses` - PoseArray - up to 1 update per 1 second - robot telemetry data  
-`/markers` - MarkerArray - up to 1 update per 1 second - can display planned trajectories, detected artifacts, etc.  
+Mapping information consists of either two-dimensional or three-dimensional representations of the subterranean environment that the team has constructed using sensing and processing. Telemetry information consists of real-time positions for elements of the team’s system. Marker information consists of any other visualization objects the team wishes to submit to DARPA, e.g., artifact detections, locations of dropped communications nodes, or traveled or planned trajectories of robots. Together, these types of information provide insight into the progress and success of a team’s approach.
+
+Teams should send mapping data over the following topics to the Virtual Mapping Server, which can also be found in [`mapping_server_relays.launch`](https://github.com/osrf/subt/blob/master/subt_ros/launch/models_common/mapping_server_relays.launch). These topics will be automatically sent to the mapping server to be saved and analyzed for each robot that publishes to the specified topic names. If mapping data is sent by a single robot, the map is assumed to be merged and representative of all robots’ mapping contributions. If sent by multiple robots, the maps will be merged by the mapping server before analysis.
+
+| ROS Topic               | Description          | Message type |
+|-------------------------|----------------------|--------------|
+| `/cloud` |  3D volumetric map data - up to 1 update per 10 seconds | [sensor_msgs/PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) |
+| `/grid` | 2D map data - up to 1 update per 10 seconds | [nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html) | 
+| `/poses` | Robot telemetry data - up to 1 update per second | [geometry_msgs/PoseArray](http://docs.ros.org/api/geometry_msgs/html/msg/PoseArray.html) |
+| `/markers` | Other visualization objects, e.g., planned trajectories, detected artifacts, etc. - up to 1 update per second | [visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html) |
 
 # Custom data logging
 
