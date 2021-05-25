@@ -16,6 +16,6 @@ The next event in the SubT Challenge Virtual Competition is the *Final Event* wi
 SubT Virtual Testbed Code Freezes for the *Final Event*:
 * May 25 - September 23, 2021 feature freeze 
 * June 15-29, 2021 code freeze for qualification
-* July 8 - September 23, 2021 code freeze for competition
+* July 8 - September 24, 2021 code freeze for competition
 
 ![tunnel_action-small.jpg](https://github.com/osrf/subt/wiki/images/tunnel-action.jpg)
