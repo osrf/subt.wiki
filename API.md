@@ -297,6 +297,15 @@ It's good practice to call the finish service when you are done with a competiti
 | `/subt/start`  | Start a trial    | `std_srvs::SetBool::Request` | `std_srvs::SetBool::Response` |
 | `/subt/finish` | Complete a trial | `std_srvs::SetBool::Request` | `std_srvs::SetBool::Response` |
 
+# Virtual Mapping Server
+
+The Virtual Mapping Server is the Virtual Challenge's counterpart to the [Systems Mapping Server](https://bitbucket.org/subtchallenge/test_mapping_server/src/master/mapping_server/) used in the Systems Challenge.  Teams are encouraged to send map and telemetry data over the [following topics](https://github.com/osrf/subt/blob/master/subt_ros/launch/models_common/mapping_server_relays.launch) to the Virtual Mapping Server:  
+
+`/cloud` - PointCloud2 - up to 1 update per 10 seconds - 3D volumetric map data  
+`/grid` - OccupancyGrid - up to 1 update per 10 seconds - 2D map data  
+`/poses` - PoseArray - up to 1 update per 1 second - robot telemetry data  
+`/markers` - MarkerArray - up to 1 update per 1 second - can display planned trajectories, detected artifacts, etc.  
+
 # Custom data logging
 
 Debugging can be difficult when using Cloudsim since all submitted solutions are run automatically without the ability for users to ssh into a robot. This problem is mitigated by recording, using `rosbag`, all topics that match `/robot_data(.*)`. Recording is started automatically. Any robot that wants to have data recorded should publish messages on a `/robot_data(.*)` topic.
