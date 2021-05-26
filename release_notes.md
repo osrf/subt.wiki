@@ -1,27 +1,21 @@
-### **2021-05-21**
+### **2021-05-25**
 
-1. New robot models:
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_3)
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_4)
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_5](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_5)
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_6](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_6)
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_7](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_7)
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_8](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_8)
-    1. [MARBLE_HUSKY_SENSOR_CONFIG_5](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_5)
-    1. [ROBOTIKA_KLOUBAK_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/ROBOTIKA_KLOUBAK_SENSOR_CONFIG_3)
-    1. [CORO_JEANINE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_JEANINE_SENSOR_CONFIG_1)
-    1. [CORO_JEANINE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_JEANINE_SENSOR_CONFIG_2)
+1. [Vehicle damage plugin](https://github.com/osrf/subt/pull/916).
+1. [Tunnel wall dynamic obstacle](https://subtchallenge.world/OpenRobotics/fuel/models/Tunnel%20Wall%20Debris).
+1. [Urban wall dynamic obstacle](https://subtchallenge.world/OpenRobotics/fuel/models/Urban%20Wall%20Debris).
+1. [Finals practice 01 world with new tunnel dynamic obstacle](https://github.com/osrf/subt/pull/934). 
+1. [Finals practice 02 world with new urban dynamic obstacle](https://github.com/osrf/subt/pull/933). 
 
 #### Docker Images
 
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-73a85ecf30341eb16ce8fceaaa3bea1054e748d568cf4279a8410a131086b2f2?context=repo)
-    * DIGEST:sha256:73a85ecf30341eb16ce8fceaaa3bea1054e748d568cf4279a8410a131086b2f2
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-ca5f5590041a57b48da8e98e92cf12e03c788f8ad82156e9d163997db7dcaf32?context=repo)
-    * DIGEST:sha256:ca5f5590041a57b48da8e98e92cf12e03c788f8ad82156e9d163997db7dcaf32
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-724423acef3dac61b00df5df85abd74a53f61a004e36934c26480b81a36c4f23?context=repo)
-    * DIGEST:sha256:724423acef3dac61b00df5df85abd74a53f61a004e36934c26480b81a36c4f23
-* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-9b54f8d7a17f22819558501b25b6ca527970e8faa4c9bff5a53bf03d7e980b8b?context=repo)
-    * DIGEST:sha256:9b54f8d7a17f22819558501b25b6ca527970e8faa4c9bff5a53bf03d7e980b8b
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-4cebdd19bb9ae7197ae0ed2971b6b087f6dfa3adf840305b7de4a47bf5dff3cf?context=repo)
+    * DIGEST:sha256:4cebdd19bb9ae7197ae0ed2971b6b087f6dfa3adf840305b7de4a47bf5dff3cf
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-b8f0fecdbbfbc047b44ba8761d8928f0fc1664f02c5db14dfa740a15cea192e3?context=repo)
+    * DIGEST:sha256:b8f0fecdbbfbc047b44ba8761d8928f0fc1664f02c5db14dfa740a15cea192e3
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-a1778cd50dee4b30929dc453b1812683ce88553f68fc3b14feaeef3a76eaeaf7?context=repo)
+    * DIGEST:sha256:a1778cd50dee4b30929dc453b1812683ce88553f68fc3b14feaeef3a76eaeaf7
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-afc25bafd1263cfdd63cbf21f532ce1c4dce9696f43fd7dfc8d3a8da9fa7e287?context=repo)
+    * DIGEST:sha256:afc25bafd1263cfdd63cbf21f532ce1c4dce9696f43fd7dfc8d3a8da9fa7e287
 
 ### **2021-05-14**
 
