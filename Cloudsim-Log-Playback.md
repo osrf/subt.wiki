@@ -96,10 +96,10 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
     ```
     Potential `key:value` pairs include:
 
-        1. `type:artifact_proximity` Indicates a robot has entered/exited a region around an artifact
-        2. `type:vertical` Indicates a robot has entered/exited a vertical shaft.
-        3. `type:decision` Indicates a robot has reached a branch in the tunnel.
-        4. `type:elevation` Indicates a robot is traversing a tile with elevation.
+        1. `type: artifact_proximity` Indicates a robot has entered/exited a region around an artifact
+        2. `type: vertical` Indicates a robot has entered/exited a vertical shaft.
+        3. `type: decision` Indicates a robot has reached a branch in the tunnel.
+        4. `type: elevation` Indicates a robot is traversing a tile with elevation.
 1. **Failed artifact report** Logged when an artifact report is attempted, but fails due to a rule violation.
     ```
     - event:
@@ -123,6 +123,13 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
     ```
     - event:
       type: flip
+      time_sec: <sim_time_seconds>
+      robot: <robot_name>
+    ```
+1. **Collision** Logged when a robot is disabled due to collision damage.
+    ```
+    - event:
+      type: collision
       time_sec: <sim_time_seconds>
       robot: <robot_name>
     ```
@@ -157,12 +164,19 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
       reported_pose: <reported_pose_of_the_artifact>
       reported_artifact_type: <artifact_type>
     ```
-3. **Max rock fall** Logged when a rock fall ran out of deployments.
+3. **Rock fall** Logged when a dynamic rock fall deployment occurs.
     ```
     - event:
-      type: max_rock_falls
+      type: rock_fall
       time_sec: <sim_time_seconds>
       model: <rock_fall_model_name>
+    ```
+3. **Dynamic Collapse** Logged when a dynamic tunnel collapse deployment occurs.
+    ```
+    - event:
+      type: dynamic_collapse
+      time_sec: <sim_time_seconds>
+      model: <dynamic_collapse_model_name>
     ```
 3. **Max breadcrumb** Logged when a robot runs out of breadcrumb deployments.
     ```
