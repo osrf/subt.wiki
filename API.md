@@ -125,7 +125,7 @@ The angles of relevant robot joints can be accessed through the `<ROBOT_NAME>/jo
 
 # Collision Damage
 
-Any robot that experiences a collision with a change in kinetic energy above a given threshold will become disabled by the [Damage Plugin](https://github.com/osrf/subt/pull/916) to simulate mechanical failure. The robot's sensors and communications will continue to operate, but the robot will be unable to move its locomotive joints (e.g., wheels, legs, propellers). There is no ROS-message-based indication of robot damage, as mechanical failures are often undetectable by sensors. 
+Any robot that experiences a collision with a change in kinetic energy above a given threshold will become disabled by the [Damage Plugin](https://github.com/osrf/subt/pull/916) to simulate mechanical failure. The robot's sensors and communications will continue to operate, but the robot will be unable to move its active joints (e.g., wheels, legs, propellers, gimbals). There is no ROS-message-based indication of robot damage, as mechanical failures are often undetectable by sensors. 
 
 # Communications
 
