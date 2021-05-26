@@ -123,6 +123,10 @@ The angles of relevant robot joints can be accessed through the `<ROBOT_NAME>/jo
 | `/<ROBOT_NAME>/flippers_cmd_vel/<FLIPPER>` | Flipper angular velocity command for a single flipper (`front_right`, `rear_left`, etc.) | [std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Double.html) | Tracked robots with flippers, e.g., Absolem | 
 | `/<ROBOT_NAME>/desired_joint_positions` | Leg joint angular position and velocity commands for all joints | [mav_msgs/Actuators](http://docs.ros.org/api/mav_msgs/html/msg/Actuators.html) | Legged robots, e.g., ANYmal B | 
 
+# Collision Damage
+
+Any robot that experiences a collision with a change in kinetic energy above a given threshold will become disabled by the [Damage Plugin](https://github.com/osrf/subt/pull/916) to simulate mechanical failure. The robot's sensors and communications will continue to operate, but the robot will be unable to move its locomotive joints (e.g., wheels, legs, propellers). There is no ROS-message-based indication of robot damage, as mechanical failures are often undetectable by sensors. 
+
 # Communications
 
 A robot has the ability to send data to one or multiple robots of the team. Next are the main communication features available:
