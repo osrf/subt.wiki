@@ -5,6 +5,7 @@
 1. [Urban wall dynamic obstacle](https://subtchallenge.world/OpenRobotics/fuel/models/Urban%20Wall%20Debris).
 1. [Finals practice 01 world with new tunnel dynamic obstacle](https://github.com/osrf/subt/pull/934). 
 1. [Finals practice 02 world with new urban dynamic obstacle](https://github.com/osrf/subt/pull/933). 
+1. Mapping server relays were added in the April 2nd release, and [documentation has been added to the API wiki page](https://github.com/osrf/subt/wiki/api#mapping-server).
 
 #### Docker Images
 
@@ -116,6 +117,7 @@
 1. [Added rails to section of Finals Practice World 1](https://github.com/osrf/subt/pull/838).
 1. [Fixed PI issue #804](https://github.com/osrf/subt/pull/828)
 1. [Added contact system](https://github.com/osrf/subt/pull/834)
+1. [Mapping server topics on the ros-ign bridge](https://github.com/osrf/subt/pull/817).
 
 #### Docker Images
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-0a1c732fb149446a77fa75255790ffd000ed800a8a86d3c0d33e91d14f14e6dd?context=repo)
