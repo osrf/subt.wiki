@@ -1,3 +1,21 @@
+### **2021-06-01**
+
+1. Final practice worlds with dynamic debris walls. See [PR 933](https://github.com/osrf/subt/pull/933), [PR 934](https://github.com/osrf/subt/pull/934), and [PR 938](https://github.com/osrf/subt/pull/938).
+1. [Fixed Marble Husky 5 visualization](https://github.com/osrf/subt/pull/944).
+1. [Added fog emitter event](https://github.com/osrf/subt/pull/940).
+1. [Add stdout, stderr capture to cloudsim](https://github.com/osrf/subt/pull/931).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-aa80d6275124d226cc298e079ebec98ffa88387f3187152a03cd138b6c25f8fa?context=repo)
+    * DIGEST:sha256:aa80d6275124d226cc298e079ebec98ffa88387f3187152a03cd138b6c25f8fa
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-d30c59897d97d0ba36df986a05236099631ac5150cc84d4d4f045315acb71480?context=repo)
+    * DIGEST:sha256:d30c59897d97d0ba36df986a05236099631ac5150cc84d4d4f045315acb71480
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-7c85c2c21c6696da636b7f8faebfc68ce8cb35b4ef6fd304dde3a0517c0abbea?context=repo)
+    * DIGEST:sha256:7c85c2c21c6696da636b7f8faebfc68ce8cb35b4ef6fd304dde3a0517c0abbea
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-c040d966a6c3c3866012a2ce44d6d4ec2f1a5a3fe8e99a03e1de62d6fae74e50?context=repo)
+    * DIGEST:sha256:c040d966a6c3c3866012a2ce44d6d4ec2f1a5a3fe8e99a03e1de62d6fae74e50
+
 ### **2021-05-25**
 
 1. [Vehicle damage plugin](https://github.com/osrf/subt/pull/916).
