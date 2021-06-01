@@ -10,8 +10,8 @@
     * DIGEST:sha256:aa80d6275124d226cc298e079ebec98ffa88387f3187152a03cd138b6c25f8fa
 * [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-d30c59897d97d0ba36df986a05236099631ac5150cc84d4d4f045315acb71480?context=repo)
     * DIGEST:sha256:d30c59897d97d0ba36df986a05236099631ac5150cc84d4d4f045315acb71480
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-7c85c2c21c6696da636b7f8faebfc68ce8cb35b4ef6fd304dde3a0517c0abbea?context=repo)
-    * DIGEST:sha256:7c85c2c21c6696da636b7f8faebfc68ce8cb35b4ef6fd304dde3a0517c0abbea
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-17e645b5eaa51481407725324ee6552c0f3bd2414c41793c0a5a45cf83698a0a?context=repo)
+    * DIGEST:sha256:17e645b5eaa51481407725324ee6552c0f3bd2414c41793c0a5a45cf83698a0a
 * [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-c040d966a6c3c3866012a2ce44d6d4ec2f1a5a3fe8e99a03e1de62d6fae74e50?context=repo)
     * DIGEST:sha256:c040d966a6c3c3866012a2ce44d6d4ec2f1a5a3fe8e99a03e1de62d6fae74e50
 
