@@ -1,6 +1,5 @@
 ### **2021-06-01**
 
-1. Final practice worlds with dynamic debris walls. See [PR 933](https://github.com/osrf/subt/pull/933), [PR 934](https://github.com/osrf/subt/pull/934), and [PR 938](https://github.com/osrf/subt/pull/938).
 1. [Fixed Marble Husky 5 visualization](https://github.com/osrf/subt/pull/944).
 1. [Added fog emitter event](https://github.com/osrf/subt/pull/940).
 1. [Add stdout, stderr capture to cloudsim](https://github.com/osrf/subt/pull/931).
