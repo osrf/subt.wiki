@@ -1,3 +1,11 @@
+***
+
+**Important Notice**
+
+The default branch of this repository has been changed to `final_event`. This will be in effect through the Final Event.
+
+***
+
 ### **2021-06-01**
 
 1. [Fixed Marble Husky 5 visualization](https://github.com/osrf/subt/pull/944).
