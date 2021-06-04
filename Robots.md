@@ -463,7 +463,7 @@ The Emesent Hovermap UAV has 20-minute endurance and is available with the follo
 
 |Configuration  | Payload 1             | Payload 2            | Payload 3    | Payload 4           | Payload 5    | Payload 6 |  Breadcrumbs | Cost |
 |---------------------------------------------------------------------------------------|-----------------------|----------------------|------------|--------------|--------------------|--------------|-----|-----|
-|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EMESENT_HOVERMAP_SENSOR_CONFIG_1)       | Gimballed 3D medium range (100m) lidar   | VGA camera   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 110 |
+|[#1](https://www.subtchallenge.world/openrobotics/fuel/models/EMESENT_HOVERMAP_SENSOR_CONFIG_1)       | Gimballed 3D medium range (100m) lidar   | HD camera   | IMU        | Gas detector |  Air pressure sensor, Magnetometer  |             | 0 | 110 |
 
 ## EXPLORER_DS1: Medium UAV
 
