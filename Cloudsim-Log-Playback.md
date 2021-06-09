@@ -178,6 +178,13 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
       time_sec: <sim_time_seconds>
       model: <dynamic_collapse_model_name>
     ```
+3. **Fog** Logged when a dynamic fog deployment occurs.
+    ```
+    - event:
+      type: fog
+      time_sec: <sim_time_seconds>
+      model: <fog_model_name>
+    ```
 3. **Max breadcrumb** Logged when a robot runs out of breadcrumb deployments.
     ```
     - event:
