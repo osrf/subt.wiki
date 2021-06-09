@@ -100,6 +100,7 @@ A time series of events are recorded in the `events.yml` file. Each event has a 
         2. `type: vertical` Indicates a robot has entered/exited a vertical shaft.
         3. `type: decision` Indicates a robot has reached a branch in the tunnel.
         4. `type: elevation` Indicates a robot is traversing a tile with elevation.
+        5. `count: N` Indicates how many robots are inside the region
 1. **Failed artifact report** Logged when an artifact report is attempted, but fails due to a rule violation.
     ```
     - event:
