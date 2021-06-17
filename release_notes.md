@@ -6,6 +6,23 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 ***
 
+### **2021-06-17**
+
+1. [Updated CTU CRAS NORLAB Spot models](https://github.com/osrf/subt/pull/953).
+1. [Updated Cerberus Gagarin, Marble Husky configs 1-4, and Marble QAV500 models](https://github.com/osrf/subt/pull/921).
+1. [Added additional logging for collisions](https://github.com/osrf/subt/pull/951).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-e15f05048a1e615ce439ba7852fae278d917e9f6b9aca97a06eb609e0692dddd?context=repo)
+    * DIGEST:sha256:e15f05048a1e615ce439ba7852fae278d917e9f6b9aca97a06eb609e0692dddd
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-2a9fb322aa435370beab901e593a65f97caa7f2936f1c20d2e9d8a4482eb9d42?context=repo)
+    * DIGEST:sha256:2a9fb322aa435370beab901e593a65f97caa7f2936f1c20d2e9d8a4482eb9d42
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-1f8326031779cc8a979528c249ab91101496019db9ec8ac3ae43f0350f65a8d7?context=repo)
+    * DIGEST:sha256:1f8326031779cc8a979528c249ab91101496019db9ec8ac3ae43f0350f65a8d7
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-f5c3db11d852f048db9556273d6b1670c3f3e5c6cc6a8e0770924b4799f69dc7?context=repo)
+    * DIGEST:sha256:f5c3db11d852f048db9556273d6b1670c3f3e5c6cc6a8e0770924b4799f69dc7
+
 ### **2021-06-01**
 
 1. [Fixed Marble Husky 5 visualization](https://github.com/osrf/subt/pull/944).
