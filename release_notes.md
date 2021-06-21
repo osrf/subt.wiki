@@ -11,6 +11,7 @@ The default branch of this repository has been changed to `final_event`. This wi
 1. [Updated CTU CRAS NORLAB Spot models](https://github.com/osrf/subt/pull/953).
 1. [Updated Cerberus Gagarin, Marble Husky configs 1-4, and Marble QAV500 models](https://github.com/osrf/subt/pull/921).
 1. [Added additional logging for collisions](https://github.com/osrf/subt/pull/951).
+1. [Updated DART](https://github.com/ignition-forks/dart/pull/28) to resolve [issue #719](https://github.com/osrf/subt/issues/719).
 
 #### Docker Images
 
