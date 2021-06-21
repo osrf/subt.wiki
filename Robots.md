@@ -172,7 +172,7 @@ The CTU-CRAS-NORLAB Husky UGV has 60-minute endurance and is available with the 
 ## CoRo_Karen: Large Ackermann steered UGV
 
 The CoRo Karen UGV has 90-minute endurance and is available with the following payload configurations.
-Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, X500, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
+Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
 
 ![CoRo_Karen_small.png](https://github.com/osrf/subt/wiki/images/coro-karen.png)
 
@@ -184,7 +184,7 @@ Any CoRo Karen configuration may also carry a small UAV (RMF, Pam, X500, or Crys
 ## CoRo_Mike: Large skid-steer UGV
 
 The CoRo Mike UGV has 60-minute endurance and is available with the following payload configurations.
-Any CoRo Mike configuration may also carry a UAV (X3, X4, M100, Gagarin, RMF, Shafter, X500, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
+Any CoRo Mike configuration may also carry a UAV (RMF, Pam, or Crystal) for [marsupial deployment](https://github.com/osrf/subt/wiki/Marsupial-tutorial). The UAV is mounted on the sensor platform facing forward.
 
 ![CoRo_Mike_small.png](https://github.com/osrf/subt/wiki/images/coro-mike.png)
 
