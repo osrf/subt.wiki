@@ -192,7 +192,7 @@ This is accomplished by utilizing the `visibility.ign` launch file:
 ign launch -v 4 visibility.ign worldName:=my_new_world
 ```
 
-The visibility table may take several minutes to generate, so grab a warm beverage.
+The visibility table may take anywhere from several minutes to a couple of hours to generate depending on the size of the world, so grab a warm beverage and take a break.
 
 Once it is completed, find the output `.dat` file in `~/subt_ws/install/share/subt_ign/worlds/` and move it to `~/subt_ws/src/subt/subt_ign/worlds/`.
 
