@@ -53,6 +53,7 @@ You can start creating a world from scratch by running `ign gazebo -v 4`, and th
 ) to help choose tiles that fit together.
 
 Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch competition.ign worldName:=simple_cave_01 circuit:=cave`. Use the [model manipulation tools](https://ignitionrobotics.org/docs/dome/manipulating_models) to alter the configuration of the cave.
+* Note if you launch a more complex world that has levels, you will need to pass the `levels:=false` argument to see all the tiles in the world, e.g. `ign launch competition.ign worldName:=finals_practice_01 circuit:=finals levels:=false`
 
 When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
 
@@ -125,6 +126,8 @@ rosrun subt_ign dot_generator ~/subt_ws/src/subt/subt_ign/worlds/my_new_world.sd
 ```
 
 The corresponding connections will be output to the console, where they can be visually inspected and then copied into a corresponding `.dot` file.
+* You may notice a few `Unrecognized model type[...]` msgs, e.g. `[BaseStation]`, `[Fiducial]`, and names of artifacts. Warning messages for these model types are safe to ignore as they are not a "tile" with [valid connection points](https://github.com/osrf/subt/blob/final_event/subt_ign/src/ConnectionHelper.cc#L23) in the world and do not need to be included to the connectivity file (one exception is the Base Station, and the `dot_generator` has special logic to add this in the dot file).
+
 The output can also be redirected to write the `.dot` file directly via:
 
 ```
@@ -142,7 +145,7 @@ In the world, each tile should either be connected to an adjacent tile, or have 
   source ~/subt_ws/install/setup.bash
 
   # Run a non-GUI version of the connection validator
-  ./install/bin/validate_connections my_new_world_without_sdf_extension
+  ./install/lib/subt_ign/validate_connections my_new_world_without_sdf_extension
 ```
 
 For example:
