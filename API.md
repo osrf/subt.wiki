@@ -182,7 +182,7 @@ string representing a unique identifier.
 
 * **StartBeaconInterval(ros::Duration period)**: Start a timer to periodically send beacon packets.
 
-* **Neighbors()**: Return neighbor state information (based on received packets).
+* **Neighbors()**: Return neighbor state information (based on received packets). Note that a neighbor is a robot that can be reached without breadcrumbs.
 
 # Breadcrumbs
 
