@@ -6,6 +6,39 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 ***
 
+### **2021-07-13**
+
+1. [Updated the thermal cameras on MARV, Mike, and Karen](https://github.com/osrf/subt/pull/910).
+1. [Downsample mapping data](https://github.com/osrf/subt/pull/968).
+1. [Fixed communication model neighbor information](https://github.com/osrf/subt/pull/970).
+1. [Increased collision tolerance](https://github.com/osrf/subt/pull/973).
+1. Updated Fuel models to match models on osrf/subt, which includes the
+   following changes:
+    *  ctu_cras_norlab_marv_sensor_config_3 - Missing camera intrinsics and incorrect thermal camera temperatures
+    *  ctu_cras_norlab_marv_sensor_config_4 - Missing camera intrinsics and incorrect thermal camera temperatures
+    *  ctu_cras_norlab_x500_sensor_config_1 - Missing new camera positions
+    *  emesent_hovermap_sensor_config_1 - Missing velocity limit on `encoder_joint`
+    *  csiro_data61_dtr_sensor_config_1 - Missing lens intrinsics
+    *  ctu_cras_norlab_absolem_sensor_config_1 - Missing updates from PR 877
+    *  ctu_cras_norlab_absolem_sensor_config_2 - Missing updates from PR 877
+    *  coro_karen_sensor_config_1 - Missing thermal sensor plugin
+    *  coro_karen_sensor_config_2 - Missing thermal sensor plugin
+    *  coro_mike_sensor_config_1 - Missing thermal sensor plugin
+    *  coro_mike_sensor_config_2 - Missing thermal sensor plugin
+    *  cerberus_gagarin_sensor_config_1 - Incorrect noise SDF tags for IMU
+    *  ssci_x4_sensor_config_2 - Incorrect IMU noise
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-818026d471514754ec2db0339cd88d5f7fe2176f03095162e3ea4db060b2aa60?context=repo)
+    * DIGEST:sha256:818026d471514754ec2db0339cd88d5f7fe2176f03095162e3ea4db060b2aa60
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-30906d61aba1af67c894b73b19be172bc5d4f8966a0234d2c4f130a189e4ddb7?context=repo)
+    * DIGEST:sha256:30906d61aba1af67c894b73b19be172bc5d4f8966a0234d2c4f130a189e4ddb7
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-d8f687dfc590ae4a153dacbeadc51257a451b36587d17a8d53a2db130bcf7315?context=repo)
+    * DIGEST:sha256:d8f687dfc590ae4a153dacbeadc51257a451b36587d17a8d53a2db130bcf7315
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-32847b24d71b0885c173800582df2cd6d98414b3dc497cefa81af34ddc57f526?context=repo)
+    * DIGEST:sha256:32847b24d71b0885c173800582df2cd6d98414b3dc497cefa81af34ddc57f526
+
 ### **2021-06-17**
 
 1. [Updated CTU CRAS NORLAB Spot models](https://github.com/osrf/subt/pull/953).
