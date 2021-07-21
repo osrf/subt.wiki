@@ -46,6 +46,8 @@ It is possible to use docker images hosted on Dockerhub, however we do not recom
 
 1. Choose the event/scenario for your submission using the dropdown box.
 
+1. Select if your submission is private or public. If it's public, anyone will be able to access its visualization.
+
 1. Add robots to your team.
 
     1. Each robot must have a unique name. The name must have only alpha-numeric characters.
@@ -80,11 +82,12 @@ A competitor can submit a solution through a REST interface. This option bypasse
 1. Submit a solution using `curl` and your personal access token.
 
     ```
-    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
+    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F private="PRIVATE" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
     ```
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
     * TEAM_NAME: This is the name of your team. This is equivalent to the "Owner" field on the web interface.
+    * PRIVATE: A boolean indicating if the submission is private (`true`) or public (`false`). This form field can be optional: Submissions are private by default.
     * CIRCUIT_EVENT: This is the name of the scenario, and is equivalent to the `Scenario` field on the web interface. The possible values include:
         * "Virtual Stix"
         * "Tunnel Circuit"
