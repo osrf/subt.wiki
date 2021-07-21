@@ -87,7 +87,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
     * TEAM_NAME: This is the name of your team. This is equivalent to the "Owner" field on the web interface.
-    * PRIVATE: A boolean indicating if the submission is private (`true`) or public (`false`). This form field can be optional: Submissions are private by default.
+    * PRIVATE: A boolean indicating if the submission is private (`true`) or public (`false`). This form field is optional: Submissions are private by default.
     * CIRCUIT_EVENT: This is the name of the scenario, and is equivalent to the `Scenario` field on the web interface. The possible values include:
         * "Virtual Stix"
         * "Tunnel Circuit"
