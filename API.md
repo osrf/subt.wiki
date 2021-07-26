@@ -309,12 +309,12 @@ Mapping information consists of either two-dimensional or three-dimensional repr
 
 Teams should send mapping data over the following topics to the Virtual Mapping Server, which can also be found in [`mapping_server_relays.launch`](https://github.com/osrf/subt/blob/master/subt_ros/launch/models_common/mapping_server_relays.launch). These topics will be automatically sent to the mapping server to be saved and analyzed for each robot that publishes to the specified topic names. If mapping data is sent by a single robot, the map is assumed to be merged and representative of all robots’ mapping contributions. If sent by multiple robots, the maps will be merged by the mapping server based upon their alignment with the `DARPA` frame before analysis.
 
-| ROS Topic               | Description          | Message type |
-|-------------------------|----------------------|--------------|
-| `/cloud` |  3D volumetric map data - up to 1 update per 10 seconds | [sensor_msgs/PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) |
-| `/grid` | 2D map data - up to 1 update per 10 seconds | [nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html) | 
-| `/poses` | Robot telemetry data - up to 1 update per second | [geometry_msgs/PoseArray](http://docs.ros.org/api/geometry_msgs/html/msg/PoseArray.html) |
-| `/markers` | Other visualization objects, e.g., planned trajectories, detected artifacts, etc. - up to 1 update per second | [visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html) |
+| ROS Topic               | Description          | Message type | Web Visualization | Ignition Visualization |
+|-------------------------|----------------------|--------------|-------------------|------------------------|
+| `/cloud` |  3D volumetric map data - up to 1 update per 10 seconds | [sensor_msgs/PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) | X | X |
+| `/grid` | 2D map data - up to 1 update per 10 seconds | [nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html) | | |
+| `/poses` | Robot telemetry data - up to 1 update per second | [geometry_msgs/PoseArray](http://docs.ros.org/api/geometry_msgs/html/msg/PoseArray.html) | | |
+| `/markers` | Other visualization objects, e.g., planned trajectories, detected artifacts, etc. - up to 1 update per second | [visualization_msgs/MarkerArray](http://docs.ros.org/api/visualization_msgs/html/msg/MarkerArray.html) | |  |
 
 # Custom data logging
 
