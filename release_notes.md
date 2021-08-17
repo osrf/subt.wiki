@@ -12,7 +12,7 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 1. [Add mapping server relays to more models and teambase](https://github.com/osrf/subt/pull/997).
 
-1. [Fix region detect event logic and add finish loggins](https://github.com/osrf/subt/pull/992).
+1. [Fix region detect event logic and add finish logging](https://github.com/osrf/subt/pull/992).
 
 #### Docker Images
 
