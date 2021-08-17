@@ -6,6 +6,25 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 ***
 
+### **2021-08-16**
+
+1. [Fix gas artifact and move debris wall 2 in final prelim world 01](https://github.com/osrf/subt/pull/998).
+
+1. [Add mapping server relays to more models and teambase](https://github.com/osrf/subt/pull/997).
+
+1. [Fix region detect event logic and add finish loggins](https://github.com/osrf/subt/pull/992).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-d74f65a0a8ffdc3159379090216674233b8f7a42d96761e75a3571e604e9e4c9?context=repo)
+    * DIGEST:sha256:d74f65a0a8ffdc3159379090216674233b8f7a42d96761e75a3571e604e9e4c9
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-5a046b562c8133f6605ced009e1f4823f5b375cde769b3ec6248b6a9862b0f30?context=repo)
+    * DIGEST:sha256:5a046b562c8133f6605ced009e1f4823f5b375cde769b3ec6248b6a9862b0f30
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-53c235e5c847d442ecf80da90decd08a60a49fe208d926c9c1c1863c8f13e1e0?context=repo)
+    * DIGEST:sha256:53c235e5c847d442ecf80da90decd08a60a49fe208d926c9c1c1863c8f13e1e0
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-a290ab41a13bd0dfa76f5b5e4d821a81d8b0b7485da7faaec541559e59103d07?context=repo)
+    * DIGEST:sha256:a290ab41a13bd0dfa76f5b5e4d821a81d8b0b7485da7faaec541559e59103d07
+
 ### **2021-07-13**
 
 1. [Updated the thermal cameras on MARV, Mike, and Karen](https://github.com/osrf/subt/pull/910).
