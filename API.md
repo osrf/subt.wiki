@@ -193,7 +193,7 @@ A breadcrumb deployment can be requested by publishing a ROS message on topic `/
 | ROS Topic               | Description          | Message type |
 |-------------------------|----------------------|--------------|
 | `/<ROBOT_NAME>/breadcrumb/deploy` | Drop a breadcrumb | [std_msgs/Empty](http://docs.ros.org/api/std_msgs/html/msg/Empty.html) |
-| `/<ROBOT_NAME>/breadcrumb/remaining | Number of remaining breadcrumbs | [std_msgs/Int32](https://docs.ros.org/en/api/std_msgs/html/msg/Int32.html)|
+| `/<ROBOT_NAME>/breadcrumb/remaining` | Number of remaining breadcrumbs | [std_msgs/Int32](https://docs.ros.org/en/api/std_msgs/html/msg/Int32.html)|
 
 Messages are delivered to the final destinations if source and destination are directly within communication range. If source and destination are not within direct communication range, but there's a path between the source and a sequence of one or more relays to the destination, the message will be delivered. Keep in mind that all the hops between source and the first relay, between intermediate relays, and between the last relay and the destination, need to be within communication range.
 
