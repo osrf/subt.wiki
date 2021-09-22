@@ -6,6 +6,19 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 ***
 
+### **2021-09-22**
+
+1. [The first three Final Prize Round worlds](https://github.com/osrf/subt/pull/1009).
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-184551ff330f64804a1ca86ac3dc0c80eca109271e4889002e5059b00553e8ea?context=repo)
+    * DIGEST:sha256:184551ff330f64804a1ca86ac3dc0c80eca109271e4889002e5059b00553e8ea
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-b4e2f5c5e2426d1b2f559d06440d229fa2220a583e4bfbec44bb85e5fd7ddcb8?context=repo)
+    * DIGEST:sha256:b4e2f5c5e2426d1b2f559d06440d229fa2220a583e4bfbec44bb85e5fd7ddcb8
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-9fb22430717f7be0a454793aaf3fdbbc853758309abcd5f6c1a6a8533ce04582?context=repo)
+    * DIGEST:sha256:9fb22430717f7be0a454793aaf3fdbbc853758309abcd5f6c1a6a8533ce04582
+
 ### **2021-08-16**
 
 1. [Fix gas artifact and move debris wall 2 in final prelim world 01](https://github.com/osrf/subt/pull/998).
