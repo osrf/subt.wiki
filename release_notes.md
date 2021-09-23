@@ -12,12 +12,12 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 #### Docker Images
 
-* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-397b1682a35ad983a3bf1ab30616a77b04ab08e3bcd2f0cda966e8f8517b5850?context=repo)
-    * DIGEST:sha256:397b1682a35ad983a3bf1ab30616a77b04ab08e3bcd2f0cda966e8f8517b5850
-* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-4dee542bf079db46cd43f63aedeaaf1a48042dc0dbe80d15420b49bf7322a5d2?context=repo)
-    * DIGEST:sha256:4dee542bf079db46cd43f63aedeaaf1a48042dc0dbe80d15420b49bf7322a5d2
-* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-2283943e8d952031752a56c48f83510ebe8673a081fe375c52db5b56bd3a893b?context=repo)
-    * DIGEST:sha256:2283943e8d952031752a56c48f83510ebe8673a081fe375c52db5b56bd3a893b
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-bca4eb2a1b7f113bec6a5a1317205083bed9d24cc715ad041363c324ccfcde6b?context=repo)
+    * DIGEST:sha256:bca4eb2a1b7f113bec6a5a1317205083bed9d24cc715ad041363c324ccfcde6b
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-79eb945edf8f3880a1ec7d7e0212cda2a53220b0ad9a02ed499aad1068deeac4?context=repo)
+    * DIGEST:sha256:79eb945edf8f3880a1ec7d7e0212cda2a53220b0ad9a02ed499aad1068deeac4
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-345069713ad98a27ae99b576ff0df908a41087bd8afb08061652c794ba0adf7d?context=repo)
+    * DIGEST:sha256:345069713ad98a27ae99b576ff0df908a41087bd8afb08061652c794ba0adf7d
 * [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-90ec0cfc6593a687f7cd636ece6d9b698df26651db1862dd73012f584ce4775a?context=repo)
     * DIGEST:sha256:90ec0cfc6593a687f7cd636ece6d9b698df26651db1862dd73012f584ce4775a
 
