@@ -52,7 +52,7 @@ These are the sensor specifications:
 | IMU                           | 3-axis accelerometer and gyroscope       |
 | Magnetometer                  | returns the magnetic field vector        |
 | Air pressure sensor           | returns absolute fluid pressure          |
-| Gas detector                  | returns true when in a gas-emitting room |
+| Gas detector                  | returns true when in a gas-emitting room, and gas concentration |
 
 Each robot can be configured with different sensor suites. The table in the [Robots Wiki](https://github.com/osrf/subt/wiki/Robots) summarizes all payload options for each robot. Notice that all configurations have at least one inertial measurement unit (IMU) and a gas detector. 
 
