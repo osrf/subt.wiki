@@ -103,7 +103,9 @@ Each sensor publishes data over a ROS topic. Here's a summary of the topics used
 | Pressure sensor | `/<ROBOT_NAME>/air_pressure`                  | [sensor_msgs/FluidPressure](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/FluidPressure.html) |
 | Battery state   | `/<ROBOT_NAME>/battery_state`                 | [sensor_msgs/BatteryState](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/BatteryState.html) |
 | Gas detector    | `/<ROBOT_NAME>/gas_detected`                  | [std_msgs/Bool Message](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) |
-| Point lidar     | `/<ROBOT_NAME>/front_cliff_scan`              | [sensor_msgs/LaserScan](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
+| Gas detector    | `/<ROBOT_NAME>/gas_detected/ppm`                  | [std_msgs/Float64 Message](http://docs.ros.org/melodic/api/std_msgs/html/msg/Float64.html) |
+| Point lidar     | `/<ROBOT_NAME>/front_cliff_scan`              | [sensor_msgs/LaserScan]
+(http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html)     |
 | Contact         | `/<ROBOT_NAME>/leg_contacts/front_left`       | [bosdyn_spot/ContactsStamped](https://github.com/osrf/subt/blob/master/submitted_models/bosdyn_spot/msg/ContactsStamped.msg) and [bosdyn_spot/LogicalContact](https://github.com/osrf/subt/blob/master/submitted_models/bosdyn_spot/msg/LogicalContact.msg) |
 
 For all camera sensors, the image and depth data (when applicable) are also available in optical frame (z forward, x right, y down) via topics with the `/optical/` string in the topic name. More information on coordinate frame conventions can be found in [REP 103](https://www.ros.org/reps/rep-0103.html).
