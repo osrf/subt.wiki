@@ -211,7 +211,7 @@ use:
 
 For visualization in RVIZ, the sdf **must** be manually converted back to URDF for visualization.  During the initial transition from URDF to SDF, links used in the original URDF may have been collapsed and will result in an incomplete render inside of RViz.  
 
-* Create a URDF from the SDF. The `sdf_to_urdf_sdf8` [branch of osrf/sdformat](https://bitbucket.org/osrf/sdformat/branch/sdf_to_urdf_sdf8?dest=sdf8#diff) contains a tool to help with this. To build this tool, open a new terminal and run the following commands:
+* Create a URDF from the SDF. The `sdf_to_urdf_sdf8` [branch of osrf/sdformat](https://github.com/ignitionrobotics/sdformat/tree/sdf_to_urdf_sdf8) contains a tool to help with this. To build this tool, open a new terminal and run the following commands:
 ```
 git clone https://github.com/osrf/sdformat -b sdf_to_urdf_sdf8 sdf2urdf
 cd sdf2urdf
