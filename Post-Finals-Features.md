@@ -6,6 +6,18 @@ It's possible to extend the SubT Simulator with new features. We have added a nu
 ign launch -v 4 cloudsim_sim.ign worldName:=finals_qual_demo
 ```
 
+# Actors
+
+An actor is an animated model that can follow a trajectory. You can read more about [actors here](https://ignitionrobotics.org/docs/fortress/actors). We have added an example actor to an Urban 2 Story tile, `tile_77`, in the `finals_qual_demo` world. The actor walks around a set path in the tile. Image-based sensors, such as cameras and GPU lidars, will see the actor. However, the actor lacks collision elements. This means a robot can pass through the actor.
+
+To test, run the world and move to the lower level of tile_77. You should see a human walking in a circle.
+
+```
+ign launch -v 4 cloudsim_sim.ign worldName:=finals_qual_demo
+```
+
+
+
 # Mine Cart
 
 A [mine cart](https://app.ignitionrobotics.org/OpenRobotics/fuel/models/Mine%20Cart) has been integrated that rolls down a small hill when a robot enters a specific region. The minecart utilizes a [detachable joint](https://ignitionrobotics.org/api/gazebo/7.0/detachablejoints.html) to keep the mine cart in place until a robot triggers a [performer detector](https://ignitionrobotics.org/api/gazebo/7.0/classignition_1_1gazebo_1_1systems_1_1PerformerDetector.html). The performer detector emits a message when a robot enters a region. We have structured this message such that it detaches the joint holding the mine cart.
