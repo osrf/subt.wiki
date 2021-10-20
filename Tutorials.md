@@ -35,3 +35,5 @@
 1. [Path Tracer](https://github.com/osrf/subt/wiki/Path-Tracer-Tutorial): How to visualize robot paths from a log file in 3D.
 
 1. [Finals Systems world](https://github.com/osrf/subt/wiki/Finals-Systems-Worlds): Information about the worlds designed to mimic the System track of the SubT Final Event.
+
+1. [Post Finals features](https://github.com/osrf/subt/wiki/Post-Finals-Features): A description of features added to the SubT Simulator after the Final Event.
