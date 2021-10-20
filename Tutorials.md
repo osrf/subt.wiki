@@ -33,3 +33,5 @@
 1. [World Creation](https://github.com/osrf/subt/wiki/World-Creation-Tutorial): How to create a world for SubT, including communication model support files and level generation.
 
 1. [Path Tracer](https://github.com/osrf/subt/wiki/Path-Tracer-Tutorial): How to visualize robot paths from a log file in 3D.
+
+1. [Finals Systems world](https://github.com/osrf/subt/wiki/Finals-Systems-Worlds): Information about the worlds designed to mimic the System track of the SubT Final Event.
