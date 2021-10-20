@@ -41,3 +41,13 @@ To test the subway car:
 3. Follow the X1 in the GUI.
 4. `ign service -s /world/finals_qual_demo/set_pose --reqtype ignition.msgs.Pose --reptype ignition.msgs.Boolean --timeout 300 --req 'name: "X1", position {x:43 y:185 z:12}'`
 5. Drive or move your robot into the subway.
+
+## Door
+
+The final example is a single hinged door that opens when a robot approaches. This is similar to the Subway car example above, but the door remains open in this case. Again, a [joint position controller plugin](https://ignitionrobotics.org/api/gazebo/7.0/classignition_1_1gazebo_1_1systems_1_1JointPositionController.html) has been added to the [door model](https://app.ignitionrobotics.org/OpenRobotics/fuel/models/Wide%20hinged%20door).
+
+1. Make sure you are using [Ignition Fortress](https://github.com/osrf/subt/wiki/Fortress).
+2. `ign launch -v 4 cloudsim_sim.ign worldName:=finals_qu_demo circuit:=finals levels:=false robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1`
+3. Follow the X1 in the GUI.
+4. `ign service -s /world/finals_qual_demo/set_pose --reqtype ignition.msgs.Pose --reptype ignition.msgs.Boolean --timeout 300 --req 'name: "X1", position {x:55 y:186 z:11.8}'`
+5. Drive or move your robot through the door.
