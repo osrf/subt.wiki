@@ -1,0 +1,21 @@
+[Ignition Fortress](https://ignitionrobotics.org/docs/fortress) is required. Please follow [these SubT Simulation install instructions](https://github.com/osrf/subt/wiki/Fortress).
+
+It's possible to extend the SubT Simulator with new features. We have added a number of example features to a single new world in order to demonstrate what can simulated. You can run this new example world, which is based on the finals qualification world, using:
+
+```
+ign launch -v 4 cloudsim_sim.ign worldName:=finals_qual_demo
+```
+
+# Mine Cart
+
+A [mine cart](https://app.ignitionrobotics.org/OpenRobotics/fuel/models/Mine%20Cart) has been integrated that rolls down a small hill when a robot enters a specific region. The minecart utilizes a [detachable joint](https://ignitionrobotics.org/api/gazebo/7.0/detachablejoints.html) to keep the mine cart in place until a robot triggers a [performer detector](https://ignitionrobotics.org/api/gazebo/7.0/classignition_1_1gazebo_1_1systems_1_1PerformerDetector.html). The performer detector emits a message when a robot enters a region. We have structured this message such that it detaches the joint holding the mine cart.
+
+The changes added to implement this feature can be reviewed [here](The complete).
+
+To test the minecart:
+
+1. Make sure you are using [Ignition Fortress](https://github.com/osrf/subt/wiki/Fortress).
+2 `ign launch -v 4 cloudsim_sim.ign worldName:=finals_qu_demo circuit:=finals levels:=false robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1`
+3. Follow the X1 in the GUI.
+4. `ign service -s /world/finals_qual_demo/set_pose --reqtype ignition.msgs.Pose --reptype ignition.msgs.Boolean --timeout 300 --req 'name: "X1", position {x:110 y:-40 z:0}'`
+5. Watch your robot get hit by the mine cart.
