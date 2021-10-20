@@ -51,3 +51,13 @@ The final example is a single hinged door that opens when a robot approaches. Th
 3. Follow the X1 in the GUI.
 4. `ign service -s /world/finals_qual_demo/set_pose --reqtype ignition.msgs.Pose --reptype ignition.msgs.Boolean --timeout 300 --req 'name: "X1", position {x:55 y:186 z:11.8}'`
 5. Drive or move your robot through the door.
+
+## Localized wind
+
+[Wind effects](https://ignitionrobotics.org/api/gazebo/7.0/classignition_1_1gazebo_1_1systems_1_1WindEffects.html) were used during the SubT competition. The wind used during competition is a global wind that doesn't take into account a tile's orientation. A new plugin, called `LocalWindPlugin`, allows you to set the wind velocity and noise on a per-tile basis. As a result, a world designer can customize wind properties down to the tile level. Example usage of the local wind plugin can be found [here](https://github.com/osrf/subt/pull/1026/files#diff-90d285ff66226eb314d4462fe8543aead50d5e9db53543a9547f1953896e6635R1203).
+
+To test:
+
+1. Make sure you are using [Ignition Fortress](https://github.com/osrf/subt/wiki/Fortress).
+2. `ign launch -v 4 cloudsim_sim.ign worldName:=finals_qu_demo circuit:=finals levels:=false robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1`
+3. Move the robot to one of the tiles with local wind, such as `tile_30`. The robot will experience a larger wind force.
