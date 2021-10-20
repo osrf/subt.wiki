@@ -7,11 +7,11 @@ The following resources will help you get started using the SubT Simulator to co
 1. [Tutorials](https://github.com/osrf/subt/wiki/Tutorials)
 
 The next event in the SubT Challenge Virtual Competition is the *Final Event* with the following schedule:
-* 31 MAR – Robot Model Submission Deadline
-* 29 JUN – Qualification Deadline
-* 29 JUL – Preliminary Round Submission Deadline
-* 26 AUG - Prize Round Submission Deadline
-* 21-24 SEP - Final Event, concurrent and co-located with the Systems Competition
+* 31 MAR 2021 – Robot Model Submission Deadline
+* 29 JUN 2021 – Qualification Deadline
+* 29 JUL 2021 – Preliminary Round Submission Deadline
+* 26 AUG 2021 - Prize Round Submission Deadline
+* 21-24 SEP 2021 - Final Event, concurrent and co-located with the Systems Competition
 
 SubT Virtual Testbed Code Freezes for the *Final Event*:
 * May 25 - September 24, 2021 feature freeze 
