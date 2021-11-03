@@ -6,6 +6,21 @@ The default branch of this repository has been changed to `final_event`. This wi
 
 ***
 
+### **2021-11-03**
+
+1. Finals Systems worlds released.
+
+#### Docker Images
+
+* [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-b58492abce68b7a98c5628f2a2002c0a9408e9e71e35cb925f0cc9d03070a89d?context=repo)
+    * DIGEST:sha256:b58492abce68b7a98c5628f2a2002c0a9408e9e71e35cb925f0cc9d03070a89d
+* [osrf/subt-virtual-testbed:cloudsim_sim_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_sim_latest/images/sha256-a316fe314a0c329b56e80d3bd335acaef30350ee229a127b0721c73703eba8ac?context=repo)
+    * DIGEST:sha256:a316fe314a0c329b56e80d3bd335acaef30350ee229a127b0721c73703eba8ac
+* [osrf/subt-virtual-testbed:cloudsim_bridge_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/cloudsim_bridge_latest/images/sha256-ba75a0db0069be3e570cfd19eeec67aa8f0e9c8e732c90f096d2ce88a9f78c8d?context=repo)
+    * DIGEST:sha256:ba75a0db0069be3e570cfd19eeec67aa8f0e9c8e732c90f096d2ce88a9f78c8d
+* [osrf/subt-virtual-testbed:models_latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/models_latest/images/sha256-4c65409cf269550f76401f583d8e3f19d3820556175f11ab61d014af77bea5c6?context=repo)
+    * DIGEST:sha256:4c65409cf269550f76401f583d8e3f19d3820556175f11ab61d014af77bea5c6
+
 ### **2021-09-24**
 
 1. [Final Prize Round world 8](https://github.com/osrf/subt/pull/1011).
