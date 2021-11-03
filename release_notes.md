@@ -1,11 +1,3 @@
-***
-
-**Important Notice**
-
-The default branch of this repository has been changed to `final_event`. This will be in effect through the Final Event.
-
-***
-
 ### **2021-11-03**
 
 1. Finals Systems worlds released.
