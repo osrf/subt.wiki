@@ -20,7 +20,9 @@
 
 1. [Marsupial vehicles](https://github.com/osrf/subt/wiki/Marsupial-tutorial): How to use marsupial vehicles, where a quad-copter is mounted on top of a mobile base.
 
-1. [Path Tracer](https://github.com/osrf/subt/wiki/Path-Tracer-Tutorial): How to visualize robot paths from a log file in 3D.
+1. [Path tracer](https://github.com/osrf/subt/wiki/Path-Tracer-Tutorial): How to visualize robot paths from a log file in 3D.
+
+1. [Event video generation](https://github.com/osrf/subt/wiki/Event-Video-Generation): How create video clips based on events from a simulation run.
 
 ## World and Model Development
 
