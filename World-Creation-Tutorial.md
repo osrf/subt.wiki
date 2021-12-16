@@ -49,7 +49,8 @@ There are several ways to generate a world `.sdf`:
 
 * Build a world from tiles using the [**SubT Challenge World Builder**](https://subtchallenge.world/world-builder) **(recommended)**
 * Scan an environment and use the point cloud by [converting the point cloud to a mesh](https://ignitionrobotics.org/api/gazebo/3.2/pointcloud.html).
-* Build the world from tiles in Ignition Gazebo (see next section)
+* [Build the world from tiles in Ignition Gazebo](https://github.com/osrf/subt/wiki/World-Creation-Tutorial#building-a-world-in-ignition-gazebo)
+* Use the [automatic world generator](https://github.com/osrf/subt/wiki/World-Creation-Tutorial#using-the-world-generator)
 
 ## Building a World in Ignition Gazebo
 
@@ -62,6 +63,55 @@ Alternatively, you can launch an existing world and make modifications. Try laun
 * Note if you launch a more complex world that has levels, you will need to pass the `levels:=false` argument to see all the tiles in the world, e.g. `ign launch -v 4 competition.ign worldName:=finals_practice_01 circuit:=finals levels:=false`
 
 When you are happy with your world, use the [hamburger button](https://en.wikipedia.org/wiki/Hamburger_button#:~:text=The%20hamburger%20button%2C%20so%20named,of%20a%20graphical%20user%20interface.) in the upper left to access the "Save World" option. Save your world into your catkin workspace in the `subt/subt_ign/worlds` directory. World files in this directory will be automatically installed when `catkin_make install` is run.
+
+## Using the World Generator
+
+The subt repo contains a set of tools for auto generation of tunnel and cave worlds by constructing the environment from a collection of prefab world sections and select individual tiles. 
+
+Here are the command line options for the `cave_generator`:
+
+```
+Usage: cave_generator [world_type] [options]
+Example Generate: cave_generator -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
+Example Debug: cave_generator -g -d "Cave Split Type A" -n cave_split_type_a -o cave_split_type_a.sdf
+Options:
+    -h		 Print this help message
+    -d <tile>	 Generate a world with a single tile for debugging or unit tests
+    -o <file>	 Output sdf filename
+    -t <type>	 Cave Type:
+             	    'anastomotic' or 'a',
+             	    'curvilinear' or 'c',
+             	    'rectilinear' or 'r'
+    -s <seed>	 Seed
+    -c <count>	 Min tile count
+    -n <name>	 World name
+    -g		 Generate sdf with GUI plugin
+```
+
+You can generate a different world by setting a different seed value and minimum tile count. There are 3 cave types: 
+1. `anastomotic`: creates a world using Type A tiles
+1. `rectilinear`: creates a world using Type B tiles
+1. `curvilinear`: creates a world using Type A and Type B tiles
+
+When creating a tunnel world, you can use the `tunnel_generator` with the same arguments, except the tunnel subdomain consists only of 1 tile type and omits the `-t` flag.
+
+The optional `-g` arg that lets users generate a world sdf with GUI plugin, which is useful for viewing the world in ign-gazebo without launching the whole subt stack. Leave out the `-g` arg when generating the final world.
+
+Example usage:
+
+```
+./install/lib/subt_ign/cave_generator -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
+```
+
+The above command generates an `anastomotic` cave world called `cave_test` with a minimum of `60` tiles using a seed value of `25` and saves the output to `cave_test.sdf`.
+
+If you do not have the Cave Type A and Type B tiles in your Fuel cache (`~/.ignition/fuel/fuel.ignitionrobotics.org/OpenRobotics/models/`), the tool will go and download them from Fuel as it needs to compute bounding box info for these tiles in order to do intersection checks.
+
+To view the generated world in ign-gazebo, run:
+
+```
+ign gazebo -v 4 cave_test.sdf
+```
 
 ## Creating New Tiles
 
@@ -100,9 +150,9 @@ Up to 20 artifacts can be placed in a world, and these artifacts can be inserted
     1. [Helmet](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
     1. [Rope](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
 1. Finals artifact
-    1. To Be Announced
+    1. [Cube](https://subtchallenge.world/OpenRobotics/fuel/models/SubT%20Challenge%20Cube)
 
-Refer to the [artifact specification guide](https://subtchallenge.com/resources/SubT_Cave_Artifacts_Specification.pdf) for more information about artifacts and their usage.
+Refer to the [artifact specification guide](https://subtchallenge.com/resources/SubT_Finals_Artifacts_Specification.pdf) for more information about artifacts and their usage.
 
 The name of each artifact in your world must follow a specific scheme to facilitate scoring.
 
@@ -262,54 +312,7 @@ There are a few configurations that you can tune in the launch file. You can tak
 
     So if your world is composed of a large number of small tiles, you will likely need to increase the `comms_cost_max` value.
 
-# Using the World Generator
-
-The subt repo contains a set of tools for auto generation of tunnel and cave worlds by constructing the environment from a collection of prefab world sections and select individual tiles. 
-
-Here are the command line options for the `cave_generator`:
-
-```
-Usage: cave_generator [world_type] [options]
-Example Generate: cave_generator -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
-Example Debug: cave_generator -g -d "Cave Split Type A" -n cave_split_type_a -o cave_split_type_a.sdf
-Options:
-    -h		 Print this help message
-    -d <tile>	 Generate a world with a single tile for debugging or unit tests
-    -o <file>	 Output sdf filename
-    -t <type>	 Cave Type:
-             	    'anastomotic' or 'a',
-             	    'curvilinear' or 'c',
-             	    'rectilinear' or 'r'
-    -s <seed>	 Seed
-    -c <count>	 Min tile count
-    -n <name>	 World name
-    -g		 Generate sdf with GUI plugin
-```
-
-You can generate a different world by setting a different seed value and minimum tile count. There are 3 cave types: 
-1. `anastomotic`: creates a world using Type A tiles
-1. `rectilinear`: creates a world using Type B tiles
-1. `curvilinear`: creates a world using Type A and Type B tiles
-
-When creating a tunnel world, you can use the `tunnel_generator` with the same arguments, except the tunnel subdomain consists only of 1 tile type and omits the `-t` flag.
-
-The optional `-g` arg that lets users generate a world sdf with GUI plugin, which is useful for viewing the world in ign-gazebo without launching the whole subt stack. Leave out the `-g` arg when generating the final world.
-
-Example usage:
-
-```
-./install/lib/subt_ign/cave_generator -g -t a -c 60 -n cave_test -s 25 -o cave_test.sdf
-```
-
-The above command generates an `anastomotic` cave world called `cave_test` with a minimum of `60` tiles using a seed value of `25` and saves the output to `cave_test.sdf`.
-
-If you do not have the Cave Type A and Type B tiles in your Fuel cache (`~/.ignition/fuel/fuel.ignitionrobotics.org/OpenRobotics/models/`), the tool will go and download them from Fuel as it needs to compute bounding box info for these tiles in order to do intersection checks.
-
-To view the generated world in ign-gazebo, run:
-
-```
-ign gazebo -v 4 cave_test.sdf
-```
+Now you are ready to run robots through your world! Consider [sharing your world on Fuel](https://app.ignitionrobotics.org/fuel/worlds/upload) so others can test their robots against it too!
 
 # World Creation Checklist
 Your custom world should be complete as long as you have completed these steps.
