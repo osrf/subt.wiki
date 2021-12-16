@@ -1,7 +1,5 @@
 This tutorial explains how to create an underground world using the SubT Simulator's graphical interface and few shell scripts.
 
-If you have a point cloud of an environment that you'd like to use in simulation, then please take a look at [this tutorial for converting a point cloud to a mesh](https://ignitionrobotics.org/api/gazebo/3.2/pointcloud.html).
-
 A SubT Challenge world has three main components:
  * An SDF file (`world.sdf`), which is an XML file that Ignition uses to load assets.
  * A graphviz dot file (`world.dot`), which describes the connectivity of the environment.
@@ -46,6 +44,14 @@ In order to maximize compatibility, it is necessary for the SDF world to follow 
 * World tile caps follow the naming convention `cap_N`, starting at index 1.
 
 # Generating the `.sdf` file
+
+There are several ways to generate a world `.sdf`:
+
+* Build a world from tiles using the [**SubT Challenge World Builder**](https://subtchallenge.world/world-builder) **(recommended)**
+* Scan an environment and use the point cloud by [converting the point cloud to a mesh](https://ignitionrobotics.org/api/gazebo/3.2/pointcloud.html).
+* Build the world from tiles in Ignition Gazebo (see next section)
+
+## Building a World in Ignition Gazebo
 
 Familiarize yourself with the graphical interface by [reading up on the various options and plugins](https://ignitionrobotics.org/docs/dome/gui). Experimentation is also highly encouraged.
 
