@@ -1,6 +1,6 @@
 ![SubT-logo_longrightsidetext_color 1000.png](https://github.com/osrf/subt/wiki/images/subt_banner.png)
 
-The following resources will help you get started using the SubT Simulator which was developed for the [DARPA Subterranean Challenge Virtual Competition](https://subtchallenge.world/home).
+The following resources will help you get started using the SubT Simulator which was developed for the [DARPA Subterranean Challenge](https://subtchallenge.com/) Virtual Competition.
 
 1. [Release Notes](https://github.com/osrf/subt/wiki/release_notes)
 1. [Get Started](https://github.com/osrf/subt/wiki/Get%20Started)

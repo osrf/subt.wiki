@@ -2,7 +2,7 @@ SubT Circuit events are conducted on [AWS](https://aws.amazon.com/) systems. Ple
 
 `Cloudsim` will be used to refer to simulation that is run in the cloud. There are many parts to Cloudsim, including databases to keep track of simulation data, Kubernetes instances to run simulation, and webservers to handle incoming requests.
 
-`SubT Virtual Portal`, or `Portal`, refers to the web interface at [https://subtchallenge.world](https://subtchallenge.world) that provides access to `Cloudsim`. You will find leaderboards, access to log files, and interfaces to submit solutions on the `Portal`. 
+`SubT Virtual Portal`, or `Portal`, refers to the web interface that provides access to `Cloudsim`. You will find leaderboards, access to log files, and interfaces to submit solutions on the `Portal`. 
 
 **Part 1:** Cloudsim Overview
 

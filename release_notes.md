@@ -147,8 +147,8 @@
 ### **2021-05-25**
 
 1. [Vehicle damage plugin](https://github.com/osrf/subt/pull/916).
-1. [Tunnel wall dynamic obstacle](https://subtchallenge.world/OpenRobotics/fuel/models/Tunnel%20Wall%20Debris).
-1. [Urban wall dynamic obstacle](https://subtchallenge.world/OpenRobotics/fuel/models/Urban%20Wall%20Debris).
+1. [Tunnel wall dynamic obstacle](https://app.gazebosim.org/OpenRobotics/fuel/models/Tunnel%20Wall%20Debris).
+1. [Urban wall dynamic obstacle](https://app.gazebosim.org/OpenRobotics/fuel/models/Urban%20Wall%20Debris).
 1. [Finals practice 01 world with new tunnel dynamic obstacle](https://github.com/osrf/subt/pull/934). 
 1. [Finals practice 02 world with new urban dynamic obstacle](https://github.com/osrf/subt/pull/933). 
 1. Mapping server relays were added in the April 2nd release, and [documentation has been added to the API wiki page](https://github.com/osrf/subt/wiki/api#mapping-server).
@@ -167,12 +167,12 @@
 ### **2021-05-14**
 
 1. New robot models:
-    1. [CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1)
-    1. [CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2)
-    1. [CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1)
-    1. [CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2)
-    1. [MARBLE_SPOT_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_SPOT_SENSOR_CONFIG_1)
-    1. [MARBLE_SPOT_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_SPOT_SENSOR_CONFIG_2)
+    1. [CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_HUSKY_SENSOR_CONFIG_2)
+    1. [CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_MARMOTTE_SENSOR_CONFIG_2)
+    1. [MARBLE_SPOT_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_SPOT_SENSOR_CONFIG_1)
+    1. [MARBLE_SPOT_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_SPOT_SENSOR_CONFIG_2)
 
 1. Fixed marsupial mounting and valid children for Coordinated Robotics
    Allie, Karen, and Mike platforms in [PR #912](https://github.com/osrf/subt/pull/912).
@@ -196,14 +196,14 @@
 ### **2021-04-22**
 
 1. New robot models:
-    1. [CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1)
-    1. [CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_2)
-    1. [CORO_CRYSTAL_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_CRYSTAL_SENSOR_CONFIG_1)
-    1. [CORO_MIKE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_MIKE_SENSOR_CONFIG_1)
-    1. [CORO_MIKE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_MIKE_SENSOR_CONFIG_2)
-    1. [CORO_ROCKY_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_1)
-    1. [CORO_ROCKY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_2)
-    1. [CORO_ROCKY_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_3)
+    1. [CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_LILY_SENSOR_CONFIG_2)
+    1. [CORO_CRYSTAL_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_CRYSTAL_SENSOR_CONFIG_1)
+    1. [CORO_MIKE_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_MIKE_SENSOR_CONFIG_1)
+    1. [CORO_MIKE_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_MIKE_SENSOR_CONFIG_2)
+    1. [CORO_ROCKY_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_1)
+    1. [CORO_ROCKY_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_2)
+    1. [CORO_ROCKY_SENSOR_CONFIG_3](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_ROCKY_SENSOR_CONFIG_3)
 
 1. Migrated particle emitter from an Ignition Gazebo plugin to SDF in order
    to support web visualization.
@@ -230,15 +230,15 @@
 ### **2021-04-19**
 
 1. New robot models:
-    1. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1)
-    1. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2)
-    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_1)
-    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_2)
-    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_3)
-    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_4)
-    1. [EMESENT_HOVERMAP_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EMESENT_HOVERMAP_SENSOR_CONFIG_1)
-    1. [CORO_ALLIE_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_allie_sensor_config_1)
-    1. [CORO_ALLIE_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_allie_sensor_config_2)
+    1. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_SPOT_SENSOR_CONFIG_2)
+    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_1)
+    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_2)
+    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_3](https://app.gazebosim.org/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_3)
+    1. [CTU_CRAS_NORLAB_MARV_SENSOR_CONFIG_4](https://app.gazebosim.org/OpenRobotics/fuel/models/ctu_cras_norlab_marv_sensor_config_4)
+    1. [EMESENT_HOVERMAP_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/EMESENT_HOVERMAP_SENSOR_CONFIG_1)
+    1. [CORO_ALLIE_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/coro_allie_sensor_config_1)
+    1. [CORO_ALLIE_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/coro_allie_sensor_config_2)
 
 1. [Fix Cloudsim shutdown state message](https://github.com/osrf/subt/pull/894).
 
@@ -256,10 +256,10 @@
 ### **2021-04-02**
 
 1. New robot models:
-    1. [CORO_KAREN_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_1)
-    2. [CORO_KAREN_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/coro_karen_sensor_config_2)
-    3. [CORO_PAM_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CORO_PAM_SENSOR_CONFIG_1)
-    4. [CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1)
+    1. [CORO_KAREN_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/coro_karen_sensor_config_1)
+    2. [CORO_KAREN_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/coro_karen_sensor_config_2)
+    3. [CORO_PAM_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CORO_PAM_SENSOR_CONFIG_1)
+    4. [CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_X500_SENSOR_CONFIG_1)
 1. [Added rails to section of Finals Practice World 1](https://github.com/osrf/subt/pull/838).
 1. [Fixed PI issue #804](https://github.com/osrf/subt/pull/828)
 1. [Added contact system](https://github.com/osrf/subt/pull/834)
@@ -370,15 +370,15 @@
 1. [Support for thermal cameras](https://github.com/ignitionrobotics/ign-gazebo/pull/614) with [world updates](https://github.com/osrf/subt/pull/787).
 
 1. New robot models with thermal cameras.
-    1. [EXPLORER_R3_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/explorer_r3_sensor_config_1)
-    1. [EXPLORER_R3_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/explorer_r3_sensor_config_2)
-    1. [CSIRO_DATA61_DTR_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/csiro_data61_dtr_sensor_config_1)
-    1. [CSIRO_DATA61_DTR_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/csiro_data61_dtr_sensor_config_2)
-    1. [MARBLE_HD2_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_3)
-    1. [MARBLE_HD2_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_4)
-    1. [MARBLE_HUSKY_SENSOR_CONFIG_3](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_3)
-    1. [MARBLE_HUSKY_SENSOR_CONFIG_4](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_4)
-    1. [CERBERUS_M100_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_M100_SENSOR_CONFIG_2)
+    1. [EXPLORER_R3_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/explorer_r3_sensor_config_1)
+    1. [EXPLORER_R3_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/explorer_r3_sensor_config_2)
+    1. [CSIRO_DATA61_DTR_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/csiro_data61_dtr_sensor_config_1)
+    1. [CSIRO_DATA61_DTR_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/csiro_data61_dtr_sensor_config_2)
+    1. [MARBLE_HD2_SENSOR_CONFIG_3](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_3)
+    1. [MARBLE_HD2_SENSOR_CONFIG_4](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_4)
+    1. [MARBLE_HUSKY_SENSOR_CONFIG_3](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_3)
+    1. [MARBLE_HUSKY_SENSOR_CONFIG_4](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_4)
+    1. [CERBERUS_M100_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CERBERUS_M100_SENSOR_CONFIG_2)
 
 #### Docker Images
 
@@ -581,11 +581,11 @@ Each of the above three launch files have been replaced with a symbolic link to 
 1. [Fix optical frames for cerberus_m100, marble_qav500, robotika_freyja](https://github.com/osrf/subt/pull/525) models.
 
 1. New robot models
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1)
-    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2)
-    1. [CERBERUS_GAGARIN_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_GAGARIN_SENSOR_CONFIG_1)
-    1. [CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_1)
-    1. [CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_2)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_1)
+    1. [CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CTU_CRAS_NORLAB_ABSOLEM_SENSOR_CONFIG_2)
+    1. [CERBERUS_GAGARIN_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CERBERUS_GAGARIN_SENSOR_CONFIG_1)
+    1. [CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_1)
+    1. [CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CSIRO_DATA61_OZBOT_ATR_SENSOR_CONFIG_2)
 
 #### Docker Images
 * [osrf/subt-virtual-testbed:latest](https://hub.docker.com/layers/osrf/subt-virtual-testbed/latest/images/sha256-4730ea19414e78f383f93a5f4a2c06d0f45022fbf683c58ac89ce3a177d5b002?context=repo)
@@ -597,7 +597,7 @@ Each of the above three launch files have been replaced with a symbolic link to 
 
 ### **2020-07-31**
 
-1. Web visualization of active runs are accessible through the [SubT Portal](https://subtchallenge.world). This feature is limited to registered teams.
+1. Web visualization of active runs are accessible through the SubT Portal. This feature is limited to registered teams.
 
 2. A [competition clock](https://github.com/osrf/subt/wiki/api#competition-clock) is available on a ROS topic. The competition clock contains the current phase of a run and the time remaining.
 
@@ -627,14 +627,14 @@ Each of the above three launch files have been replaced with a symbolic link to 
 ### **2020-07-23**
 
 1. New robot models are available including:
-    1. [ROBOTIKA_FREYJA_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Freyja_Sensor_Config_2)
-    2. [EXPLORER_R2_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_2)
-    3. [ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Kloubak_Sensor_Config_2)
-    4. [MARBLE_HD2_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_2)
-    5. [MARBLE_HUSKY_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_2)
-    6. [CERBERUS_ANYMAL_B_SENSOR_CONFIG_2](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_2)
-    7. [EXPLORER_DS1_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)
-    8. [EXPLORER_R2_SENSOR_CONFIG_1](https://subtchallenge.world/OpenRobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_1)
+    1. [ROBOTIKA_FREYJA_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/Robotika_Freyja_Sensor_Config_2)
+    2. [EXPLORER_R2_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_2)
+    3. [ROBOTIKA_KLOUBAK_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/Robotika_Kloubak_Sensor_Config_2)
+    4. [MARBLE_HD2_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_2)
+    5. [MARBLE_HUSKY_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_2)
+    6. [CERBERUS_ANYMAL_B_SENSOR_CONFIG_2](https://app.gazebosim.org/OpenRobotics/fuel/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_2)
+    7. [EXPLORER_DS1_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/EXPLORER_DS1_SENSOR_CONFIG_1)
+    8. [EXPLORER_R2_SENSOR_CONFIG_1](https://app.gazebosim.org/OpenRobotics/fuel/models/EXPLORER_R2_SENSOR_CONFIG_1)
 
 1. A new `run.yml` file will appear in your simulation logs that includes the following information:
     1. Number of artifacts found.
@@ -675,13 +675,13 @@ Each of the above three launch files have been replaced with a symbolic link to 
 ### **2020-06-25**
 
 1. New robot models are available including:
-    1. [CERBERUS_M100](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_M100_SENSOR_CONFIG_1)
-    2. [MARBLE_HD2](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_1)
-    3. [MARBLE_HUSKY](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_1)
-    4. [CERBERUS_ANYMAL_B](https://subtchallenge.world/OpenRobotics/fuel/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1)
-    5. [MARBLE_QAV500](https://subtchallenge.world/OpenRobotics/fuel/models/MARBLE_QAV500_SENSOR_CONFIG_1)
-    6. [ROBOTIKA_FREYJA](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Freyja_Sensor_Config_1)
-    7. [ROBOTIKA_KLOUBAK](https://subtchallenge.world/OpenRobotics/fuel/models/Robotika_Kloubak_Sensor_Config_1)
+    1. [CERBERUS_M100](https://app.gazebosim.org/OpenRobotics/fuel/models/CERBERUS_M100_SENSOR_CONFIG_1)
+    2. [MARBLE_HD2](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HD2_SENSOR_CONFIG_1)
+    3. [MARBLE_HUSKY](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_HUSKY_SENSOR_CONFIG_1)
+    4. [CERBERUS_ANYMAL_B](https://app.gazebosim.org/OpenRobotics/fuel/models/CERBERUS_ANYMAL_B_SENSOR_CONFIG_1)
+    5. [MARBLE_QAV500](https://app.gazebosim.org/OpenRobotics/fuel/models/MARBLE_QAV500_SENSOR_CONFIG_1)
+    6. [ROBOTIKA_FREYJA](https://app.gazebosim.org/OpenRobotics/fuel/models/Robotika_Freyja_Sensor_Config_1)
+    7. [ROBOTIKA_KLOUBAK](https://app.gazebosim.org/OpenRobotics/fuel/models/Robotika_Kloubak_Sensor_Config_1)
 1. [Velocity and acceleration limits](https://github.com/osrf/subt/pull/453) are in place for robot models.
 
 #### Docker Images
@@ -757,8 +757,8 @@ Each of the above three launch files have been replaced with a symbolic link to 
     * To run using docker: `./run.bash subt_sim_entry competition.ign worldName:=cave_qual circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1` using [run.bash](https://github.com/osrf/subt/blob/master/docker/run.bash).
     * To run using catkin: `ign launch competition.ign worldName:=cave_qual circuit:=cave robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG1`
 * Released two new artifacts
-  * [Climbing rope](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Rope)
-  * [Climbing Helmet with Light](https://subtchallenge.world/openrobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+  * [Climbing rope](https://app.gazebosim.org/openrobotics/fuel/models/Climbing%20Rope)
+  * [Climbing Helmet with Light](https://app.gazebosim.org/openrobotics/fuel/models/Climbing%20Helmet%20With%20Light)
 * Cloudsim blocks multicast messages on field computers (robot instances).
 
 ### **2020-04-09**
@@ -817,11 +817,11 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 * Realigned the gas emitter location to fill the whole room
 
 ### **2019-12-20**
-* Cloudsim contains the twelve new robot models [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo)
+* Cloudsim contains the twelve new robot models [new robot models](https://app.gazebosim.org/openrobotics/fuel/collections/SubT%20Tech%20Repo)
 * Programmatic solution submission is enabled via a REST API. Refer to the [REST Interface Submission Section here](https://github.com/osrf/subt/wiki/Cloudsim%20Submission)
 
 ### **2019-12-18**
-* Twelve(12) [new robot models](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo) have been released! 
+* Twelve(12) [new robot models](https://app.gazebosim.org/openrobotics/fuel/collections/SubT%20Tech%20Repo) have been released! 
 * [API documentation](https://github.com/osrf/subt/wiki/API) and [Robots Wiki page](https://github.com/osrf/subt/wiki/Robots) have been updated
 * New multicopter velocity controller for UAVs (PR [#390](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/390))
 * Update launch configs to spawn team robot models (PR [#383](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/383))
@@ -832,7 +832,7 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 
 ### **2019-12-04**
 * Three NEW Urban Circuit practice worlds
-* Added two NEW artifacts, [Vent](https://www.subtchallenge.world/openrobotics/models/Vent) & [Gas Emitter](https://www.subtchallenge.world/openrobotics/models/Gas)
+* Added two NEW artifacts, [Vent](https://www.app.gazebosim.org/openrobotics/models/Vent) & [Gas Emitter](https://www.app.gazebosim.org/openrobotics/models/Gas)
 * Added layers of illumination to some of the worlds
 * Simplify running docker-compose (PR [#333](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/333))
 * Support for model submissions (PR [#331](https://osrf-migration.github.io/subt-gh-pages/#!/osrf/subt/pull-requests/331))
@@ -876,7 +876,7 @@ The `bridge_loggger` files will also contain the text "Error: Missed message(s)"
 * Includes a new script that creates the `/tmp/.docker.xauth` entry before launching docker-compose.
 * Added three(3) new simple/small tunnel environments for quick development tests (e.g. `worldName:=simple_tunnel_01`)
 * Updated the [development environment](https://github.com/osrf/subt/wiki/Cloudsim) and [docker-compose](https://github.com/osrf/subt/wiki/tutorials/Cloudsim%20Docker%20Compose) documentation
-* New [landing page](https://subtchallenge.world/) for the virtual competition submissions
+* New Portal landing page for the virtual competition submissions
 
 ### **2019-08-28**
 * Relocated camera view for the X4 UAV

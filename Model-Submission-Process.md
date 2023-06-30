@@ -71,7 +71,7 @@ Organizations can refer to the **Submitting a Pull Request** section of this gui
 
 # Adding a Custom Configuration to Existing Vehicles
 
-Custom payload configurations can be submitted as pull requests using the vehicles already available on the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Contributors are encouraged to compose new configurations of sensors (including sensor range, resolution, and noise parameters) tabulated at the [SubT API](https://github.com/osrf/subt/wiki/API). Submissions including new sensor parameters may be subject to additional requests for information such as representative sensor datasheets. Organizations should follow these steps to produce a new sensor configuration: 
+Custom payload configurations can be submitted as pull requests using the vehicles already available on the [SubT Tech Repo](https://app.gazebosim.org/openrobotics/fuel/collections/SubT%20Tech%20Repo). Contributors are encouraged to compose new configurations of sensors (including sensor range, resolution, and noise parameters) tabulated at the [SubT API](https://github.com/osrf/subt/wiki/API). Submissions including new sensor parameters may be subject to additional requests for information such as representative sensor datasheets. Organizations should follow these steps to produce a new sensor configuration: 
 
 1. Download the zipped vehicle model from Fuel and extract it. Rename the directory with the pattern `<organization_name>_<robot_name>_sensor_config_1`. The corresponding command line variable name for the vehicle will be `<ORGANIZATION_NAME>_<ROBOT_NAME>_SENSOR_CONFIG_1`.
 

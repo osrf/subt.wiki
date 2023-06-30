@@ -13,7 +13,7 @@ ign launch competition.ign worldName:=simple_cave_01 circuit:=cave robotName1:=T
 You can deploy a simulation on Cloudsim with a Team Base Station by adding `-F robot_name="TEAMBASE" -F robot_type="TEAMBASE"`. For example,you could submit to the Cave Qualification with a Team Base Station using:
 
 ```
-curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Cave Qualification" -F robot_name="TEAMBASE" -F robot_type="TEAMBASE" -F robot_image="YOUR_TEAMBASE_IMAGE" --header "Private-Token: YOUR_ACCESS_TOKEN"
+curl -k -X POST --url <CLOUDSIM_URL> -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Cave Qualification" -F robot_name="TEAMBASE" -F robot_type="TEAMBASE" -F robot_image="YOUR_TEAMBASE_IMAGE" --header "Private-Token: YOUR_ACCESS_TOKEN"
 ```
 
 [Click here](https://github.com/osrf/subt/wiki/Cloudsim%20Submission#rest-interface-submission) for more information on using the [REST interface](https://github.com/osrf/subt/wiki/Cloudsim%20Submission#rest-interface-submission).

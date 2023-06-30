@@ -1,6 +1,6 @@
 # Overview
 
-Tunnel environments are constructed from a set of tiles, where each [tile](https://subtchallenge.world/openrobotics/fuel/models/Rough%20Tunnel%20Tile%2090-degree%20Turn) represents a small portion of tunnel. For DARPA SubT Challenge, three complete tunnel environments are provided. They are named: `tunnel_circuit_practice_01`, `tunnel_circuit_practice_02`, and `tunnel_circuit_practice_03`. These environments can be launched from the command line using the Ignition `worldName` parameter. For example, the command below will launch the practice world 01 environment.
+Tunnel environments are constructed from a set of tiles, where each tile represents a small portion of tunnel. For DARPA SubT Challenge, three complete tunnel environments are provided. They are named: `tunnel_circuit_practice_01`, `tunnel_circuit_practice_02`, and `tunnel_circuit_practice_03`. These environments can be launched from the command line using the Ignition `worldName` parameter. For example, the command below will launch the practice world 01 environment.
 
 ```
 ign launch -v 4 tunnel_circuit_practice.ign worldName:=tunnel_circuit_practice_01 robotName1:=X1 robotConfig1:=X1_SENSOR_CONFIG_1
@@ -8,11 +8,11 @@ ign launch -v 4 tunnel_circuit_practice.ign worldName:=tunnel_circuit_practice_0
 
 A combination of 20 artifacts (listed below) are randomly deployed inside each of the tunnels.
 
-* [Extinguishers](https://subtchallenge.world/openrobotics/fuel/models/Fire%20Extinguisher)
-* [Phones](https://subtchallenge.world/openrobotics/fuel/models/Samsung%20J8%20Black)
-* [Rescue Randy](https://subtchallenge.world/openrobotics/fuel/models/Rescue%20Randy%20Sitting)
-* [Drills](https://subtchallenge.world/openrobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
-* [Backpacks](https://subtchallenge.world/openrobotics/fuel/models/JanSport%20Backpack%20Red)
+* [Extinguishers](https://app.gazebosim.org/openrobotics/fuel/models/Fire%20Extinguisher)
+* [Phones](https://app.gazebosim.org/openrobotics/fuel/models/Samsung%20J8%20Black)
+* [Rescue Randy](https://app.gazebosim.org/openrobotics/fuel/models/Rescue%20Randy%20Sitting)
+* [Drills](https://app.gazebosim.org/openrobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
+* [Backpacks](https://app.gazebosim.org/openrobotics/fuel/models/JanSport%20Backpack%20Red)
 
 **NOTE 1**: There are tunnel sections, where some of the artifacts can only be reached by UAVs.
 

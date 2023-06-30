@@ -32,7 +32,7 @@ Docker images are required, and teams will be provided a private Docker reposito
 
     This script will log you into docker, tag your image, and push the image to your repository. The final output of the script is the URL of your Docker image. Use this URL when "Uploading a Simulation" on the Portal.
 
-4. Log into the [Portal](https://subtchallenge.world).
+4. Log into the Portal.
 
 5. Click on the "Upload a Simulation" button.
 

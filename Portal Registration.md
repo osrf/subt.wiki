@@ -1,6 +1,8 @@
-This page describes how to register as a competitor on the [SubT Virtual Portal](https://www.subtchallenge.world).
+**Note: This tutorial is now deprecated, as the SubT Virtual Portal is no longer open for simulation submissions**
 
-1. Log in via the person icon and "Log In" prompt in the upper right. If this is your first time using [subtchallenge.world](https://www.subtchallenge.world), then you'll be asked to verify your email and choose a username after logging in.
+This page describes how to register as a competitor on the SubT Virtual Portal.
+
+1. Log in via the person icon and "Log In" prompt in the upper right. If this is your first time using the Portal, then you'll be asked to verify your email and choose a username after logging in.
 
 2. Create an organization for your SubT team. An organization will allow you to collaborate with your teammates and create CloudSim submissions. 
 
@@ -10,7 +12,7 @@ This page describes how to register as a competitor on the [SubT Virtual Portal]
 
     c. Select "Create Organization", and complete the steps in the new dialog box. 
 
-3. Navigate to the [dashboard](https://www.subtchallenge.world/compete).
+3. Navigate to the Compete page.
 
 4. Click the "Register" button, and choose the organization you would like to register.
 

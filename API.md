@@ -56,7 +56,7 @@ These are the sensor specifications:
 
 Each robot can be configured with different sensor suites. The table in the [Robots Wiki](https://github.com/osrf/subt/wiki/Robots) summarizes all payload options for each robot. Notice that all configurations have at least one inertial measurement unit (IMU) and a gas detector. 
 
-> **Note: Some team-submitted models have slightly different sensor specifications to better match real sensors. Details can be found in each robot's [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo) item and the `submitted_models/<ROBOT_NAME>/specifications.md` file.
+> **Note: Some team-submitted models have slightly different sensor specifications to better match real sensors. Details can be found in each robot's [SubT Tech Repo](https://app.gazebosim.org/openrobotics/fuel/collections/SubT%20Tech%20Repo) item and the `submitted_models/<ROBOT_NAME>/specifications.md` file.
 
 The selection of each sensor suite is done via ign launch command line arguments. Next is an example where we're launching our team of robots where X1, X2, X3 and X4 are configured to use the sensor configuration `#1`, `#1`, `#3` and `$4` respectively.
 

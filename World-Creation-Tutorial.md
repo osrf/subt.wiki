@@ -47,7 +47,7 @@ In order to maximize compatibility, it is necessary for the SDF world to follow 
 
 There are several ways to generate a world `.sdf`:
 
-* Build a world from tiles using the [**SubT Challenge World Builder**](https://subtchallenge.world/world-builder) **(recommended)**
+* Build a world from tiles using the **SubT Challenge World Builder**
 * Scan an environment and use the point cloud by [converting the point cloud to a mesh](https://ignitionrobotics.org/api/gazebo/3.2/pointcloud.html).
 * [Build the world from tiles in Ignition Gazebo](https://github.com/osrf/subt/wiki/World-Creation-Tutorial#building-a-world-in-ignition-gazebo)
 * Use the [automatic world generator](https://github.com/osrf/subt/wiki/World-Creation-Tutorial#using-the-world-generator)
@@ -56,7 +56,7 @@ There are several ways to generate a world `.sdf`:
 
 Familiarize yourself with the graphical interface by [reading up on the various options and plugins](https://ignitionrobotics.org/docs/dome/gui). Experimentation is also highly encouraged.
 
-You can start creating a world from scratch by running `ign gazebo -v 4`, and then inserting models from the [SubT Tech Repo](https://subtchallenge.world/openrobotics/fuel/collections/SubT%20Tech%20Repo). Click on a model you'd like to insert and use the `drag to simulator` button on the model's detail page. More information about model insertion can be found [here](https://ignitionrobotics.org/docs/dome/fuel_insert). You can reference the [Virtual Tile Compatibility Matrix](files/SubT_Virtual_Tile_Compatibility_Matrix.zip
+You can start creating a world from scratch by running `ign gazebo -v 4`, and then inserting models from the [SubT Tech Repo](https://app.gazebosim.org/openrobotics/fuel/collections/SubT%20Tech%20Repo). Click on a model you'd like to insert and use the `drag to simulator` button on the model's detail page. More information about model insertion can be found [here](https://ignitionrobotics.org/docs/dome/fuel_insert). You can reference the [Virtual Tile Compatibility Matrix](files/SubT_Virtual_Tile_Compatibility_Matrix.zip
 ) to help choose tiles that fit together.
 
 Alternatively, you can launch an existing world and make modifications. Try launching a simple cave world to get started, such as `ign launch -v 4 competition.ign worldName:=simple_cave_01 circuit:=cave`. Use the [model manipulation tools](https://ignitionrobotics.org/docs/dome/manipulating_models) to alter the configuration of the cave.
@@ -137,20 +137,20 @@ Once you have the connection point, note down their position offset from the cen
 Up to 20 artifacts can be placed in a world, and these artifacts can be inserted directly from the SubT Tech Repo. Artifacts include:
 
 1. Common artifacts
-    1. [Survivor](https://subtchallenge.world/OpenRobotics/fuel/models/Rescue%20Randy%20Sitting)
-    1. [Cell phone](https://subtchallenge.world/OpenRobotics/fuel/models/Samsung%20J8%20Black)
-    1. [Backpack](https://subtchallenge.world/OpenRobotics/fuel/models/JanSport%20Backpack%20Red)
+    1. [Survivor](https://app.gazebosim.org/OpenRobotics/fuel/models/Rescue%20Randy%20Sitting)
+    1. [Cell phone](https://app.gazebosim.org/OpenRobotics/fuel/models/Samsung%20J8%20Black)
+    1. [Backpack](https://app.gazebosim.org/OpenRobotics/fuel/models/JanSport%20Backpack%20Red)
 1. Tunnel Circuit artifacts
-    1. [Drill](https://subtchallenge.world/OpenRobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
-    1. [Fire Extinguisher](https://subtchallenge.world/OpenRobotics/fuel/models/Fire%20Extinguisher)
+    1. [Drill](https://app.gazebosim.org/OpenRobotics/fuel/models/Black%20and%20Decker%20Cordless%20Drill)
+    1. [Fire Extinguisher](https://app.gazebosim.org/OpenRobotics/fuel/models/Fire%20Extinguisher)
 1. Urban Circuit artifacts
-    1. [Gas](https://subtchallenge.world/OpenRobotics/fuel/models/Gas)
-    1. [Vent](https://subtchallenge.world/OpenRobotics/fuel/models/Vent)
+    1. [Gas](https://app.gazebosim.org/OpenRobotics/fuel/models/Gas)
+    1. [Vent](https://app.gazebosim.org/OpenRobotics/fuel/models/Vent)
 1. Cave Circuit artifacts
-    1. [Helmet](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
-    1. [Rope](https://subtchallenge.world/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+    1. [Helmet](https://app.gazebosim.org/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
+    1. [Rope](https://app.gazebosim.org/OpenRobotics/fuel/models/Climbing%20Helmet%20With%20Light)
 1. Finals artifact
-    1. [Cube](https://subtchallenge.world/OpenRobotics/fuel/models/SubT%20Challenge%20Cube)
+    1. [Cube](https://app.gazebosim.org/OpenRobotics/fuel/models/SubT%20Challenge%20Cube)
 
 Refer to the [artifact specification guide](https://subtchallenge.com/resources/SubT_Finals_Artifacts_Specification.pdf) for more information about artifacts and their usage.
 

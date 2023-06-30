@@ -1,3 +1,5 @@
+**Note: This tutorial is now deprecated, as the SubT Virtual Portal is no longer open for simulation submissions**
+
 This tutorial describes how to submit a Docker image to the Portal for practice, qualifications, or competition event.
 
 Docker images are required. Registered teams can utilize a private Docker repository, or other Docker repositories, such as Dockerhub. Please contact subt-help@googlegroups.com for access to a private Docker repository.
@@ -38,7 +40,7 @@ It is possible to use docker images hosted on Dockerhub, however we do not recom
 
 # Web Interface Submission
 
-1. Log into the [Portal](https://subtchallenge.world) and navigate to the [Compete](https://subtchallenge.world/compete) page.
+1. Log into the Portal and navigate to the Compete page.
 
 1. Click on the "Upload a Submission" button.
 
@@ -71,7 +73,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
 
 1. Create a personal access token.
 
-    1. Log into https://subtchallenge.world.
+    1. Log into the Portal.
     1. Select your username in the upper right, and choose the `Settings` option.
     1. On the Settings page, select the `Access Tokens` tab.
     1. Enter a name for your new token. The name is used as a label for your token.
@@ -82,7 +84,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
 1. Submit a solution using `curl` and your personal access token.
 
     ```
-    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F private="PRIVATE" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
+    curl -k -X POST --url <CLOUDSIM_URL> -F name="SUBMISSION_NAME" -F owner="TEAM_NAME" -F private="PRIVATE" -F circuit="CIRCUIT_EVENT" -F robot_name="ROBOT_NAME" -F robot_type="ROBOT_CONFIG" -F robot_image="ROBOT_IMAGE" -F marsupial="PARENT_NAME:CHILD_NAME" --header "Private-Token: ACCESS_TOKEN"
     ```
 
     * SUBMISSION_NAME: This is the name of your submission. This is equivalent to the Name field on the web interface.
@@ -130,7 +132,7 @@ A competitor can submit a solution through a REST interface. This option bypasse
     **Example Submission**
 
     ```
-    curl -k -X POST --url https://cloudsim.subtchallenge.world/1.0/simulations -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
+    curl -k -X POST --url <CLOUDSIM_URL> -F name="MyUrbanQualSubmission" -F owner="OSRF SubT RedTeam" -F circuit="Urban Qualification" -F robot_name="X1" -F robot_type="X1_SENSOR_CONFIG_6" -F robot_image="138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F robot_name="X2" -F robot_type="X3_SENSOR_CONFIG_6" -F robot_image="138467776890.dkr.ecr.us-east-1.amazonaws.com/osrf_subt_redteam:subt_seed" -F marsupial="X1:X2" --header "Private-Token: abcde.efghijk"
     ```
 
 ## Troubleshooting
