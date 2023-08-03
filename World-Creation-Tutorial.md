@@ -47,7 +47,7 @@ In order to maximize compatibility, it is necessary for the SDF world to follow 
 
 There are several ways to generate a world `.sdf`:
 
-* Build a world from tiles using the **SubT Challenge World Builder**
+* Build a world from tiles using the **[Subterranean World Builder](https://subtchallenge.gazebosim.org/world-builder)**
 * Scan an environment and use the point cloud by [converting the point cloud to a mesh](https://ignitionrobotics.org/api/gazebo/3.2/pointcloud.html).
 * [Build the world from tiles in Ignition Gazebo](https://github.com/osrf/subt/wiki/World-Creation-Tutorial#building-a-world-in-ignition-gazebo)
 * Use the [automatic world generator](https://github.com/osrf/subt/wiki/World-Creation-Tutorial#using-the-world-generator)
