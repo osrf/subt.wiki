@@ -102,7 +102,8 @@ sudo ubuntu-drivers autoinstall
 
 Create model cache symlink from the new address of Fuel server to the old one:
 
-    rm -rf ~/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models
+    mkdir -p ~/.ignition/fuel
+    rm -rf ~/.ignition/fuel/fuel.ignitionrobotics.org
     ln -s ~/.ignition/fuel/fuel.gazebosim.org ~/.ignition/fuel/fuel.ignitionrobotics.org
 
 Downloaded using
