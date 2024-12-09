@@ -100,13 +100,14 @@ sudo ubuntu-drivers autoinstall
 
 **Fuel Files**
 
+Create model cache symlink from the new address of Fuel server to the old one:
+
+    rm -rf ~/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models
+    ln -s ~/.ignition/fuel/fuel.gazebosim.org ~/.ignition/fuel/fuel.ignitionrobotics.org
+
 Downloaded using
 
     ign fuel download -v 4 -j 8 --type model -u "https://fuel.gazebosim.org/OpenRobotics/collections/SubT Tech Repo"
-
-Renamed fuel.gazebosim.org to fuel.ignitionrobotics.org in cache
-
-    ~/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/
 
 **Solving the error: **
 
